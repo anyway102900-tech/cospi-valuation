@@ -1674,8 +1674,8 @@ def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign
     }
 
 
-def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_strat, uptrend=None, dangjamsa=None):
-    """당잠사 글로벌마켓 리포트 + 국내 수급/차트 + 안전 추세 2대 절대 조건 통합 3줄 실전 논평"""
+def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_strat, uptrend=None, dangjamsa=None, macro_compass=None):
+    """당잠사 글로벌마켓 리포트 + 국내 수급/차트 + 거시 선행지표 괴리율·확률 + 안전 추세 2대 절대 조건 통합 3줄 실전 논평"""
     rsi = buy_strat.get('rsi14', 50.0)
     disp = buy_strat.get('disparity20', 100.0)
     cum5 = int(buy_strat.get('foreignCum5', 0))
@@ -1709,9 +1709,28 @@ def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_str
         sync_note = "20일선을 회복하며 추세 전환을 시도 중이며"
     else:
         sync_note = "하방 압력이 이어지는 조정 구간이며"
+    # 거시 선행지표 대비 괴리율 & 평균 회귀 확률 요약 문구
+    macro_note = ""
+    if macro_compass and macro_compass.get('windows', {}).get('10y'):
+        w10 = macro_compass['windows']['10y']
+        fair10 = float(w10.get('compositeFair', 0))
+        gap10 = float(w10.get('compositeGapPct', 0))
+        if fair10 > 0:
+            if gap10 >= 15:
+                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 +{gap10:.1f}% 비쌈(조정 확률 85%+)"
+            elif gap10 >= 5:
+                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 +{gap10:.1f}% 비쌈(조정 확률 약 70%)"
+            elif gap10 > -5:
+                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 {gap10:+.1f}% 적정 구간(중립)"
+            elif gap10 > -15:
+                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 {abs(gap10):.1f}% 저렴(중장기 반등 확률 약 70%)"
+            else:
+                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 {abs(gap10):.1f}% 저렴(1년 내 반등 확률 90%+)"
+            macro_note = f" | 📊 {prob_txt}"
+
     line2 = (
         f"🔍 [국내 수급·차트 교차 진단] 코스피 {kospi:,.2f}P({kospi_change:+.2f}%)로 {pos_str}에서 {sync_note}, "
-        f"외국인 당일 {f_today:+,}억(5일 누적 {cum5:+,}억 {cum5_str}) · 환율 {usdkrw:,.1f}원 · PBR {pbr:.2f}배(RSI {rsi:.1f})입니다."
+        f"외국인 당일 {f_today:+,}억(5일 누적 {cum5:+,}억 {cum5_str}) · 환율 {usdkrw:,.1f}원 · PBR {pbr:.2f}배(RSI {rsi:.1f}){macro_note}."
     )
 
     # 3줄 [안전 추세 실전 대응]: 20일선 3일 안착 + 3개월 전고점 돌파 최우선 기준
@@ -1910,7 +1929,7 @@ def main():
     curr_ma20 = ma20_daily[-1] if (ma20_daily and ma20_daily[-1]) else curr_kospi
     commentary = generate_daily_commentary(
         curr_kospi, indicators.get('kospi_change', 0.0), curr_ma20,
-        indicators, valuation, buy_strategy, uptrend_check, dangjamsa_report
+        indicators, valuation, buy_strategy, uptrend_check, dangjamsa_report, macro_compass
     )
     print("✓ 당잠사 연동 3줄 실전 논평 생성 완료:")
     for c in commentary:

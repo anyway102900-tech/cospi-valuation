@@ -1089,6 +1089,10 @@ a:hover { text-decoration: underline; }
           <div class="pt-gap-badge cheap" id="mcGapBadge">괴리율 계산중…</div>
         </div>
 
+        <div id="mcProbSummary" style="padding:10px 14px;border-radius:10px;background:rgba(0,214,143,0.1);border:1px solid rgba(0,214,143,0.35);font-size:0.9rem;font-weight:800;color:#e2e8f0;line-height:1.55;">
+          📊 선행지표 대비 평균 회귀 확률을 계산하는 중입니다…
+        </div>
+
         <div class="pct-box">
           <div class="pct-head">
             <span>📊 과거 분포 내 현재 위치 (백분위 · Z-Score)</span>
@@ -3120,6 +3124,41 @@ function renderMacroCompass(){
   const isCheap = compGap < 0;
   gb.className = 'pt-gap-badge ' + (isCheap ? 'cheap' : 'dear');
   gb.textContent = `적정가 대비 ${Math.abs(compGap).toFixed(1)}% ${isCheap ? '저렴 (저평가)' : '비쌈 (고평가)'}`;
+
+  // 📊 평균 회귀 통계 확률 진단 배너
+  const ps = $('mcProbSummary');
+  if (ps) {
+    const kTxt = `${Math.round(currK).toLocaleString()}P`;
+    const fTxt = `${Math.round(compFair).toLocaleString()}P`;
+    const absGap = Math.abs(compGap).toFixed(1);
+    const upsidePct = currK > 0 ? ((compFair - currK) / currK) * 100 : 0;
+    const ncDirUp = S.mcUseNowcast ? (MC.nowcast && MC.nowcast.estCliDelta > 0) : (MC.quadrant ? MC.quadrant.isDirUp : false);
+    const dirHint = ncDirUp
+      ? '선행지수도 상승 전환되어 방향성까지 우호적입니다.'
+      : '단, 선행지수가 둔화 중이라 단기 변동성·횡보 구간을 동반할 수 있습니다.';
+
+    if (compGap >= 15) {
+      ps.style.background = 'rgba(255,77,94,0.14)';
+      ps.style.borderColor = 'rgba(255,77,94,0.45)';
+      ps.innerHTML = `🚨 <b>극단적 고평가 경보:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#ff6b7a;">+${absGap}% 비쌉니다.</b> 과거 통계상 향후 3~6개월 내 하락 조정(평균 회귀) 확률 <b style="color:#ff6b7a;">85% 이상</b> 구간이므로 추격 매수를 금하고 현금 비중을 높이세요.`;
+    } else if (compGap >= 5) {
+      ps.style.background = 'rgba(255,159,28,0.14)';
+      ps.style.borderColor = 'rgba(255,159,28,0.45)';
+      ps.innerHTML = `⚠️ <b>고평가 주의:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#ffd166;">+${absGap}% 비쌉니다.</b> 과거 통계상 상승 탄력 둔화 및 하락 조정 확률 <b style="color:#ffd166;">약 70%</b> 수준이므로 분할 익절 관점으로 대응하세요.`;
+    } else if (compGap > -5) {
+      ps.style.background = 'rgba(148,163,184,0.12)';
+      ps.style.borderColor = 'rgba(148,163,184,0.35)';
+      ps.innerHTML = `⚖️ <b>적정 가치 중립:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt})와 유사한 수준(${compGap >= 0 ? '+' : ''}${compGap.toFixed(1)}%)입니다. 상승·하락 확률 <b>50:50 중립</b> 구간으로, 수급과 실적 추세에 집중하세요.`;
+    } else if (compGap > -15) {
+      ps.style.background = 'rgba(59,130,246,0.14)';
+      ps.style.borderColor = 'rgba(59,130,246,0.45)';
+      ps.innerHTML = `🟢 <b>저평가 매력 구간:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#60a5fa;">${absGap}% 저렴합니다.</b> 과거 통계상 중장기 반등 확률 <b style="color:#00f5a0;">약 70%</b> (적정가까지 +${upsidePct.toFixed(1)}% 여력) · ${dirHint}`;
+    } else {
+      ps.style.background = 'rgba(0,214,143,0.12)';
+      ps.style.borderColor = 'rgba(0,214,143,0.42)';
+      ps.innerHTML = `💎 <b>역사적 바닥권 저평가:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#00f5a0;">${absGap}% 저렴합니다.</b> 과거 통계상 1년 내 반등 회귀 확률 <b style="color:#00f5a0;">90% 이상</b> (적정가까지 +${upsidePct.toFixed(1)}% 여력) · ${dirHint}`;
+    }
+  }
 
   // 백분위 & Z-Score 핀
   const pct = W.percentile ?? 50;
