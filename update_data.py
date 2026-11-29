@@ -13,6 +13,8 @@ import os
 import re
 import json
 import time
+import math
+import calendar
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -515,7 +517,14 @@ def fetch_market_indicators(api_key, cached_ind=None):
         if rows:
             ind["treasury_1y"] = float(rows[-1]['DATA_VALUE'])
 
+    res_10y = fetch_json(f"https://ecos.bok.or.kr/api/StatisticSearch/{api_key}/json/kr/1/10/817Y002/D/{start_search}/{today}/010210000")
+    if res_10y and 'StatisticSearch' in res_10y:
+        rows = res_10y['StatisticSearch'].get('row', [])
+        if rows:
+            ind["treasury_10y"] = float(rows[-1]['DATA_VALUE'])
+
     ind["spread"] = round(ind["treasury_3y"] - ind["treasury_1y"], 2)
+    ind["spread_10y_1y"] = round(ind.get("treasury_10y", ind["treasury_3y"] + 0.25) - ind["treasury_1y"], 2)
 
     # 4. 원/달러 환율 현재치 + 최근 5일 이동평균
     try:
@@ -1055,6 +1064,385 @@ def fetch_dangjamsa_report(cached=None):
     return cached or None
 
 
+# ==========================================================
+# 🧭 김영익 프레임워크: 4대 적정코스피 괴리율 · 가치×방향 4분면 · 실시간 Nowcast 엔진
+# ==========================================================
+def _ecos_series_dict(api_key, stat_code, cycle, start, end, item_code):
+    url = f"https://ecos.bok.or.kr/api/StatisticSearch/{api_key}/json/kr/1/500/{stat_code}/{cycle}/{start}/{end}/{item_code}"
+    res = fetch_json(url, timeout=15, retries=3)
+    if not res or 'StatisticSearch' not in res:
+        return {}
+    out = {}
+    for r in res['StatisticSearch'].get('row', []):
+        try:
+            out[r['TIME']] = float(r['DATA_VALUE'])
+        except (KeyError, ValueError):
+            continue
+    return out
+
+
+def _kr_working_days(ym):
+    """관세청 조업일수 근사: 평일 1.0일 + 토요일 0.5일 - 월별 평균 법정공휴일"""
+    y, m = int(ym[:4]), int(ym[4:6])
+    _, nd = calendar.monthrange(y, m)
+    wd = 0.0
+    for d in range(1, nd + 1):
+        w = calendar.weekday(y, m, d)
+        if w < 5:
+            wd += 1.0
+        elif w == 5:
+            wd += 0.5
+    hol = 2.2 if m in (2, 9, 10) else 1.5 if m in (1, 5, 8) else 0.8
+    return max(18.0, round(wd - hol, 1))
+
+
+def _ols1(xs, ys):
+    n = len(xs)
+    mx = sum(xs) / n
+    my = sum(ys) / n
+    denom = sum((x - mx) ** 2 for x in xs) or 1e-9
+    b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / denom
+    a = my - b * mx
+    yhat = [a + b * x for x in xs]
+    ss_res = sum((y - yh) ** 2 for y, yh in zip(ys, yhat))
+    ss_tot = sum((y - my) ** 2 for y in ys) or 1e-9
+    r2 = max(0.0, 1.0 - ss_res / ss_tot)
+    r = math.copysign(math.sqrt(r2), b)
+    return a, b, round(r, 3), round(r2, 3)
+
+
+def _ols2(x1s, x2s, ys):
+    n = len(ys)
+    m1, m2, my = sum(x1s) / n, sum(x2s) / n, sum(ys) / n
+    s11 = sum((x - m1) ** 2 for x in x1s)
+    s22 = sum((x - m2) ** 2 for x in x2s)
+    s12 = sum((x1 - m1) * (x2 - m2) for x1, x2 in zip(x1s, x2s))
+    s1y = sum((x1 - m1) * (y - my) for x1, y in zip(x1s, ys))
+    s2y = sum((x2 - m2) * (y - my) for x2, y in zip(x2s, ys))
+    det = (s11 * s22 - s12 * s12) or 1e-9
+    b1 = (s22 * s1y - s12 * s2y) / det
+    b2 = (s11 * s2y - s12 * s1y) / det
+    a = my - b1 * m1 - b2 * m2
+    yhat = [a + b1 * x1 + b2 * x2 for x1, x2 in zip(x1s, x2s)]
+    ss_res = sum((y - yh) ** 2 for y, yh in zip(ys, yhat))
+    ss_tot = sum((y - my) ** 2 for y in ys) or 1e-9
+    r2 = max(0.0, 1.0 - ss_res / ss_tot)
+    return a, b1, b2, round(r2, 3)
+
+
+def _hp_filter(y, lam=14400.0):
+    """Hodrick-Prescott Filter 정확해 (대칭 오대각 LDL^T 분해, statsmodels hpfilter 동일 결과)"""
+    n = len(y)
+    if n < 5:
+        return list(y)
+    a = [0.0] * n
+    b = [0.0] * n
+    c = [0.0] * n
+    for i in range(n):
+        c[i] = 1.0 + lam * (1 if i in (0, n - 1) else 5 if i in (1, n - 2) else 6)
+        if i < n - 1:
+            b[i] = -2.0 * lam * (1 if i in (0, n - 2) else 2)
+        if i < n - 2:
+            a[i] = lam
+    d = [0.0] * n
+    l1 = [0.0] * n
+    l2 = [0.0] * n
+    for i in range(n):
+        v0 = c[i]
+        if i >= 1:
+            v0 -= d[i - 1] * (l1[i - 1] ** 2)
+        if i >= 2:
+            v0 -= d[i - 2] * (l2[i - 2] ** 2)
+        d[i] = v0
+        if i < n - 1:
+            v1 = b[i]
+            if i >= 1:
+                v1 -= d[i - 1] * l1[i - 1] * l2[i - 1]
+            l1[i] = v1 / d[i]
+        if i < n - 2:
+            l2[i] = a[i] / d[i]
+    z = [0.0] * n
+    for i in range(n):
+        s = y[i]
+        if i >= 1:
+            s -= l1[i - 1] * z[i - 1]
+        if i >= 2:
+            s -= l2[i - 2] * z[i - 2]
+        z[i] = s
+    x = [0.0] * n
+    for i in range(n - 1, -1, -1):
+        s = z[i] / d[i]
+        if i < n - 1:
+            s -= l1[i] * x[i + 1]
+        if i < n - 2:
+            s -= l2[i] * x[i + 2]
+        x[i] = s
+    return x
+
+
+def fetch_macro_valuation_compass(api_key, curr_kospi, raw_nsi, ind, cached=None):
+    """
+    한국은행 ECOS 공식 지표(일평균 수출, 명목 GDP·M2, HP 필터, 경기선행지수 순환변동치)를 수집하여
+    ① 4대 모델별 적정 코스피 & 괴리율(%), ② 10년 롤링 vs 22년 전체 회귀, ③ 역사적 백분위·Z-Score,
+    ④ 실시간 추정(Nowcast), ⑤ 가치×방향 4분면 신호등 및 What-If 계수를 산출
+    """
+    end_ym = datetime.now().strftime('%Y%m')
+    end_q = f"{datetime.now().year}Q4"
+
+    kospi_m = _ecos_series_dict(api_key, '901Y014', 'M', '200401', end_ym, '1070000')
+    exp_m = _ecos_series_dict(api_key, '901Y118', 'M', '200401', end_ym, 'T002')
+    m2_m = _ecos_series_dict(api_key, '161Y005', 'M', '200401', end_ym, 'BBHS00')
+    cli_m = _ecos_series_dict(api_key, '901Y067', 'M', '200401', end_ym, 'I16E')
+    gdp_q = _ecos_series_dict(api_key, '200Y107', 'Q', '2004Q1', end_q, '10601')
+
+    common = sorted(k for k in exp_m if k in kospi_m and k in m2_m and k in cli_m)
+    if len(common) < 60:
+        print("[안전망 가동] ECOS 거시 시계열 부족 — 기존 macroCompass 캐시를 유지합니다.")
+        return cached or None
+
+    # 월별 일평균 수출액(억 달러), M2(조원), 분기 명목 GDP(조원) 매핑
+    dexp = {k: round((exp_m[k] / 100000.0) / _kr_working_days(k), 2) for k in common}
+    m2_tril = {k: round(m2_m[k] / 1000.0, 2) for k in common}
+    gdp_tril = {}
+    sorted_q = sorted(gdp_q.keys())
+    last_gdp_v = gdp_q[sorted_q[0]] / 1000.0 if sorted_q else 500.0
+    for k in common:
+        qk = f"{k[:4]}Q{(int(k[4:6]) - 1) // 3 + 1}"
+        if qk in gdp_q:
+            last_gdp_v = gdp_q[qk] / 1000.0
+        gdp_tril[k] = round(last_gdp_v, 2)
+
+    latest_ym = common[-1]
+    curr_dexp = dexp[latest_ym]
+    curr_m2 = m2_tril[latest_ym]
+    curr_gdp = gdp_tril[latest_ym]
+    curr_cli = cli_m[latest_ym]
+    prev_cli = cli_m[common[-2]] if len(common) >= 2 else curr_cli
+    prev3_cli = cli_m[common[-4]] if len(common) >= 4 else prev_cli
+    cli_mom = round(curr_cli - prev_cli, 2)
+    cli_3m_diff = round(curr_cli - prev3_cli, 2)
+
+    # HP 필터 추세선 (월간 시계열 + 당월 실시간 코스피 결합, lambda=14400)
+    k_months_sorted = sorted(kospi_m.keys())
+    hp_input = [kospi_m[k] for k in k_months_sorted] + [curr_kospi]
+    hp_trend_series = _hp_filter(hp_input, 14400.0)
+    hp_fair = round(hp_trend_series[-1], 2)
+    hp_gap = round((curr_kospi - hp_fair) / hp_fair * 100.0, 2) if hp_fair > 0 else 0.0
+
+    # 1년 전 기준 코스피 (선행지수 YoY 역산용)
+    now_y = datetime.now().year
+    now_m = datetime.now().month
+    ym_1y_ago = f"{now_y - 1}{now_m:02d}"
+    base_1y_kospi = kospi_m.get(ym_1y_ago) or kospi_m.get(f"{int(latest_ym[:4]) - 1}{latest_ym[4:6]}", curr_kospi)
+
+    def build_window_models(sub_months):
+        # 1) 일평균 수출 회귀: Y = a + b * DailyExport
+        a_exp, b_exp, r_exp, r2_exp = _ols1([dexp[k] for k in sub_months], [kospi_m[k] for k in sub_months])
+        fair_exp = round(a_exp + b_exp * curr_dexp, 2)
+        gap_exp = round((curr_kospi - fair_exp) / fair_exp * 100.0, 2)
+
+        # 2) 명목 GDP & M2 로그-선형 다중회귀: ln(KOSPI) = b0 + b1*ln(GDP) + b2*ln(M2)
+        b0_gm, b1_gdp, b2_m2, r2_gm = _ols2(
+            [math.log(max(1.0, gdp_tril[k])) for k in sub_months],
+            [math.log(max(1.0, m2_tril[k])) for k in sub_months],
+            [math.log(max(100.0, kospi_m[k])) for k in sub_months]
+        )
+        fair_gm = round(math.exp(b0_gm + b1_gdp * math.log(curr_gdp) + b2_m2 * math.log(curr_m2)), 2)
+        gap_gm = round((curr_kospi - fair_gm) / fair_gm * 100.0, 2)
+
+        # 3) 경기선행지수 순환변동치 ↔ 코스피 YoY(%) 회귀
+        yoy_sub = [k for k in sub_months if f"{int(k[:4]) - 1}{k[4:6]}" in kospi_m]
+        a_cli, b_cli, r_cli, r2_cli = _ols1(
+            [cli_m[k] for k in yoy_sub],
+            [(kospi_m[k] / kospi_m[f"{int(k[:4]) - 1}{k[4:6]}"] - 1.0) * 100.0 for k in yoy_sub]
+        )
+        implied_yoy = a_cli + b_cli * curr_cli
+        fair_cli = round(max(1500.0, base_1y_kospi * (1.0 + implied_yoy / 100.0)), 2)
+        gap_cli = round((curr_kospi - fair_cli) / fair_cli * 100.0, 2)
+
+        # 기본 균형 가중치(수출 35% + GDP·M2 35% + HP필터 20% + 선행지수 10%) 기준 과거 괴리율 분포 계산
+        hp_map = {k_months_sorted[i]: hp_trend_series[i] for i in range(len(k_months_sorted))}
+        hist_gaps = []
+        for k in sub_months:
+            fe = a_exp + b_exp * dexp[k]
+            fg = math.exp(b0_gm + b1_gdp * math.log(gdp_tril[k]) + b2_m2 * math.log(m2_tril[k]))
+            fh = hp_map.get(k, kospi_m[k])
+            prev_yr_k = kospi_m.get(f"{int(k[:4]) - 1}{k[4:6]}", kospi_m[k])
+            fc = max(1500.0, prev_yr_k * (1.0 + (a_cli + b_cli * cli_m[k]) / 100.0))
+            comp_f = 0.35 * fe + 0.35 * fg + 0.20 * fh + 0.10 * fc
+            if comp_f > 0:
+                hist_gaps.append((kospi_m[k] - comp_f) / comp_f * 100.0)
+
+        comp_fair = round(0.35 * fair_exp + 0.35 * fair_gm + 0.20 * hp_fair + 0.10 * fair_cli, 2)
+        comp_gap = round((curr_kospi - comp_fair) / comp_fair * 100.0, 2)
+
+        mean_g = sum(hist_gaps) / len(hist_gaps) if hist_gaps else 0.0
+        std_g = math.sqrt(sum((g - mean_g) ** 2 for g in hist_gaps) / max(1, len(hist_gaps))) or 10.0
+        z_score = round((comp_gap - mean_g) / std_g, 2)
+        pct_rank = round(sum(1 for g in hist_gaps if g <= comp_gap) / max(1, len(hist_gaps)) * 100.0, 1)
+
+        return {
+            "compositeFair": comp_fair,
+            "compositeGapPct": comp_gap,
+            "zScore": z_score,
+            "percentile": pct_rank,
+            "models": {
+                "export": {
+                    "name": "일평균 수출 모델",
+                    "fair": fair_exp,
+                    "gapPct": gap_exp,
+                    "corr": r_exp,
+                    "r2": r2_exp,
+                    "inputLabel": f"일평균 {curr_dexp:.2f}억$ ({latest_ym[:4]}.{latest_ym[4:]})",
+                    "coef": {"a": round(a_exp, 3), "b": round(b_exp, 3)}
+                },
+                "gdpM2": {
+                    "name": "명목 GDP · M2 모델",
+                    "fair": fair_gm,
+                    "gapPct": gap_gm,
+                    "r2": r2_gm,
+                    "inputLabel": f"GDP {curr_gdp:,.0f}조 · M2 {curr_m2:,.0f}조",
+                    "coef": {"b0": round(b0_gm, 5), "bGdp": round(b1_gdp, 5), "bM2": round(b2_m2, 5)}
+                },
+                "hpFilter": {
+                    "name": "HP 필터 추세 모델",
+                    "fair": hp_fair,
+                    "gapPct": hp_gap,
+                    "inputLabel": "장기 추세선 (가중치 상한 20%)",
+                    "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
+                },
+                "cli": {
+                    "name": "경기선행지수 모델",
+                    "fair": fair_cli,
+                    "gapPct": gap_cli,
+                    "corr": r_cli,
+                    "r2": r2_cli,
+                    "inputLabel": f"순환변동치 {curr_cli:.1f} (전월비 {cli_mom:+.1f}p)",
+                    "coef": {"a": round(a_cli, 3), "b": round(b_cli, 3), "base1y": round(base_1y_kospi, 2)}
+                }
+            }
+        }
+
+    win_10y = build_window_models(common[-120:])
+    win_full = build_window_models(common)
+
+    # ⚡ 발표 시차(Lag) 극복용 실시간 Nowcast 추정치 산출
+    nsi_recent20 = [x['value'] for x in raw_nsi[-20:]] if len(raw_nsi) >= 20 else [95.0]
+    nsi_prev20 = [x['value'] for x in raw_nsi[-40:-20]] if len(raw_nsi) >= 40 else nsi_recent20
+    nsi_avg = round(sum(nsi_recent20) / len(nsi_recent20), 2)
+    nsi_diff = round(nsi_avg - (sum(nsi_prev20) / len(nsi_prev20)), 2)
+    sp_10_1 = ind.get('spread_10y_1y', ind.get('spread', 0.1))
+    sox_r = ind.get('sox_ratio', 0.0)
+
+    # NSI 변화, 장단기 금리차(10Y-1Y), 미 반도체 모멘텀으로 당월 CLI 변화량 및 수출 증감률 Nowcast
+    est_cli_delta = round(0.45 * cli_mom + 0.04 * (nsi_avg - 100.0) + 0.03 * nsi_diff + 0.12 * (sp_10_1 - 0.15), 2)
+    est_cli_delta = max(-0.8, min(0.8, est_cli_delta))
+    est_cli = round(curr_cli + est_cli_delta, 2)
+
+    est_exp_growth_pct = round(max(-8.0, min(8.0, 0.25 * (nsi_avg - 98.0) + 0.35 * sox_r)), 2)
+    est_dexp = round(curr_dexp * (1.0 + est_exp_growth_pct / 100.0), 2)
+
+    c10 = win_10y['models']
+    nc_fair_exp = c10['export']['coef']['a'] + c10['export']['coef']['b'] * est_dexp
+    nc_fair_gm = c10['gdpM2']['fair'] * 1.004  # 월평균 M2 자연증가분(~0.4%) 반영
+    nc_fair_cli = max(1500.0, c10['cli']['coef']['base1y'] * (1.0 + (c10['cli']['coef']['a'] + c10['cli']['coef']['b'] * est_cli) / 100.0))
+    nc_comp_fair = round(0.35 * nc_fair_exp + 0.35 * nc_fair_gm + 0.20 * hp_fair + 0.10 * nc_fair_cli, 2)
+    nc_comp_gap = round((curr_kospi - nc_comp_fair) / nc_comp_fair * 100.0, 2)
+
+    # 🧭 가치(괴리율) × 방향(선행지수 순환변동치 & Nowcast 모멘텀) 4분면 판정
+    # 선행지수가 전월비 상승(>0)이고 Nowcast도 양호하면 방향 상승, 아니면 하락/둔화
+    dir_score = round(cli_mom * 50.0 + est_cli_delta * 35.0 + (nsi_avg - 100.0) * 1.5, 1)
+    is_dir_up = (cli_mom > 0 and est_cli_delta >= 0) or (dir_score > 5.0)
+    is_undervalued = win_10y['compositeGapPct'] < 0
+
+    if is_undervalued and is_dir_up:
+        q_code, q_color = "Q1_BUY", "green"
+        q_title = "🟢 [1사분면] 저평가 + 선행지수 상승 (적극 매수)"
+        q_weight = "권장 주식 비중 60~75% 확대"
+        q_desc = "적정가 대비 저평가와 경기선행 모멘텀 상승 전환이 맞물린 최적의 추세 상승 구간입니다."
+    elif is_undervalued and not is_dir_up:
+        q_code, q_color = "Q2_WAIT", "orange"
+        q_title = "🟡 [2사분면] 저평가 + 선행지수 둔화 (분할 관망)"
+        q_weight = "현금 비중 유지 · 단기 반등만 대응"
+        q_desc = "가격은 적정가 대비 저렴해졌으나 경기선행지수가 둔화 국면이어서 박스권·추가 조정 가능성이 있습니다. 선행지수 반등 확인 전까지 추격 매수를 자제하세요."
+    elif not is_undervalued and is_dir_up:
+        q_code, q_color = "Q3_HOLD", "blue"
+        q_title = "🔵 [3사분면] 고평가 + 선행지수 상승 (보유 · 분할 익절)"
+        q_weight = "추격 매수 금지 · 점진적 차익실현"
+        q_desc = "경기 확장세에 힘입은 낙관 장세이나 적정가치를 상회 중입니다. 괴리율 확대 시 분할 익절로 대응하세요."
+    else:
+        q_code, q_color = "Q4_RISK", "red"
+        q_title = "🔴 [4사분면] 고평가 + 선행지수 하락 (위험 경보)"
+        q_weight = "주식 비중 20% 이하 축소 권고"
+        q_desc = "고평가 상태에서 경기선행지수마저 꺾인 가장 위험한 국면입니다. 현금·채권 안전자산 비중을 최대로 높이세요."
+
+    # 최근 36개월 실제 코스피 vs 종합 적정 코스피 미니 트래커용 시계열
+    recent36 = common[-36:]
+    ce = c10['export']['coef']
+    cg = c10['gdpM2']['coef']
+    cc = c10['cli']['coef']
+    hp_map_all = {k_months_sorted[i]: hp_trend_series[i] for i in range(len(k_months_sorted))}
+    history_track = []
+    for k in recent36:
+        fe = ce['a'] + ce['b'] * dexp[k]
+        fg = math.exp(cg['b0'] + cg['bGdp'] * math.log(gdp_tril[k]) + cg['bM2'] * math.log(m2_tril[k]))
+        fh = hp_map_all.get(k, kospi_m[k])
+        pyk = kospi_m.get(f"{int(k[:4]) - 1}{k[4:6]}", kospi_m[k])
+        fc = max(1500.0, pyk * (1.0 + (cc['a'] + cc['b'] * cli_m[k]) / 100.0))
+        cf = round(0.35 * fe + 0.35 * fg + 0.20 * fh + 0.10 * fc, 1)
+        history_track.append({
+            "ym": f"{k[:4]}-{k[4:6]}",
+            "actual": round(kospi_m[k], 1),
+            "fair": cf,
+            "cli": cli_m[k]
+        })
+
+    return {
+        "updatedMonth": f"{latest_ym[:4]}-{latest_ym[4:6]}",
+        "currentKospi": round(curr_kospi, 2),
+        "inputs": {
+            "dailyExport": curr_dexp,
+            "gdpTril": curr_gdp,
+            "m2Tril": curr_m2,
+            "cli": curr_cli,
+            "cliMom": cli_mom,
+            "cli3mDiff": cli_3m_diff,
+            "nsi20dAvg": nsi_avg,
+            "nsiDiff": nsi_diff,
+            "spread10y1y": sp_10_1
+        },
+        "presets": {
+            "balanced": {"label": "균형 기본 모드", "weights": {"export": 0.35, "gdpM2": 0.35, "hpFilter": 0.20, "cli": 0.10}},
+            "swing":    {"label": "단기 스윙 모드", "weights": {"export": 0.45, "gdpM2": 0.15, "hpFilter": 0.20, "cli": 0.20}},
+            "longterm": {"label": "중장기 자산배분", "weights": {"export": 0.30, "gdpM2": 0.50, "hpFilter": 0.10, "cli": 0.10}}
+        },
+        "windows": {
+            "10y": win_10y,
+            "full": win_full
+        },
+        "nowcast": {
+            "estCli": est_cli,
+            "estCliDelta": est_cli_delta,
+            "estDailyExport": est_dexp,
+            "estExpGrowthPct": est_exp_growth_pct,
+            "nowcastFair": nc_comp_fair,
+            "nowcastGapPct": nc_comp_gap,
+            "directionLabel": "↗ 선행 반등 시도" if est_cli_delta > 0.05 else ("↘ 선행 둔화 지속" if est_cli_delta < -0.05 else "→ 보합 탐색")
+        },
+        "quadrant": {
+            "code": q_code,
+            "color": q_color,
+            "title": q_title,
+            "weightGuide": q_weight,
+            "desc": q_desc,
+            "isUndervalued": is_undervalued,
+            "isDirUp": is_dir_up,
+            "directionScore": dir_score
+        },
+        "history36m": history_track
+    }
+
+
 def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign_daily, ind, valuation):
     """
     🎯 실전 매수 타점 5대 체크리스트 & 종합 스코어(0~100점) 및 권장 현금/주식 비중 산출
@@ -1506,6 +1894,18 @@ def main():
 
     dangjamsa_report = fetch_dangjamsa_report(cached_data.get('dangjamsaReport'))
 
+    # 7-1. 김영익 거시 적정코스피 4대 모델 · 가치×방향 4분면 · Nowcast 산출
+    macro_compass = fetch_macro_valuation_compass(
+        API_KEY, curr_kospi, raw_data, indicators, cached_data.get('macroCompass')
+    )
+    if macro_compass:
+        w10 = macro_compass['windows']['10y']
+        print(
+            f"✓ 거시 적정코스피(10Y): 적정 {w10['compositeFair']}P vs 현재 {curr_kospi}P "
+            f"({w10['compositeGapPct']:+.2f}%, 백분위 {w10['percentile']}%) | "
+            f"{macro_compass['quadrant']['title']}"
+        )
+
     # 8. 당잠사 리포트 + 수급/차트 + 상승장 조건 통합 3줄 실전 논평 생성
     curr_ma20 = ma20_daily[-1] if (ma20_daily and ma20_daily[-1]) else curr_kospi
     commentary = generate_daily_commentary(
@@ -1536,6 +1936,7 @@ def main():
         "dailyCommentary": commentary,
         "drawdown": drawdown,
         "uptrendCheck": uptrend_check,
+        "macroCompass": macro_compass,
         "dangjamsaReport": dangjamsa_report,
         "newsFactors": news_factors,
 

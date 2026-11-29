@@ -837,6 +837,141 @@ a:hover { text-decoration: underline; }
   .hero-right { grid-template-columns: 1fr; }
   .factor-row { grid-template-columns: 1fr; gap: 8px; }
 }
+
+/* ========================================
+   🧭 김영익 거시 적정 가격표 & 가치×방향 4분면 & What-If 시뮬레이터
+   ======================================== */
+.compass-card {
+  background: linear-gradient(140deg, #0e1a35 0%, #081020 100%);
+  border: 2px solid rgba(0, 214, 143, 0.42);
+  border-radius: 16px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 32px rgba(0,0,0,0.4);
+}
+.compass-head {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px;
+  padding-bottom: 14px; margin-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.compass-title {
+  font-size: 1.22rem; font-weight: 900; color: #ffffff;
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+}
+.compass-toggles { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+. pill-group, .pill-group {
+  display: inline-flex; background: #0a1224; border: 1px solid var(--border-light);
+  border-radius: 9px; padding: 3px; gap: 3px;
+}
+.pill-btn {
+  border: none; background: transparent; color: #94a3b8;
+  font-size: 0.83rem; font-weight: 800; padding: 6px 11px; border-radius: 7px;
+  cursor: pointer; transition: all 0.18s; white-space: nowrap;
+}
+.pill-btn:hover { color: #ffffff; }
+.pill-btn.active { background: #8b5cf6; color: #ffffff; box-shadow: 0 0 10px rgba(139,92,246,0.45); }
+.pill-btn.active-cyan { background: #00b894; color: #041310; font-weight: 900; }
+
+.compass-grid {
+  display: grid; grid-template-columns: 1.12fr 1fr; gap: 20px; align-items: stretch;
+}
+.pricetag-panel, .quad-panel {
+  background: rgba(6, 11, 24, 0.72);
+  border: 1px solid var(--border-light);
+  border-radius: 14px;
+  padding: 18px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+}
+.pt-main {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+  background: #0d172e; border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+}
+.pt-col { display: flex; flex-direction: column; gap: 2px; }
+.pt-lbl { font-size: 0.82rem; font-weight: 800; color: #94a3b8; }
+.pt-num { font-size: 1.85rem; font-weight: 900; color: #ffffff; letter-spacing: -0.02em; }
+.pt-gap-badge {
+  font-size: 1.12rem; font-weight: 900; padding: 8px 15px; border-radius: 10px;
+  border: 1.5px solid transparent; text-align: center;
+}
+.pt-gap-badge.cheap { background: rgba(0,214,143,0.18); color: #00f5a0; border-color: rgba(0,214,143,0.5); }
+.pt-gap-badge.dear  { background: rgba(255,77,94,0.18); color: #ff6b7a; border-color: rgba(255,77,94,0.5); }
+
+.pct-box { display: flex; flex-direction: column; gap: 6px; }
+.pct-head { display: flex; justify-content: space-between; font-size: 0.86rem; font-weight: 800; color: #cbd5e1; }
+.pct-track {
+  position: relative; height: 12px; border-radius: 6px;
+  background: linear-gradient(90deg, #00d68f 0%, #3b82f6 35%, #ffb020 70%, #ff4d5e 100%);
+  margin: 6px 0 4px;
+}
+.pct-pin {
+  position: absolute; top: -6px; transform: translateX(-50%);
+  width: 14px; height: 24px; border-radius: 4px;
+  background: #ffffff; border: 2.5px solid #060b18;
+  box-shadow: 0 0 10px rgba(255,255,255,0.9); transition: left 0.4s ease;
+}
+
+.model4-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.m4-card {
+  background: #0d172e; border: 1px solid var(--border); border-radius: 10px;
+  padding: 11px 13px; display: flex; flex-direction: column; gap: 4px;
+}
+.m4-top { display: flex; justify-content: space-between; align-items: center; font-size: 0.84rem; font-weight: 900; color: #e2e8f0; }
+.m4-w { font-size: 0.76rem; font-weight: 800; color: #c4b5fd; background: rgba(139,92,246,0.16); padding: 2px 7px; border-radius: 5px; }
+.m4-mid { display: flex; justify-content: space-between; align-items: baseline; gap: 6px; }
+.m4-fair { font-size: 1.15rem; font-weight: 900; color: #ffd166; }
+.m4-gap { font-size: 0.92rem; font-weight: 900; }
+.m4-sub { font-size: 0.78rem; font-weight: 700; color: #94a3b8; }
+
+/* 2×2 4분면 매트릭스 */
+.quad-matrix {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+}
+.q-cell {
+  border: 1.5px solid var(--border);
+  border-radius: 11px; padding: 12px 13px;
+  background: rgba(13, 23, 46, 0.55);
+  opacity: 0.48; transition: all 0.25s;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.q-cell .q-name { font-size: 0.92rem; font-weight: 900; }
+.q-cell .q-cond { font-size: 0.78rem; font-weight: 700; color: #94a3b8; }
+.q-cell .q-act  { font-size: 0.82rem; font-weight: 800; color: #cbd5e1; margin-top: 2px; }
+.q-cell.active {
+  opacity: 1; transform: translateY(-1px);
+  box-shadow: 0 0 22px rgba(255,255,255,0.12);
+}
+.q-cell.q1.active { border-color: #00f5a0; background: rgba(0,214,143,0.16); }
+.q-cell.q2.active { border-color: #ffd166; background: rgba(255,176,32,0.16); }
+.q-cell.q3.active { border-color: #60a5fa; background: rgba(59,130,246,0.16); }
+.q-cell.q4.active { border-color: #ff6b7a; background: rgba(255,77,94,0.16); }
+
+.nowcast-bar {
+  background: rgba(139, 92, 246, 0.11);
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  border-radius: 10px; padding: 11px 14px;
+  font-size: 0.88rem; font-weight: 700; color: #e2e8f0; line-height: 1.55;
+}
+
+/* 🎛️ What-If 슬라이더 */
+.whatif-grid {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; align-items: center;
+}
+.wi-sliders { display: flex; flex-direction: column; gap: 12px; }
+.wi-row { display: flex; flex-direction: column; gap: 4px; }
+.wi-lbl { display: flex; justify-content: space-between; font-size: 0.92rem; font-weight: 800; color: #e2e8f0; }
+.wi-row input[type="range"] { width: 100%; accent-color: #00d68f; cursor: pointer; height: 8px; }
+.wi-result {
+  background: #0d172e; border: 1.5px solid rgba(0,214,143,0.45); border-radius: 12px;
+  padding: 18px; text-align: center; display: flex; flex-direction: column; gap: 8px;
+}
+
+@media (max-width: 1100px) {
+  .compass-grid, .whatif-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .model4-grid, .quad-matrix { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
@@ -912,6 +1047,131 @@ a:hover { text-decoration: underline; }
         <div class="kpi-sub" id="kpiFxSub">-</div>
       </div>
     </div>
+  </section>
+
+  <!-- 🧭 1-2. 김영익 거시 적정 가격표(OO% 저렴/비쌈) & 가치×방향 4분면 나침반 -->
+  <section class="compass-card" id="secMacroCompass">
+    <div class="compass-head">
+      <div class="compass-title">
+        <span>🧭 코스피 거시 적정 가격표 &amp; 방향성 4분면 나침반</span>
+        <span class="commentary-badge" id="elMacroMonthBadge">ECOS 공식 거시지표 연동</span>
+      </div>
+      <div class="compass-toggles">
+        <div class="pill-group" id="grpPreset">
+          <button class="pill-btn active" onclick="setMacroPreset('balanced',this)">균형 기본</button>
+          <button class="pill-btn" onclick="setMacroPreset('swing',this)">단기 스윙</button>
+          <button class="pill-btn" onclick="setMacroPreset('longterm',this)">중장기 배분</button>
+        </div>
+        <div class="pill-group" id="grpWindow">
+          <button class="pill-btn active-cyan" onclick="setMacroWindow('10y',this)">최근 10년 회귀</button>
+          <button class="pill-btn" onclick="setMacroWindow('full',this)">22년 전체 회귀</button>
+        </div>
+        <div class="pill-group" id="grpNowcast">
+          <button class="pill-btn active" onclick="setMacroNowcast(false,this)">공식 확정치</button>
+          <button class="pill-btn" onclick="setMacroNowcast(true,this)">⚡ 실시간 Nowcast</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="compass-grid">
+      <!-- 좌측: 적정 가격표 계기판 + 백분위 바 + 4대 모델 분해 -->
+      <div class="pricetag-panel">
+        <div class="pt-main">
+          <div class="pt-col">
+            <span class="pt-lbl">현재 코스피</span>
+            <span class="pt-num" id="mcCurrKospi">-</span>
+          </div>
+          <div style="font-size:1.3rem;color:#64748b;font-weight:900;">VS</div>
+          <div class="pt-col">
+            <span class="pt-lbl" id="mcFairLabel">종합 적정 코스피</span>
+            <span class="pt-num" style="color:#ffd166;" id="mcCompFair">-</span>
+          </div>
+          <div class="pt-gap-badge cheap" id="mcGapBadge">괴리율 계산중…</div>
+        </div>
+
+        <div class="pct-box">
+          <div class="pct-head">
+            <span>📊 과거 분포 내 현재 위치 (백분위 · Z-Score)</span>
+            <span id="mcPctText" style="color:#ffd166;">-</span>
+          </div>
+          <div class="pct-track">
+            <div class="pct-pin" id="mcPctPin" style="left:50%;"></div>
+          </div>
+          <div class="pbr-ticks">
+            <span style="color:#00d68f;">하위 5% (극단 저평가)</span>
+            <span>중립 (50%)</span>
+            <span style="color:#ff6b7a;">상위 95% (극단 과열)</span>
+          </div>
+        </div>
+
+        <div class="model4-grid" id="mcModel4Grid">
+          <div class="m4-card"><div class="m4-top">모델 데이터를 불러오는 중…</div></div>
+        </div>
+      </div>
+
+      <!-- 우측: 가치 × 경기방향 4분면 신호등 & Nowcast 배지 -->
+      <div class="quad-panel">
+        <div>
+          <div style="font-size:0.86rem;font-weight:900;color:#c4b5fd;margin-bottom:6px;">🎯 가치(괴리율) × 경기방향(선행지수) 2차원 판정</div>
+          <div class="verdict-banner v-orange" id="mcQuadBanner" style="font-size:1.05rem;">4분면 분석 중…</div>
+          <div id="mcQuadDesc" style="margin-top:8px;font-size:0.9rem;font-weight:700;color:#cbd5e1;line-height:1.5;">-</div>
+        </div>
+
+        <div class="quad-matrix">
+          <div class="q-cell q1" id="qCell_Q1_BUY">
+            <div class="q-name" style="color:#00f5a0;">🟢 1사분면: 적극 매수</div>
+            <div class="q-cond">저평가 + 선행지수 상승 ↗</div>
+            <div class="q-act">주식 비중 60~75% 확대</div>
+          </div>
+          <div class="q-cell q3" id="qCell_Q3_HOLD">
+            <div class="q-name" style="color:#60a5fa;">🔵 3사분면: 보유·분할익절</div>
+            <div class="q-cond">고평가 + 선행지수 상승 ↗</div>
+            <div class="q-act">추격매수 금지 · 점진 익절</div>
+          </div>
+          <div class="q-cell q2" id="qCell_Q2_WAIT">
+            <div class="q-name" style="color:#ffd166;">🟡 2사분면: 분할 관망</div>
+            <div class="q-cond">저평가 + 선행지수 둔화 ↘</div>
+            <div class="q-act">현금 유지 · 단기반등만 대응</div>
+          </div>
+          <div class="q-cell q4" id="qCell_Q4_RISK">
+            <div class="q-name" style="color:#ff6b7a;">🔴 4사분면: 위험 경보</div>
+            <div class="q-cond">고평가 + 선행지수 하락 ↘</div>
+            <div class="q-act">주식 비중 20% 이하 축소</div>
+          </div>
+        </div>
+
+        <div class="nowcast-bar" id="mcNowcastBox">
+          ⚡ <b>발표 시차 보완 실시간 추정(Nowcast):</b> 계산 중…
+        </div>
+      </div>
+    </div>
+
+    <!-- 접이식 What-If 시나리오 슬라이더 -->
+    <details class="heads" style="margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.09);">
+      <summary style="font-size:0.96rem;color:#00f5a0;font-weight:900;">🎛️ What-If 시나리오 시뮬레이터 (수출·통화량·선행지수 변화 시 미래 적정 코스피 계산)</summary>
+      <div class="whatif-grid" style="margin-top:14px;">
+        <div class="wi-sliders">
+          <div class="wi-row">
+            <div class="wi-lbl"><span>📦 월간 일평균 수출액 (억 달러)</span><b id="wiExpVal" style="color:#ffd166;">-</b></div>
+            <input type="range" id="wiExpSlider" min="30" max="85" step="0.5" value="55.5" oninput="updateWhatIf()">
+          </div>
+          <div class="wi-row">
+            <div class="wi-lbl"><span>💰 광의통화(M2) · 명목GDP 성장 가정 (%)</span><b id="wiM2Val" style="color:#ffd166;">0%</b></div>
+            <input type="range" id="wiM2Slider" min="-10" max="20" step="0.5" value="0" oninput="updateWhatIf()">
+          </div>
+          <div class="wi-row">
+            <div class="wi-lbl"><span>📈 경기선행지수 순환변동치 (기준=100)</span><b id="wiCliVal" style="color:#ffd166;">-</b></div>
+            <input type="range" id="wiCliSlider" min="96" max="107" step="0.1" value="104.1" oninput="updateWhatIf()">
+          </div>
+        </div>
+        <div class="wi-result">
+          <div style="font-size:0.86rem;font-weight:800;color:#94a3b8;">시뮬레이션 미래 적정 코스피</div>
+          <div style="font-size:2.2rem;font-weight:900;color:#00f5a0;" id="wiFairOut">-</div>
+          <div style="font-size:1rem;font-weight:900;" id="wiGapOut">-</div>
+          <button class="pill-btn active" style="align-self:center;margin-top:4px;" onclick="resetWhatIf()">🔄 현재 실제 수치로 리셋</button>
+        </div>
+      </div>
+    </details>
   </section>
 
   <!-- 📰 2. 외부(글로벌) · 내부(국내) 요인 한줄 평가 -->
@@ -1397,6 +1657,10 @@ const S = {
   buyStrategy: null,
   drawdown: {},
   uptrendCheck: null,
+  macroCompass: null,
+  mcPreset: 'balanced',
+  mcWindow: '10y',
+  mcUseNowcast: false,
   newsFactors: {}
 };
 
@@ -2813,6 +3077,194 @@ function renderNewsFactors(){
 }
 
 // ========================================
+// 🧭 김영익 거시 적정 가격표 · 4분면 나침반 · Nowcast · What-If 시뮬레이터 렌더링
+// ========================================
+function renderMacroCompass(){
+  const MC = S.macroCompass;
+  if (!MC || !$('mcCurrKospi')) return;
+
+  const winKey = S.mcWindow || '10y';
+  const W = (MC.windows && MC.windows[winKey]) ? MC.windows[winKey] : MC.windows['10y'];
+  if (!W) return;
+
+  const presetObj = (MC.presets && MC.presets[S.mcPreset]) ? MC.presets[S.mcPreset] : { label: '균형 기본', weights: { export: 0.35, gdpM2: 0.35, hpFilter: 0.20, cli: 0.10 } };
+  const wts = presetObj.weights;
+  const M = W.models;
+  const currK = MC.currentKospi || (S.ind && S.ind.kospi) || 0;
+
+  if ($('elMacroMonthBadge')) {
+    $('elMacroMonthBadge').textContent = `ECOS 공식 (${MC.updatedMonth} 확정 + 일간 Nowcast)`;
+  }
+
+  // 모드 가중치 및 Nowcast 여부에 따른 적정 코스피 재계산
+  let fExp = M.export.fair;
+  let fGm  = M.gdpM2.fair;
+  let fHp  = M.hpFilter.fair;
+  let fCli = M.cli.fair;
+
+  if (S.mcUseNowcast && MC.nowcast) {
+    const nc = MC.nowcast;
+    fExp = M.export.coef.a + M.export.coef.b * nc.estDailyExport;
+    fGm  = M.gdpM2.fair * 1.004;
+    fCli = Math.max(1500, M.cli.coef.base1y * (1 + (M.cli.coef.a + M.cli.coef.b * nc.estCli) / 100));
+  }
+
+  const compFair = wts.export * fExp + wts.gdpM2 * fGm + wts.hpFilter * fHp + wts.cli * fCli;
+  const compGap = compFair > 0 ? ((currK - compFair) / compFair) * 100 : 0;
+
+  $('mcCurrKospi').textContent = `${Number(currK).toLocaleString(undefined, { maximumFractionDigits: 1 })}P`;
+  $('mcFairLabel').textContent = `${S.mcUseNowcast ? '⚡ Nowcast ' : ''}적정가 (${presetObj.label})`;
+  $('mcCompFair').textContent = `${Math.round(compFair).toLocaleString()}P`;
+
+  const gb = $('mcGapBadge');
+  const isCheap = compGap < 0;
+  gb.className = 'pt-gap-badge ' + (isCheap ? 'cheap' : 'dear');
+  gb.textContent = `적정가 대비 ${Math.abs(compGap).toFixed(1)}% ${isCheap ? '저렴 (저평가)' : '비쌈 (고평가)'}`;
+
+  // 백분위 & Z-Score 핀
+  const pct = W.percentile ?? 50;
+  const zs = W.zScore ?? 0;
+  if ($('mcPctText')) {
+    $('mcPctText').textContent = `${winKey === '10y' ? '최근 10년' : '최근 22년'} 분포 하위 ${pct.toFixed(1)}% (Z = ${zs >= 0 ? '+' : ''}${zs.toFixed(2)}σ)`;
+  }
+  if ($('mcPctPin')) {
+    $('mcPctPin').style.left = `${Math.min(97, Math.max(3, pct))}%`;
+  }
+
+  // 4대 모델 분해 카드 렌더링
+  const items4 = [
+    { key: 'export',   fair: fExp, w: wts.export,   sub: S.mcUseNowcast ? `Nowcast 수출 ${MC.nowcast.estDailyExport}억$` : M.export.inputLabel },
+    { key: 'gdpM2',    fair: fGm,  w: wts.gdpM2,    sub: M.gdpM2.inputLabel },
+    { key: 'hpFilter', fair: fHp,  w: wts.hpFilter, sub: M.hpFilter.inputLabel },
+    { key: 'cli',      fair: fCli, w: wts.cli,      sub: S.mcUseNowcast ? `Nowcast 선행 ${MC.nowcast.estCli}` : M.cli.inputLabel }
+  ];
+  $('mcModel4Grid').innerHTML = items4.map(it => {
+    const md = M[it.key];
+    const g = it.fair > 0 ? ((currK - it.fair) / it.fair) * 100 : 0;
+    const col = g < 0 ? '#00f5a0' : '#ff6b7a';
+    const word = g < 0 ? '저렴' : '비쌈';
+    return `
+      <div class="m4-card">
+        <div class="m4-top"><span>${md.name}</span><span class="m4-w">가중치 ${Math.round(it.w * 100)}%</span></div>
+        <div class="m4-mid">
+          <span class="m4-fair">적정 ${Math.round(it.fair).toLocaleString()}P</span>
+          <span class="m4-gap" style="color:${col};">${g >= 0 ? '+' : ''}${g.toFixed(1)}% (${word})</span>
+        </div>
+        <div class="m4-sub">${it.sub}</div>
+      </div>
+    `;
+  }).join('');
+
+  // 4분면 동적 업데이트 (현재 선택된 가중치/Nowcast 기준 괴리율 & 방향성 반영)
+  const nc = MC.nowcast || {};
+  const inp = MC.inputs || {};
+  const isDirUp = S.mcUseNowcast ? (nc.estCliDelta > 0) : (MC.quadrant ? MC.quadrant.isDirUp : false);
+  let qCode, qColor, qTitle, qDesc;
+  if (isCheap && isDirUp) {
+    qCode = 'Q1_BUY'; qColor = 'green';
+    qTitle = '🟢 [1사분면] 저평가 + 선행지수 상승 ➔ 적극 매수 (주식 60%+)';
+    qDesc = '가격 저평가와 경기선행 반등이 겹친 최적 구간입니다. 차트 상승장 조건 확인과 함께 비중을 적극 확대하세요.';
+  } else if (isCheap && !isDirUp) {
+    qCode = 'Q2_WAIT'; qColor = 'orange';
+    qTitle = '🟡 [2사분면] 저평가 + 선행지수 둔화 ➔ 분할 관망 (현금 방어)';
+    qDesc = '적정가 대비 저렴해졌으나 선행지수가 둔화 중이어서 박스권·추가 조정 가능성이 있습니다. 현금을 지키며 추세 전환을 기다리세요.';
+  } else if (!isCheap && isDirUp) {
+    qCode = 'Q3_HOLD'; qColor = 'blue';
+    qTitle = '🔵 [3사분면] 고평가 + 선행지수 상승 ➔ 보유 · 분할 익절';
+    qDesc = '경기 확장에 힘입은 낙관 장세이나 적정가를 넘어섰습니다. 신규 추격 매수는 금하고 괴리율 확대 시 분할 익절하세요.';
+  } else {
+    qCode = 'Q4_RISK'; qColor = 'red';
+    qTitle = '🔴 [4사분면] 고평가 + 선행지수 하락 ➔ 위험 경보 (주식 20% 이하)';
+    qDesc = '고평가 상태에서 경기선행지수마저 꺾인 가장 위험한 구간입니다. 주식 비중을 20% 이하로 축소해 리스크를 방어하세요.';
+  }
+
+  $('mcQuadBanner').textContent = qTitle;
+  $('mcQuadBanner').className = `verdict-banner v-${qColor}`;
+  $('mcQuadDesc').textContent = qDesc;
+
+  ['Q1_BUY', 'Q2_WAIT', 'Q3_HOLD', 'Q4_RISK'].forEach(code => {
+    const el = $('qCell_' + code);
+    if (el) el.classList.toggle('active', code === qCode);
+  });
+
+  if ($('mcNowcastBox')) {
+    $('mcNowcastBox').innerHTML =
+      `⚡ <b>실시간 추정(Nowcast):</b> 선행지수 <b>${nc.estCli ?? '-'}</b> (${nc.directionLabel || '-'}) · ` +
+      `추정 일평균 수출 <b>${nc.estDailyExport ?? '-'}억$</b> · ` +
+      `뉴스심리 20일평균 <b>${inp.nsi20dAvg ?? '-'}</b> · 국고채(10Y-1Y) <b>${inp.spread10y1y >= 0 ? '+' : ''}${inp.spread10y1y ?? '-'}%p</b>`;
+  }
+
+  if (!S._whatIfInitialized) {
+    resetWhatIf(true);
+    S._whatIfInitialized = true;
+  } else {
+    updateWhatIf();
+  }
+}
+
+window.setMacroPreset = function(p, btn){
+  S.mcPreset = p;
+  $('grpPreset').querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderMacroCompass();
+};
+
+window.setMacroWindow = function(w, btn){
+  S.mcWindow = w;
+  $('grpWindow').querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active-cyan'));
+  if (btn) btn.classList.add('active-cyan');
+  renderMacroCompass();
+};
+
+window.setMacroNowcast = function(flag, btn){
+  S.mcUseNowcast = flag;
+  $('grpNowcast').querySelectorAll('.pill-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderMacroCompass();
+};
+
+window.updateWhatIf = function(){
+  const MC = S.macroCompass;
+  if (!MC || !$('wiExpSlider')) return;
+  const W = MC.windows[S.mcWindow || '10y'];
+  const M = W.models;
+  const wts = MC.presets[S.mcPreset || 'balanced'].weights;
+  const inp = MC.inputs;
+
+  const simExp = parseFloat($('wiExpSlider').value);
+  const simM2Pct = parseFloat($('wiM2Slider').value);
+  const simCli = parseFloat($('wiCliSlider').value);
+
+  $('wiExpVal').textContent = `${simExp.toFixed(1)}억 달러`;
+  $('wiM2Val').textContent = `${simM2Pct >= 0 ? '+' : ''}${simM2Pct.toFixed(1)}%`;
+  $('wiCliVal').textContent = simCli.toFixed(1);
+
+  const fExp = M.export.coef.a + M.export.coef.b * simExp;
+  const scaleGm = 1 + simM2Pct / 100;
+  const fGm = Math.exp(M.gdpM2.coef.b0 + M.gdpM2.coef.bGdp * Math.log(inp.gdpTril * scaleGm) + M.gdpM2.coef.bM2 * Math.log(inp.m2Tril * scaleGm));
+  const fHp = M.hpFilter.fair;
+  const fCli = Math.max(1500, M.cli.coef.base1y * (1 + (M.cli.coef.a + M.cli.coef.b * simCli) / 100));
+
+  const simFair = wts.export * fExp + wts.gdpM2 * fGm + wts.hpFilter * fHp + wts.cli * fCli;
+  const currK = MC.currentKospi || 1;
+  const upside = ((simFair - currK) / currK) * 100;
+
+  $('wiFairOut').textContent = `${Math.round(simFair).toLocaleString()}P`;
+  $('wiGapOut').textContent = `현재 지수(${Math.round(currK).toLocaleString()}P) 대비 ${upside >= 0 ? '+' : ''}${upside.toFixed(1)}% ${upside >= 0 ? '상승 여력' : '하방 괴리'}`;
+  $('wiGapOut').style.color = upside >= 0 ? '#00f5a0' : '#ff6b7a';
+};
+
+window.resetWhatIf = function(silent){
+  const MC = S.macroCompass;
+  if (!MC || !$('wiExpSlider')) return;
+  $('wiExpSlider').value = MC.inputs.dailyExport || 55.5;
+  $('wiM2Slider').value = 0;
+  $('wiCliSlider').value = MC.inputs.cli || 104.1;
+  updateWhatIf();
+  if (!silent) toast('🔄 현재 공식 경제지표 값으로 초기화되었습니다');
+};
+
+// ========================================
 // 🌎 글로벌 선행지표 & 실시간 밸류에이션 & 🎯 매수 타점 보드 렌더링
 // ========================================
 function renderGlobalAndValuation(){
@@ -3090,9 +3542,11 @@ async function loadData(){
     S.buyStrategy = json.buyStrategy || null;
     S.drawdown = json.drawdown || {};
     S.uptrendCheck = json.uptrendCheck || null;
+    S.macroCompass = json.macroCompass || null;
     S.newsFactors = json.newsFactors || {};
 
     renderHeroAndDrawdown();
+    renderMacroCompass();
     renderNewsFactors();
     renderGlobalAndValuation();
     renderBuyStrategy();

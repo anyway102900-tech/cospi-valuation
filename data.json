@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 08:45:14",
+  "updatedAt": "2026-11-29 21:24:50",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -37,7 +37,9 @@
     "sox_change": 411.85,
     "sox_ratio": 4.69,
     "us10y": 4.94,
-    "us10y_change": 0.09
+    "us10y_change": 0.09,
+    "treasury_10y": 3.937,
+    "spread_10y_1y": 0.32
   },
   "valuation": {
     "per": 8.18,
@@ -164,6 +166,393 @@
     "cond2Status": "fail",
     "cond2Label": "❌ 미충족 (-31.46%)"
   },
+  "macroCompass": {
+    "updatedMonth": "2026-09",
+    "currentKospi": 4915.68,
+    "inputs": {
+      "dailyExport": 55.53,
+      "gdpTril": 834.93,
+      "m2Tril": 4283.91,
+      "cli": 104.1,
+      "cliMom": -0.1,
+      "cli3mDiff": 0.3,
+      "nsi20dAvg": 94.75,
+      "nsiDiff": 1.74,
+      "spread10y1y": 0.32
+    },
+    "presets": {
+      "balanced": {
+        "label": "균형 기본 모드",
+        "weights": {
+          "export": 0.35,
+          "gdpM2": 0.35,
+          "hpFilter": 0.2,
+          "cli": 0.1
+        }
+      },
+      "swing": {
+        "label": "단기 스윙 모드",
+        "weights": {
+          "export": 0.45,
+          "gdpM2": 0.15,
+          "hpFilter": 0.2,
+          "cli": 0.2
+        }
+      },
+      "longterm": {
+        "label": "중장기 자산배분",
+        "weights": {
+          "export": 0.3,
+          "gdpM2": 0.5,
+          "hpFilter": 0.1,
+          "cli": 0.1
+        }
+      }
+    },
+    "windows": {
+      "10y": {
+        "compositeFair": 7314.97,
+        "compositeGapPct": -32.8,
+        "zScore": -2.5,
+        "percentile": 0.0,
+        "models": {
+          "export": {
+            "name": "일평균 수출 모델",
+            "fair": 8670.0,
+            "gapPct": -43.3,
+            "corr": 0.871,
+            "r2": 0.759,
+            "inputLabel": "일평균 55.53억$ (2026.09)",
+            "coef": {
+              "a": -1651.323,
+              "b": 185.869
+            }
+          },
+          "gdpM2": {
+            "name": "명목 GDP · M2 모델",
+            "fair": 6360.16,
+            "gapPct": -22.71,
+            "r2": 0.788,
+            "inputLabel": "GDP 835조 · M2 4,284조",
+            "coef": {
+              "b0": -2.77987,
+              "bGdp": 3.29793,
+              "bM2": -1.27336
+            }
+          },
+          "hpFilter": {
+            "name": "HP 필터 추세 모델",
+            "fair": 6407.86,
+            "gapPct": -23.29,
+            "inputLabel": "장기 추세선 (가중치 상한 20%)",
+            "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
+          },
+          "cli": {
+            "name": "경기선행지수 모델",
+            "fair": 7728.44,
+            "gapPct": -36.39,
+            "corr": 0.661,
+            "r2": 0.436,
+            "inputLabel": "순환변동치 104.1 (전월비 -0.1p)",
+            "coef": {
+              "a": -1994.568,
+              "b": 20.09,
+              "base1y": 3926.59
+            }
+          }
+        }
+      },
+      "full": {
+        "compositeFair": 6780.64,
+        "compositeGapPct": -27.5,
+        "zScore": -2.24,
+        "percentile": 0.0,
+        "models": {
+          "export": {
+            "name": "일평균 수출 모델",
+            "fair": 7438.33,
+            "gapPct": -33.91,
+            "corr": 0.886,
+            "r2": 0.785,
+            "inputLabel": "일평균 55.53억$ (2026.09)",
+            "coef": {
+              "a": -720.999,
+              "b": 146.936
+            }
+          },
+          "gdpM2": {
+            "name": "명목 GDP · M2 모델",
+            "fair": 6201.94,
+            "gapPct": -20.74,
+            "r2": 0.873,
+            "inputLabel": "GDP 835조 · M2 4,284조",
+            "coef": {
+              "b0": -0.88854,
+              "bGdp": 3.56032,
+              "bM2": -1.71362
+            }
+          },
+          "hpFilter": {
+            "name": "HP 필터 추세 모델",
+            "fair": 6407.86,
+            "gapPct": -23.29,
+            "inputLabel": "장기 추세선 (가중치 상한 20%)",
+            "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
+          },
+          "cli": {
+            "name": "경기선행지수 모델",
+            "fair": 7249.77,
+            "gapPct": -32.2,
+            "corr": 0.66,
+            "r2": 0.436,
+            "inputLabel": "순환변동치 104.1 (전월비 -0.1p)",
+            "coef": {
+              "a": -1784.887,
+              "b": 17.959,
+              "base1y": 3926.59
+            }
+          }
+        }
+      }
+    },
+    "nowcast": {
+      "estCli": 103.92,
+      "estCliDelta": -0.18,
+      "estDailyExport": 55.99,
+      "estExpGrowthPct": 0.83,
+      "nowcastFair": 7339.51,
+      "nowcastGapPct": -33.02,
+      "directionLabel": "↘ 선행 둔화 지속"
+    },
+    "quadrant": {
+      "code": "Q2_WAIT",
+      "color": "orange",
+      "title": "🟡 [2사분면] 저평가 + 선행지수 둔화 (분할 관망)",
+      "weightGuide": "현금 비중 유지 · 단기 반등만 대응",
+      "desc": "가격은 적정가 대비 저렴해졌으나 경기선행지수가 둔화 국면이어서 박스권·추가 조정 가능성이 있습니다. 선행지수 반등 확인 전까지 추격 매수를 자제하세요.",
+      "isUndervalued": true,
+      "isDirUp": false,
+      "directionScore": -19.2
+    },
+    "history36m": [
+      {
+        "ym": "2023-10",
+        "actual": 2278.0,
+        "fair": 2761.6,
+        "cli": 99.0
+      },
+      {
+        "ym": "2023-11",
+        "actual": 2535.3,
+        "fair": 2695.7,
+        "cli": 99.1
+      },
+      {
+        "ym": "2023-12",
+        "actual": 2655.3,
+        "fair": 2780.8,
+        "cli": 99.3
+      },
+      {
+        "ym": "2024-01",
+        "actual": 2497.1,
+        "fair": 2774.3,
+        "cli": 99.3
+      },
+      {
+        "ym": "2024-02",
+        "actual": 2642.4,
+        "fair": 2889.7,
+        "cli": 99.4
+      },
+      {
+        "ym": "2024-03",
+        "actual": 2746.6,
+        "fair": 2879.5,
+        "cli": 99.4
+      },
+      {
+        "ym": "2024-04",
+        "actual": 2692.1,
+        "fair": 2874.2,
+        "cli": 99.6
+      },
+      {
+        "ym": "2024-05",
+        "actual": 2636.5,
+        "fair": 2922.8,
+        "cli": 99.6
+      },
+      {
+        "ym": "2024-06",
+        "actual": 2797.8,
+        "fair": 3048.9,
+        "cli": 99.7
+      },
+      {
+        "ym": "2024-07",
+        "actual": 2770.7,
+        "fair": 2877.0,
+        "cli": 99.5
+      },
+      {
+        "ym": "2024-08",
+        "actual": 2674.3,
+        "fair": 2958.4,
+        "cli": 99.4
+      },
+      {
+        "ym": "2024-09",
+        "actual": 2593.3,
+        "fair": 3153.1,
+        "cli": 99.3
+      },
+      {
+        "ym": "2024-10",
+        "actual": 2556.2,
+        "fair": 3008.6,
+        "cli": 99.2
+      },
+      {
+        "ym": "2024-11",
+        "actual": 2455.9,
+        "fair": 3014.9,
+        "cli": 99.2
+      },
+      {
+        "ym": "2024-12",
+        "actual": 2399.5,
+        "fair": 3127.2,
+        "cli": 98.9
+      },
+      {
+        "ym": "2025-01",
+        "actual": 2517.4,
+        "fair": 2760.8,
+        "cli": 98.5
+      },
+      {
+        "ym": "2025-02",
+        "actual": 2532.8,
+        "fair": 3147.0,
+        "cli": 98.5
+      },
+      {
+        "ym": "2025-03",
+        "actual": 2481.1,
+        "fair": 3139.4,
+        "cli": 98.7
+      },
+      {
+        "ym": "2025-04",
+        "actual": 2556.6,
+        "fair": 3170.9,
+        "cli": 98.8
+      },
+      {
+        "ym": "2025-05",
+        "actual": 2697.7,
+        "fair": 3177.3,
+        "cli": 98.9
+      },
+      {
+        "ym": "2025-06",
+        "actual": 3071.7,
+        "fair": 3348.6,
+        "cli": 99.0
+      },
+      {
+        "ym": "2025-07",
+        "actual": 3245.4,
+        "fair": 3314.2,
+        "cli": 99.4
+      },
+      {
+        "ym": "2025-08",
+        "actual": 3186.0,
+        "fair": 3426.5,
+        "cli": 99.8
+      },
+      {
+        "ym": "2025-09",
+        "actual": 3424.6,
+        "fair": 3676.2,
+        "cli": 99.7
+      },
+      {
+        "ym": "2025-10",
+        "actual": 4107.5,
+        "fair": 3557.3,
+        "cli": 99.6
+      },
+      {
+        "ym": "2025-11",
+        "actual": 3926.6,
+        "fair": 3707.3,
+        "cli": 99.8
+      },
+      {
+        "ym": "2025-12",
+        "actual": 4214.2,
+        "fair": 3789.8,
+        "cli": 100.2
+      },
+      {
+        "ym": "2026-01",
+        "actual": 5224.4,
+        "fair": 4334.1,
+        "cli": 100.7
+      },
+      {
+        "ym": "2026-02",
+        "actual": 6244.1,
+        "fair": 4751.9,
+        "cli": 101.2
+      },
+      {
+        "ym": "2026-03",
+        "actual": 5052.5,
+        "fair": 5025.4,
+        "cli": 101.8
+      },
+      {
+        "ym": "2026-04",
+        "actual": 6598.9,
+        "fair": 5616.9,
+        "cli": 102.3
+      },
+      {
+        "ym": "2026-05",
+        "actual": 8476.1,
+        "fair": 5866.1,
+        "cli": 102.9
+      },
+      {
+        "ym": "2026-06",
+        "actual": 8476.5,
+        "fair": 6267.1,
+        "cli": 103.8
+      },
+      {
+        "ym": "2026-07",
+        "actual": 6595.4,
+        "fair": 6155.0,
+        "cli": 104.2
+      },
+      {
+        "ym": "2026-08",
+        "actual": 6820.0,
+        "fair": 6390.5,
+        "cli": 104.2
+      },
+      {
+        "ym": "2026-09",
+        "actual": 6838.0,
+        "fair": 7154.0,
+        "cli": 104.1
+      }
+    ]
+  },
   "dangjamsaReport": {
     "date": "2026-11-27",
     "fileName": "당잠사_심층분석_2026-11-27.pdf",
@@ -186,17 +575,17 @@
     ]
   },
   "newsFactors": {
-    "updatedAt": "2026-11-29 08:45",
+    "updatedAt": "2026-11-29 21:24",
     "external": {
       "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": 18,
+      "toneScore": 9,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 27,
-      "posCount": 16,
-      "negCount": 17,
-      "total": 57,
+      "themeCount": 25,
+      "posCount": 14,
+      "negCount": 18,
+      "total": 58,
       "headlines": [
         {
           "title": "뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감",
@@ -205,9 +594,15 @@
           "score": 5
         },
         {
-          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5scV9ZMHg4RFNmLW4zRXVLel9EZXl5LXVMbWYzQVljcVdxbnBPQ3Y0T1l4MElTREhQTmFFUzNtZ3ZheFh5ZHlsRDZ4MkZ5eHJzUGc?oc=5",
+          "title": "美 AI주 반등에 韓 증시도 훈풍 기대…반도체주 주목",
+          "source": "한국NGO신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SclNtVXU5aDZrc01BVC1LRHBZTTU0OGxnb2tWU1RKV25jTWZjVDVaMjVzTzlHMFl1ZDhCZmxRMnJHN082YUxQanpkR21XNmJuRkQ0UFNaRDRLQ21SZXVOanFhSmVDaV82?oc=5",
+          "score": 5
+        },
+        {
+          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
           "score": 5
         },
         {
@@ -227,20 +622,32 @@
           "source": "제민일보",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdV8yV1ZuVGNWWFI3X2w5Y1k1d0Y5MzlaNnVyZjkzSnRsTzVxZExudW9pdUdWdkN1Sk9RaC0yTmY0S1JkVTZEeHlqckstYWMzZlk4anVqU1ZDaEIxVkJlVEZQb05hZw?oc=5",
           "score": 5
+        },
+        {
+          "title": "나스닥 2만4000선 회복…뉴욕증시 연말 반등 시동",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90TzFLM2R6ZGs4U09QanNjdElGN05xTHFQVkppRkQ2N28zSktoMG8xcmxSNzVxZ3VjaEhUWDJNUC1hMEE5dUp1bVcyVGtKQ1lJUkhPLVRkczBpczBPTzd0S21qeG1rUQ?oc=5",
+          "score": 4
         }
       ]
     },
     "internal": {
-      "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"외국인 2조 ‘순매도’…반도체 동반 하락에 코스피 6500선 ‘뚝’\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
+      "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"SK하이닉스 급락에 낙인…금감원, ELS 10.8조 점검\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -1,
+      "toneScore": -14,
       "theme": "반도체·대형주 실적",
-      "themeCount": 11,
-      "posCount": 13,
-      "negCount": 17,
+      "themeCount": 10,
+      "posCount": 12,
+      "negCount": 19,
       "total": 53,
       "headlines": [
+        {
+          "title": "수익률 116%→15% 급락 ＇반토막＇…＂불모에 사로잡힌 코스피＂ 외신도 놀랐다",
+          "source": "한국경제TV",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TVnVfS194ckUyaUVJakZ0OUw5MVZtNFZaOExHVDRqOTBCWk1CV0MtdjlpQ05JOTBPekNxbTlmanlWSU0yck00VENRVDEyWnNSbWhHZG1nRUFOTV85bGNoTWdma20zdUxpWFRQN3IwU0lQVUswdlYw?oc=5",
+          "score": -6
+        },
         {
           "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
           "source": "연합뉴스",
@@ -254,22 +661,16 @@
           "score": 5
         },
         {
-          "title": "외인 돌아온 코스피, 반등 이어갈까…정부 부양 카드·젠슨 황 입 ‘주목’ [주간증시]",
-          "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwTVpXWWhrTGd6d25VOHJOZWhLMlRPMUFxekhxcHRPVTgyOExhWVZzVmpnM19veGtDZl9BVzNYWlBRRjQ4d2VDUUhjOW93c1lCRlB2eFpaVGNMRTg?oc=5",
-          "score": 4
-        },
-        {
           "title": "[증시전망] 반등 불씨 살린 코스피...5000선 회복 열쇠는",
           "source": "디지털투데이",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LcmhYaldscGg2clBkWHNHcXgzSnVtQTVELUFOeUhwRjMzVG83NEc2aEtIQlpvaVE2cEJGemRKdmVLVUVmSnV2dk8zRVNDYXVnZGdtcGJYaDh3cUxYZVc3clZ6MUR4dEJTLWxKYmtqNVFhSzQ?oc=5",
           "score": 4
         },
         {
-          "title": "코스피 고점 대비 47.6% 급락…개미들 “공매도 금지하라”",
-          "source": "애드뉴스인천",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sWmt3TlIxSU83Ui05UHJQTHFhdklmWW9jenJSQXBQaHRqblQwVVhFbXFIRV9pMkVwYl81WTFlOFNZRm1LUXFEaEd1NnMxcVdQNS1faDR3cjhfM0VaUHRvMGdkaHMtbndQSlNn?oc=5",
-          "score": -4
+          "title": "외인 돌아온 코스피, 반등 이어갈까…정부 부양 카드·젠슨 황 입 ‘주목’ [주간증시]",
+          "source": "에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwTVpXWWhrTGd6d25VOHJOZWhLMlRPMUFxekhxcHRPVTgyOExhWVZzVmpnM19veGtDZl9BVzNYWlBRRjQ4d2VDUUhjOW93c1lCRlB2eFpaVGNMRTg?oc=5",
+          "score": 4
         }
       ]
     }
