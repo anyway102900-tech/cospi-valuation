@@ -2,9 +2,11 @@ name: Daily Data Auto-Update
 
 on:
   schedule:
-    # 1차 실행: 평일 한국 시간 16:40 (07:40 UTC, 정각/30분 트래픽 몰림 회피)
+    # 1차 오전 실행: 매일(월~일) 한국 시간 10:15 (01:15 UTC, 아침 10시 전 업로드되는 당잠사 리포트 반영)
+    - cron: '15 1 * * *'
+    # 2차 장마감 실행: 평일 한국 시간 16:40 (07:40 UTC, 정각/30분 트래픽 몰림 회피)
     - cron: '40 7 * * 1-5'
-    # 2차 보조 실행: 평일 한국 시간 17:15 (08:15 UTC, 지연 방지용 이중 안전망)
+    # 3차 보조 실행: 평일 한국 시간 17:15 (08:15 UTC, 지연 방지용 이중 안전망)
     - cron: '15 8 * * 1-5'
   workflow_dispatch: # 필요 시 GitHub 웹에서 버튼 클릭으로 즉시 실행 가능
   repository_dispatch: # 외부 Web Cron (Cron-Job.org 등) 호출 시 100% 즉시 실행
@@ -26,6 +28,9 @@ jobs:
           python-version: '3.10'
 
       - name: 데이터 업데이트 스크립트 실행
+        env:
+          DANGJAMSA_BRIDGE_URL: ${{ secrets.DANGJAMSA_BRIDGE_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python update_data.py
 

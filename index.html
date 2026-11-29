@@ -938,20 +938,31 @@ a:hover { text-decoration: underline; }
     </div>
   </section>
 
-  <!-- 🌟 3. 오늘자 대시보드 맥락형 3줄 실전 논평 박스 -->
+  <!-- 🌟 3. 오늘자 대시보드 당잠사 리포트 연동 3줄 실전 논평 박스 -->
   <div class="commentary-box">
     <div class="commentary-header">
       <div class="commentary-title">
         <span>💡</span>
-        <span>오늘의 시장 종합 진단 &amp; 3줄 실전 논평 (누적 수급 · 추세 기반)</span>
+        <span>오늘의 시장 종합 진단 &amp; 3줄 실전 논평 (당잠사 리포트 · 수급 · 추세 통합)</span>
       </div>
-      <span class="commentary-badge" id="elCommBadge">🤖 중기추세 · 5일누적수급 · 권장비중 통합 진단</span>
+      <span class="commentary-badge" id="elCommBadge">📄 당잠사 리포트 반영 대기중</span>
     </div>
     <div class="commentary-list">
       <div class="comm-item item-diag" id="elCommLine1">분석 데이터를 불러오는 중입니다…</div>
       <div class="comm-item item-flow" id="elCommLine2">수급 및 환율 지표를 분석 중입니다…</div>
       <div class="comm-item item-act" id="elCommLine3">실전 대응 전략을 생성 중입니다…</div>
     </div>
+    <details class="heads" id="elDangjamsaWrap" style="margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,0.08);display:none;">
+      <summary id="elDangjamsaSummaryTitle" style="font-size:0.94rem;color:#ffd166;">📄 오늘의 당잠사 리포트 핵심 요약 &amp; 단기 일정 보기</summary>
+      <div style="margin-top:10px;display:flex;flex-direction:column;gap:8px;font-size:0.92rem;color:#e2e8f0;line-height:1.6;">
+        <div id="elDangjamsaTitle" style="font-weight:900;color:#ffffff;"></div>
+        <ul id="elDangjamsaBullets" style="margin-top:2px;"></ul>
+        <div id="elDangjamsaEventsBox" style="background:rgba(255,209,102,0.08);border-left:4px solid #ffd166;padding:10px 14px;border-radius:8px;display:none;">
+          <div style="font-weight:900;color:#ffd166;margin-bottom:4px;">📅 단기 핵심 일정 체크리스트</div>
+          <ul id="elDangjamsaEvents" style="margin-top:2px;"></ul>
+        </div>
+      </div>
+    </details>
   </div>
 
 
@@ -3095,12 +3106,31 @@ async function loadData(){
     renderInd();
     updateChartDateBadges();
 
-    // 🌟 3줄 실전 논평 렌더링
+    // 🌟 3줄 실전 논평 & 📄 당잠사 리포트 배지·요약 렌더링
     const comm = json.dailyCommentary || [];
     if(comm.length >= 3){
       $('elCommLine1').textContent = comm[0];
       $('elCommLine2').textContent = comm[1];
       $('elCommLine3').textContent = comm[2];
+    }
+    const dj = json.dangjamsaReport;
+    if (dj && dj.date) {
+      if ($('elCommBadge')) {
+        $('elCommBadge').textContent = `📄 당잠사 리포트 반영 (${dj.date})`;
+        $('elCommBadge').style.background = 'rgba(0, 214, 143, 0.18)';
+        $('elCommBadge').style.color = '#00f5a0';
+        $('elCommBadge').style.borderColor = 'rgba(0, 214, 143, 0.45)';
+      }
+      if ($('elDangjamsaWrap')) {
+        $('elDangjamsaWrap').style.display = 'block';
+        const linkHtml = dj.sourceUrl ? ` <a href="${dj.sourceUrl}" target="_blank" rel="noopener" style="color:#93c5fd;font-size:0.84rem;">[원본 영상 ↗]</a>` : '';
+        $('elDangjamsaTitle').innerHTML = `📌 ${String(dj.title || '').replace(/</g,'&lt;')} (${dj.date})${linkHtml}`;
+        $('elDangjamsaBullets').innerHTML = (dj.executiveSummary || []).map(b => `<li>${String(b).replace(/</g,'&lt;')}</li>`).join('');
+        if (dj.keyEvents && dj.keyEvents.length) {
+          $('elDangjamsaEventsBox').style.display = 'block';
+          $('elDangjamsaEvents').innerHTML = dj.keyEvents.map(ev => `<li>${String(ev).replace(/</g,'&lt;')}</li>`).join('');
+        }
+      }
     }
 
     $('elUpdate').textContent = '갱신: ' + (json.updatedAt || new Date().toLocaleString('ko-KR'));

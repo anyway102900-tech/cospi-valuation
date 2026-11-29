@@ -899,6 +899,162 @@ def fetch_news_factors(cached=None):
     }
 
 
+# ==========================================================
+# 📄 구글 드라이브 [당잠사 글로벌마켓 리포트] 자동 수집 & 심층 파싱
+# ==========================================================
+DANGJAMSA_LOCAL_FILE = os.path.join(BASE_DIR, 'dangjamsa_latest.json')
+
+
+def _parse_dangjamsa_text(text, meta):
+    """당잠사 PDF/Docs 본문에서 제목 · Executive Summary · 단기 일정을 구조화 추출"""
+    lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
+    title = meta.get('fileName', '당잠사 글로벌마켓 리포트')
+    source_url = ''
+    for i, ln in enumerate(lines[:15]):
+        if 'GLOBAL MARKET DAILY BRIEF' in ln and i + 1 < len(lines):
+            title_parts = []
+            for nxt in lines[i + 1:i + 5]:
+                if '분석 기준일' in nxt or '원본 영상' in nxt or '핵심 요약' in nxt:
+                    break
+                title_parts.append(nxt)
+            if title_parts:
+                title = ' '.join(title_parts)
+        m_url = re.search(r'(https?://\S+youtube\.com\S+)', ln)
+        if m_url and not source_url:
+            source_url = m_url.group(1).rstrip(')')
+
+    # 핵심 요약 (Executive Summary) 섹션 추출
+    exec_bullets = []
+    in_exec = False
+    buf = ''
+    for ln in lines:
+        if '핵심 요약' in ln or 'Executive Summary' in ln:
+            in_exec = True
+            continue
+        if in_exec and (re.match(r'^1\.\s*핵심\s*시황', ln) or re.match(r'^1\.\s+', ln)):
+            if buf:
+                exec_bullets.append(buf.strip())
+            break
+        if in_exec:
+            clean = ln.lstrip('•·-▪▶ ').strip()
+            if not clean:
+                continue
+            if ':' in clean[:40] and buf:
+                exec_bullets.append(buf.strip())
+                buf = clean
+            else:
+                buf = (buf + ' ' + clean).strip() if buf else clean
+    exec_bullets = exec_bullets[:5]
+
+    # 단기 핵심 일정 추출
+    key_events = []
+    in_ev = False
+    ev_buf = ''
+    for ln in lines:
+        if '단기 핵심 일정' in ln or '포트폴리오 체크리스트' in ln:
+            in_ev = True
+            continue
+        if in_ev and ('출처:' in ln or '한국경제TV #당잠사' in ln):
+            if ev_buf:
+                key_events.append(ev_buf.strip())
+            break
+        if in_ev:
+            clean = ln.lstrip('•·-▪▶ ').strip()
+            if not clean:
+                continue
+            if ':' in clean[:28] and ev_buf:
+                key_events.append(ev_buf.strip())
+                ev_buf = clean
+            else:
+                ev_buf = (ev_buf + ' ' + clean).strip() if ev_buf else clean
+    key_events = key_events[:4]
+
+    # 톤 판별
+    full_exec = ' '.join(exec_bullets) or title
+    p, n = _score_title(full_exec)
+    if p - n >= 3:
+        tone, tone_cls = '우호·반등', 'pos'
+    elif n - p >= 3:
+        tone, tone_cls = '경계·매파', 'neg'
+    else:
+        tone, tone_cls = '경계·혼조', 'mix'
+
+    # 1줄 글로벌 핵심 맥락 요약 문장 생성 (제목 + 핵심 요약 앞 2개 헤드라인 결합)
+    heads = [b.split(':', 1)[0].strip() for b in exec_bullets[:3] if ':' in b]
+    if heads:
+        summary_line = f"{' · '.join(heads)} 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다."
+    else:
+        summary_line = title
+
+    return {
+        "date": meta.get('date', ''),
+        "fileName": meta.get('fileName', ''),
+        "fileId": meta.get('fileId', ''),
+        "title": title,
+        "sourceUrl": source_url,
+        "globalSummaryLine": summary_line,
+        "tone": tone,
+        "toneClass": tone_cls,
+        "executiveSummary": exec_bullets,
+        "keyEvents": key_events,
+    }
+
+
+def _refine_summary_with_gemini(report_obj, raw_text):
+    """GEMINI_API_KEY가 설정된 경우 당잠사 원문을 1줄 심층 요약으로 고도화 (실패 시 원문 파싱 유지)"""
+    api_key = os.environ.get('GEMINI_API_KEY', '').strip()
+    if not api_key or not raw_text:
+        return report_obj
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={api_key}"
+        prompt = (
+            "다음 '당잠사 글로벌마켓 리포트' 원문에서 밤사이 월가·연준·반도체·매크로 핵심 이슈를 "
+            "한국 개인투자자가 한눈에 이해할 수 있도록 한국어 1문장(110자 이내, 이모지 없이)으로 압축 요약해 주세요.\n\n"
+            + raw_text[:4500]
+        )
+        body = json.dumps({"contents": [{"parts": [{"text": prompt}]}]}).encode('utf-8')
+        req = urllib.request.Request(url, data=body, headers={'Content-Type': 'application/json'}, method='POST')
+        res = json.loads(urllib.request.urlopen(req, timeout=15).read().decode('utf-8'))
+        txt = res['candidates'][0]['content']['parts'][0]['text'].strip().replace('\n', ' ')
+        if len(txt) >= 20:
+            report_obj['globalSummaryLine'] = txt
+    except Exception as e:
+        print("[경고] Gemini 요약 보강 생략 (기본 파서 사용):", e)
+    return report_obj
+
+
+def fetch_dangjamsa_report(cached=None):
+    """
+    1순위: 환경변수 DANGJAMSA_BRIDGE_URL (Google Apps Script 클라우드 무인 브릿지)
+    2순위: 로컬 저장소 dangjamsa_latest.json
+    3순위: 기존 data.json 캐시
+    """
+    bridge_url = os.environ.get('DANGJAMSA_BRIDGE_URL', '').strip()
+    if bridge_url:
+        try:
+            res = fetch_json(bridge_url, timeout=25, retries=2)
+            if res and res.get('ok') and res.get('text'):
+                parsed = _parse_dangjamsa_text(res['text'], res)
+                parsed = _refine_summary_with_gemini(parsed, res['text'])
+                print(f"✓ 당잠사 리포트 클라우드 자동 수집 완료: {parsed['date']} ({parsed['fileName']})")
+                return parsed
+        except Exception as e:
+            print("[경고] 당잠사 클라우드 브릿지 호출 실패 (로컬/캐시 Fallback):", e)
+
+    if os.path.exists(DANGJAMSA_LOCAL_FILE):
+        try:
+            with open(DANGJAMSA_LOCAL_FILE, 'r', encoding='utf-8') as f:
+                local_rep = json.load(f)
+            if local_rep and local_rep.get('date'):
+                if not cached or local_rep['date'] >= cached.get('date', ''):
+                    print(f"✓ 당잠사 리포트 로드 완료: {local_rep['date']} ({local_rep.get('fileName', '')})")
+                    return local_rep
+        except Exception as e:
+            print("[경고] dangjamsa_latest.json 로드 실패:", e)
+
+    return cached or None
+
+
 def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign_daily, ind, valuation):
     """
     🎯 실전 매수 타점 5대 체크리스트 & 종합 스코어(0~100점) 및 권장 현금/주식 비중 산출
@@ -1130,8 +1286,8 @@ def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign
     }
 
 
-def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_strat):
-    """하루치 등락에 흔들리지 않는 중기 추세·누적수급·매수점수 통합 3줄 실전 논평"""
+def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_strat, uptrend=None, dangjamsa=None):
+    """당잠사 글로벌마켓 리포트 + 국내 수급/차트 + 안전 추세 2대 절대 조건 통합 3줄 실전 논평"""
     rsi = buy_strat.get('rsi14', 50.0)
     disp = buy_strat.get('disparity20', 100.0)
     cum5 = int(buy_strat.get('foreignCum5', 0))
@@ -1142,32 +1298,57 @@ def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_str
     pbr = valuation.get('pbr', 1.0)
     per = valuation.get('per', 8.0)
     score = buy_strat.get('totalScore', 50)
-    p_cnt = buy_strat.get('passCount', 0)
-    st_w = buy_strat.get('stockWeight', 20)
-    ca_w = buy_strat.get('cashWeight', 80)
+    st_w = buy_strat.get('stockWeight', 25)
+    ca_w = buy_strat.get('cashWeight', 75)
+    uptrend = uptrend or {}
 
-    # 1줄: 가격·추세·밸류에이션 입체 진단
-    pos_str = f"20일선({ma20:,.0f}P) 아래 역배열(이격도 {disp:.1f}%)" if kospi < ma20 else f"20일선({ma20:,.0f}P) 상회 안착(이격도 {disp:.1f}%)"
-    if kospi < ma20 and kospi_change >= 1.5:
-        line1 = f"⛅ [추세/밸류 진단] 코스피가 {kospi:,.2f}P({kospi_change:+.2f}%)로 반등했으나 여전히 {pos_str} 구간이며, PBR {pbr:.2f}배·PER {per:.1f}배·RSI {rsi:.1f}에서 진바닥을 시험 중입니다."
-    elif kospi < ma20:
-        line1 = f"🌧️ [추세/밸류 진단] 코스피 {kospi:,.2f}P({kospi_change:+.2f}%)로 {pos_str} 조정 국면이나, 밸류에이션(PBR {pbr:.2f}배·PER {per:.1f}배)과 RSI({rsi:.1f})는 저평가 과매도 권역에 진입해 있습니다."
+    # 1줄 [글로벌 핵심 맥락]: 당잠사 리포트 기반 밤사이 월가·연준·반도체 핵심 요약
+    if dangjamsa and dangjamsa.get('globalSummaryLine'):
+        r_date = dangjamsa.get('date', '')[5:] if dangjamsa.get('date') else ''
+        line1 = f"🌍 [글로벌 핵심 맥락] 당잠사 리포트({r_date}) — {dangjamsa['globalSummaryLine']}"
     else:
-        line1 = f"☀️ [추세/밸류 진단] 코스피가 {kospi:,.2f}P({kospi_change:+.2f}%)로 {pos_str} 흐름을 회복하며(PBR {pbr:.2f}배·RSI {rsi:.1f}), 단기 추세 전환 탄력을 확보하고 있습니다."
+        line1 = (
+            f"🌍 [글로벌 핵심 맥락] 미국 나스닥({ixic_r:+.2f}%) · 필라델피아 반도체({sox_r:+.2f}%) · "
+            f"미 10년물 국채금리({ind.get('us10y', 4.85):.2f}%) 흐름이 국내 대형 반도체·수출주 방향성을 좌우하고 있습니다."
+        )
 
-    # 2줄: 5일 누적 외국인 수급 + 환율 + 미국 반도체(SOX)/나스닥 연동 진단
-    cum5_dir = "순매수 유입" if cum5 > 0 else "순매도 이탈 지속"
+    # 2줄 [국내 수급·차트 교차 진단]: 리포트 맥락 vs 오늘 실제 코스피 20일선·외국인 5일 누적 수급
+    pos_str = f"20일선({ma20:,.0f}P) 아래 역배열(이격도 {disp:.1f}%)" if kospi < ma20 else f"20일선({ma20:,.0f}P) 위 회복(이격도 {disp:.1f}%)"
+    cum5_str = "순매수(+) 전환" if cum5 > 0 else "순매도 이탈 지속"
+    if kospi < ma20 and kospi_change >= 1.5:
+        sync_note = "급반등이 나왔으나 아직 추세 전환 전 단기 반등 구간이며"
+    elif kospi >= ma20:
+        sync_note = "20일선을 회복하며 추세 전환을 시도 중이며"
+    else:
+        sync_note = "하방 압력이 이어지는 조정 구간이며"
     line2 = (
-        f"🔍 [누적수급/글로벌] 외국인 당일 {f_today:+,}억(5일 누적 {cum5:+,}억 {cum5_dir}) · "
-        f"환율 {usdkrw:,.1f}원 · 미 나스닥({ixic_r:+.2f}%) 및 필라델피아 반도체({sox_r:+.2f}%) 흐름이 국내 수급 방향성을 좌우하고 있습니다."
+        f"🔍 [국내 수급·차트 교차 진단] 코스피 {kospi:,.2f}P({kospi_change:+.2f}%)로 {pos_str}에서 {sync_note}, "
+        f"외국인 당일 {f_today:+,}억(5일 누적 {cum5:+,}억 {cum5_str}) · 환율 {usdkrw:,.1f}원 · PBR {pbr:.2f}배(RSI {rsi:.1f})입니다."
     )
 
-    # 3줄: 매수 타점 점수 & 상승장 절대 조건(20일선 3일 안착 + 3개월 전고점 돌파) 기반 전략
-    next_trigger = "20일선 3일 연속 안착 + 3개월 전고점 돌파 및 외국인 5일 누적 순매수(+) 전환" if cum5 <= 0 else "20일선 3일 연속 안착 및 3개월 전고점 돌파 확정"
-    line3 = (
-        f"🎯 [실전 매수 전략] 매수 타점 점수 {score}점(5대 조건 중 {p_cnt}개 충족) ➔ "
-        f"권장 비중 【주식 {st_w}% : 현금 {ca_w}%】 (상승장 확정 방아쇠: {next_trigger} 확인 후 본격 진입)."
-    )
+    # 3줄 [안전 추세 실전 대응]: 20일선 3일 안착 + 3개월 전고점 돌파 최우선 기준
+    u_stage = uptrend.get('stage', 'downtrend')
+    u_high3m = uptrend.get('high3m', 0)
+    ev_hint = ""
+    if dangjamsa and dangjamsa.get('keyEvents'):
+        first_ev = dangjamsa['keyEvents'][0].split('—')[0].strip()
+        ev_hint = f" 주요 일정({first_ev})을 주시하며"
+
+    if u_stage == 'uptrend':
+        line3 = (
+            f"🛡️ [안전 추세 실전 대응] 🟢 상승장 2대 절대 조건(20일선 3일 안착 + 3개월 전고점 {u_high3m:,.0f}P 돌파) 모두 확정! "
+            f"매수 점수 {score}점 기준 【주식 {st_w}% : 현금 {ca_w}%】로 주도주·지수 ETF 비중을 적극 운용하세요."
+        )
+    elif u_stage in ('gate1_pass', 'gate1_test'):
+        line3 = (
+            f"🛡️ [안전 추세 실전 대응] {uptrend.get('stageLabel', '🟡 1차 관문 테스트 중')} —{ev_hint} "
+            f"3개월 전고점({u_high3m:,.0f}P) 돌파 전까지는 성급한 추격 매수를 자제하고 소액 분할·관망 대응을 유지하세요."
+        )
+    else:
+        line3 = (
+            f"🛡️ [안전 추세 실전 대응] 🔴 상승장 2대 절대 조건 모두 미충족(하락장 유지) —{ev_hint} "
+            f"리포트·단기 반등에 흔들린 예측 매수를 경계하고, 20일선 3일 연속 안착 및 3개월 전고점({u_high3m:,.0f}P) 돌파 확인 전까지 현금 중심 방어를 유지하세요."
+        )
 
     return [line1, line2, line3]
 
@@ -1308,16 +1489,7 @@ def main():
         f"[주식 {buy_strategy['stockWeight']}% : 현금 {buy_strategy['cashWeight']}%]"
     )
 
-    # 7. 맥락형 3줄 실전 논평 생성
-    curr_ma20 = ma20_daily[-1] if (ma20_daily and ma20_daily[-1]) else curr_kospi
-    commentary = generate_daily_commentary(
-        curr_kospi, indicators.get('kospi_change', 0.0), curr_ma20, indicators, valuation, buy_strategy
-    )
-    print("✓ 맥락형 3줄 실전 논평 생성 완료:")
-    for c in commentary:
-        print(f"  {c}")
-
-    # 8. 다우존스 · 코스피 고점 대비 등락률 & 상승장 진입 2대 절대 조건
+    # 7. 다우존스 · 코스피 고점 대비 등락률 & 상승장 진입 2대 절대 조건 & 당잠사 리포트 수집
     drawdown = {
         "kospi": calc_kospi_drawdown(kospi_daily, kospi_monthly, indicators),
         "dow": fetch_dow_drawdown((cached_data.get('drawdown') or {}).get('dow')),
@@ -1332,6 +1504,18 @@ def main():
         if d:
             print(f"✓ {nm}: {d.get('price')} | 52주 고점대비 {d.get('dd52')}% | 역대 고점대비 {d.get('ddAth')}%")
 
+    dangjamsa_report = fetch_dangjamsa_report(cached_data.get('dangjamsaReport'))
+
+    # 8. 당잠사 리포트 + 수급/차트 + 상승장 조건 통합 3줄 실전 논평 생성
+    curr_ma20 = ma20_daily[-1] if (ma20_daily and ma20_daily[-1]) else curr_kospi
+    commentary = generate_daily_commentary(
+        curr_kospi, indicators.get('kospi_change', 0.0), curr_ma20,
+        indicators, valuation, buy_strategy, uptrend_check, dangjamsa_report
+    )
+    print("✓ 당잠사 연동 3줄 실전 논평 생성 완료:")
+    for c in commentary:
+        print(f"  {c}")
+
     # 9. 외부·내부 요인 뉴스 한줄 평가
     news_factors = fetch_news_factors(cached_data.get('newsFactors'))
     for k in ('external', 'internal'):
@@ -1340,7 +1524,7 @@ def main():
 
     payload = {
         "updatedAt": datetime.now().strftime('%Y-%m-%d %H:%M:%S'),
-        "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 글로벌 지수 실시간 연동",
+        "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
         "trend": trend,
         "zone": zone,
         "latestValue": raw_data[-1]['value'] if raw_data else 95.0,
@@ -1352,6 +1536,7 @@ def main():
         "dailyCommentary": commentary,
         "drawdown": drawdown,
         "uptrendCheck": uptrend_check,
+        "dangjamsaReport": dangjamsa_report,
         "newsFactors": news_factors,
 
         "timeSeries": raw_data,
