@@ -718,7 +718,15 @@ a:hover { text-decoration: underline; }
 }
 .trigger-title { font-size: 0.92rem; font-weight: 900; color: #f8fafc; }
 .trigger-title small { color: #94a3b8; font-weight: 700; font-size: 0.82rem; }
-.trigger-row { font-size: 0.94rem; font-weight: 800; color: #e2e8f0; }
+.uptrend-stage {
+  font-size: 0.9rem; font-weight: 900; padding: 6px 11px; border-radius: 7px;
+  text-align: center; margin: 2px 0 4px; border: 1px solid transparent;
+}
+.uptrend-stage.u-red    { background: rgba(255,77,94,0.16); color: #ff6b7a; border-color: rgba(255,77,94,0.45); }
+.uptrend-stage.u-orange { background: rgba(255,176,32,0.16); color: #ffd166; border-color: rgba(255,176,32,0.45); }
+.uptrend-stage.u-green  { background: rgba(0,214,143,0.18); color: #00f5a0; border-color: rgba(0,214,143,0.5); }
+.trigger-row { font-size: 0.92rem; font-weight: 800; color: #e2e8f0; line-height: 1.45; }
+.trigger-row.sub-cond { color: #94a3b8; font-size: 0.86rem; padding-top: 4px; border-top: 1px dashed rgba(255,255,255,0.1); }
 
 .hero-right {
   display: grid;
@@ -870,9 +878,11 @@ a:hover { text-decoration: underline; }
         <div class="alloc-desc" id="elActionSummary">실전 행동 지침을 계산하고 있습니다…</div>
       </div>
       <div class="trigger-box">
-        <div class="trigger-title">🛡️ 안전 추세 매수 방아쇠 <small>(2개 모두 ✅ → 1차 매수)</small></div>
-        <div class="trigger-row" id="elTrig20">① 코스피 20일선 위 안착: -</div>
-        <div class="trigger-row" id="elTrigForeign">② 외국인 5일 누적 순매수(+): -</div>
+        <div class="trigger-title">🛡️ 코스피 상승장 2대 절대 조건 <small>(AND · 확인 후 진입)</small></div>
+        <div class="uptrend-stage u-red" id="elUptrendStage">상승장 조건 판별 중…</div>
+        <div class="trigger-row" id="elTrig20">① 20일선 위 3일 연속 안착: -</div>
+        <div class="trigger-row" id="elTrig3mHigh">② 3개월 전고점 돌파: -</div>
+        <div class="trigger-row sub-cond" id="elTrigForeign">보조) 외국인 5일 누적 순매수(+): -</div>
       </div>
     </div>
 
@@ -1375,6 +1385,7 @@ const S = {
   valuation: {},
   buyStrategy: null,
   drawdown: {},
+  uptrendCheck: null,
   newsFactors: {}
 };
 
@@ -2083,6 +2094,27 @@ function renderKospiChart(){
       interaction: { mode: 'index', intersect: false },
       plugins: {
         legend: { display: false },
+        annotation: {
+          annotations: (S.uptrendCheck && S.uptrendCheck.high3m && S.uptrendCheck.high3m <= maxH * 1.15 && S.uptrendCheck.high3m >= minL * 0.85) ? {
+            high3mLine: {
+              type: 'line',
+              yMin: S.uptrendCheck.high3m,
+              yMax: S.uptrendCheck.high3m,
+              borderColor: 'rgba(255, 107, 122, 0.85)',
+              borderWidth: 2,
+              borderDash: [7, 5],
+              label: {
+                display: true,
+                content: `🎯 3개월 전고점 ${Number(S.uptrendCheck.high3m).toLocaleString()}P (${S.uptrendCheck.high3mDate || ''})`,
+                position: 'start',
+                color: '#ff6b7a',
+                font: { size: 12, weight: 'bold' },
+                backgroundColor: 'rgba(15, 23, 42, 0.9)',
+                padding: 5
+              }
+            }
+          } : {}
+        },
         tooltip: {
           enabled: (drawState.kospi.tool === 'none'),
           backgroundColor: '#162040',
@@ -2654,20 +2686,26 @@ function renderHeroAndDrawdown(){
   const k = DD.kospi || {};
   const d = DD.dow || {};
 
-  // 1) 안전 추세 매수 방아쇠 2가지
-  const candles = (S.kospiDaily && S.kospiDaily.candles) ? S.kospiDaily.candles : [];
-  const ma20Arr = (S.kospiDaily && S.kospiDaily.ma20) ? S.kospiDaily.ma20 : [];
-  const lastClose = candles.length ? candles[candles.length - 1].close : (I.kospi || 0);
-  const lastMa20 = ma20Arr.length ? ma20Arr[ma20Arr.length - 1] : null;
+  // 1) 코스피 상승장 2대 절대 조건 (① 20일선 3거래일 연속 안착 + ② 3개월 전고점 돌파) + 보조 외국인 수급
+  const U = S.uptrendCheck || {};
+  if ($('elUptrendStage') && U.stageLabel) {
+    $('elUptrendStage').textContent = U.stageLabel;
+    $('elUptrendStage').className = `uptrend-stage u-${U.stageColor || 'red'}`;
+  }
+  const stColor = s => s === 'pass' ? '#00f5a0' : s === 'partial' ? '#ffd166' : '#ff6b7a';
   if ($('elTrig20')) {
-    const ok20 = lastMa20 != null && lastClose >= lastMa20;
-    const gap = lastMa20 ? (((lastClose - lastMa20) / lastMa20) * 100).toFixed(1) : '0.0';
-    $('elTrig20').innerHTML = `${ok20 ? '✅' : '❌'} ① 코스피 20일선(${lastMa20 ? Number(lastMa20).toLocaleString() : '-'}P) 위 안착: <span style="color:${ok20 ? '#00f5a0' : '#ff6b7a'}">${ok20 ? '충족' : '미충족'} (${gap >= 0 ? '+' : ''}${gap}%)</span>`;
+    const ma20Str = U.ma20 ? `${Number(U.ma20).toLocaleString()}P` : '-';
+    $('elTrig20').innerHTML = `① 20일선(${ma20Str}) 3일 안착: <span style="color:${stColor(U.cond1Status)}">${U.cond1Label || '-'}</span>`;
+  }
+  if ($('elTrig3mHigh')) {
+    const h3Str = U.high3m ? `${Number(U.high3m).toLocaleString()}P` : '-';
+    const d3Str = U.high3mDate ? ` (${U.high3mDate.slice(5)})` : '';
+    $('elTrig3mHigh').innerHTML = `② 3개월 전고점(${h3Str}${d3Str}) 돌파: <span style="color:${stColor(U.cond2Status)}">${U.cond2Label || '-'}</span>`;
   }
   if ($('elTrigForeign')) {
     const c5 = B.foreignCum5 != null ? B.foreignCum5 : 0;
     const okF = c5 > 0;
-    $('elTrigForeign').innerHTML = `${okF ? '✅' : '❌'} ② 외국인 5일 누적 순매수(+): <span style="color:${okF ? '#00f5a0' : '#ff6b7a'}">${c5 >= 0 ? '+' : ''}${Number(c5).toLocaleString()}억 (${okF ? '충족' : '대기'})</span>`;
+    $('elTrigForeign').innerHTML = `보조) 외국인 5일 누적: <span style="color:${okF ? '#00f5a0' : '#ff6b7a'}">${okF ? '✅' : '❌'} ${c5 >= 0 ? '+' : ''}${Number(c5).toLocaleString()}억 (${okF ? '유입' : '대기'})</span>`;
   }
 
   // 2) 코스피 고점 대비 등락률 카드
@@ -3033,6 +3071,7 @@ async function loadData(){
     S.valuation = json.valuation || {};
     S.buyStrategy = json.buyStrategy || null;
     S.drawdown = json.drawdown || {};
+    S.uptrendCheck = json.uptrendCheck || null;
     S.newsFactors = json.newsFactors || {};
 
     renderHeroAndDrawdown();

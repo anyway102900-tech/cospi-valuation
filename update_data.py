@@ -657,6 +657,90 @@ def calc_kospi_drawdown(kospi_daily, kospi_monthly, ind):
     return out
 
 
+def calc_uptrend_conditions(kospi_daily, ma20_daily):
+    """
+    🛡️ 코스피 상승장 진입 2대 절대 조건 (AND 조건, 예측 배제 · 차트 객관 확인)
+    - 조건 ①: 코스피 종가가 20일 이동평균선 위에 3거래일 연속 안착 (1~2일은 안착 테스트 중)
+    - 조건 ②: 코스피 종가가 직전 3개월(92일) 전고점을 돌파
+    """
+    if not kospi_daily or not ma20_daily:
+        return {}
+
+    last = kospi_daily[-1]
+    curr_close = float(last['close'])
+    curr_ma20 = ma20_daily[-1]
+
+    # 조건 ①: 20일선 위 연속 거래일 수 카운트 (안 A: 3거래일 연속 종가 유지 시 안착)
+    above_days = 0
+    for c, m in zip(reversed(kospi_daily), reversed(ma20_daily)):
+        if m is not None and float(c['close']) >= float(m):
+            above_days += 1
+        else:
+            break
+
+    gap_ma20 = round((curr_close - curr_ma20) / curr_ma20 * 100.0, 2) if curr_ma20 else 0.0
+    if above_days >= 3:
+        c1_status = "pass"
+        c1_label = f"✅ 안착 완료 ({above_days}거래일 연속)"
+    elif above_days >= 1:
+        c1_status = "partial"
+        c1_label = f"⏳ 안착 테스트 중 ({above_days}/3일)"
+    else:
+        c1_status = "fail"
+        c1_label = f"❌ 미충족 ({gap_ma20:+.2f}%)"
+
+    # 조건 ②: 직전 3개월(약 92일) 전고점 돌파 여부 (당일 제외 직전 3개월 최고가 기준)
+    cut_date = (datetime.strptime(last['date'], '%Y-%m-%d') - timedelta(days=92)).strftime('%Y-%m-%d')
+    prior_3m = [c for c in kospi_daily[:-1] if c['date'] >= cut_date]
+    if not prior_3m:
+        prior_3m = kospi_daily[:-1][-63:] if len(kospi_daily) > 1 else kospi_daily
+    hi3m_candle = max(prior_3m, key=lambda c: c['high'])
+    high3m = float(hi3m_candle['high'])
+    high3m_date = hi3m_candle['date']
+    gap_3m = round((curr_close - high3m) / high3m * 100.0, 2) if high3m > 0 else 0.0
+
+    if curr_close > high3m:
+        c2_status = "pass"
+        c2_label = f"✅ 돌파 확정 (+{gap_3m:.2f}%)"
+    else:
+        c2_status = "fail"
+        c2_label = f"❌ 미충족 ({gap_3m:+.2f}%)"
+
+    # 종합 상승장 판별 (AND 조건)
+    if c1_status == "pass" and c2_status == "pass":
+        stage = "uptrend"
+        stage_color = "green"
+        stage_label = "🟢 상승장 진입 확정 (2대 절대 조건 충족 · 확인 후 매수)"
+    elif c1_status == "pass":
+        stage = "gate1_pass"
+        stage_color = "orange"
+        stage_label = "🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기)"
+    elif c1_status == "partial":
+        stage = "gate1_test"
+        stage_color = "orange"
+        stage_label = f"🟡 20일선 안착 테스트 중 ({above_days}/3일 · 아직 하락장 연장선)"
+    else:
+        stage = "downtrend"
+        stage_color = "red"
+        stage_label = "🔴 하락장 유지 (단기 반등 주의 · 예측 매수 금지)"
+
+    return {
+        "stage": stage,
+        "stageColor": stage_color,
+        "stageLabel": stage_label,
+        "ma20": round(float(curr_ma20), 2) if curr_ma20 else None,
+        "gapMa20Pct": gap_ma20,
+        "aboveMa20Days": above_days,
+        "cond1Status": c1_status,
+        "cond1Label": c1_label,
+        "high3m": round(high3m, 2),
+        "high3mDate": high3m_date,
+        "gap3mPct": gap_3m,
+        "cond2Status": c2_status,
+        "cond2Label": c2_label,
+    }
+
+
 # ==========================================================
 # 📰 외부(글로벌) · 내부(국내) 요인 뉴스 헤드라인 심층 분석
 # ==========================================================
@@ -1078,11 +1162,11 @@ def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_str
         f"환율 {usdkrw:,.1f}원 · 미 나스닥({ixic_r:+.2f}%) 및 필라델피아 반도체({sox_r:+.2f}%) 흐름이 국내 수급 방향성을 좌우하고 있습니다."
     )
 
-    # 3줄: 매수 타점 점수 & 명확한 권장 비중 제시
-    next_trigger = "외국인 5일 누적 순매수(+) 전환 및 20일선 탈환" if cum5 <= 0 else "환율 하향 안정 및 거래량 실린 지지선 안착"
+    # 3줄: 매수 타점 점수 & 상승장 절대 조건(20일선 3일 안착 + 3개월 전고점 돌파) 기반 전략
+    next_trigger = "20일선 3일 연속 안착 + 3개월 전고점 돌파 및 외국인 5일 누적 순매수(+) 전환" if cum5 <= 0 else "20일선 3일 연속 안착 및 3개월 전고점 돌파 확정"
     line3 = (
-        f"🎯 [실전 매수 전략] 매수 타점 점수 {score}점(5대 핵심조건 중 {p_cnt}개 충족) ➔ "
-        f"현재 권장 비중 【주식 {st_w}% : 현금 {ca_w}%】 유지 (본격 비중 확대 방아쇠: {next_trigger} 확인 시)."
+        f"🎯 [실전 매수 전략] 매수 타점 점수 {score}점(5대 조건 중 {p_cnt}개 충족) ➔ "
+        f"권장 비중 【주식 {st_w}% : 현금 {ca_w}%】 (상승장 확정 방아쇠: {next_trigger} 확인 후 본격 진입)."
     )
 
     return [line1, line2, line3]
@@ -1233,11 +1317,16 @@ def main():
     for c in commentary:
         print(f"  {c}")
 
-    # 8. 다우존스 · 코스피 고점 대비 등락률
+    # 8. 다우존스 · 코스피 고점 대비 등락률 & 상승장 진입 2대 절대 조건
     drawdown = {
         "kospi": calc_kospi_drawdown(kospi_daily, kospi_monthly, indicators),
         "dow": fetch_dow_drawdown((cached_data.get('drawdown') or {}).get('dow')),
     }
+    uptrend_check = calc_uptrend_conditions(kospi_daily, ma20_daily)
+    if uptrend_check:
+        print(f"✓ 상승장 절대 조건: {uptrend_check['stageLabel']}")
+        print(f"  - ① 20일선({uptrend_check['ma20']}P): {uptrend_check['cond1Label']}")
+        print(f"  - ② 3개월 전고점({uptrend_check['high3m']}P, {uptrend_check['high3mDate']}): {uptrend_check['cond2Label']}")
     for k, nm in (("kospi", "코스피"), ("dow", "다우존스")):
         d = drawdown[k]
         if d:
@@ -1262,6 +1351,7 @@ def main():
         "buyStrategy": buy_strategy,
         "dailyCommentary": commentary,
         "drawdown": drawdown,
+        "uptrendCheck": uptrend_check,
         "newsFactors": news_factors,
 
         "timeSeries": raw_data,
