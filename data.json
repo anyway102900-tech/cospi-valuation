@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 21:24:50",
+  "updatedAt": "2026-11-29 12:30:42",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -575,17 +575,17 @@
     ]
   },
   "newsFactors": {
-    "updatedAt": "2026-11-29 21:24",
+    "updatedAt": "2026-11-29 12:30",
     "external": {
       "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": 9,
+      "toneScore": 7,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 25,
-      "posCount": 14,
-      "negCount": 18,
-      "total": 58,
+      "themeCount": 26,
+      "posCount": 13,
+      "negCount": 17,
+      "total": 55,
       "headlines": [
         {
           "title": "뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감",
@@ -594,15 +594,9 @@
           "score": 5
         },
         {
-          "title": "美 AI주 반등에 韓 증시도 훈풍 기대…반도체주 주목",
-          "source": "한국NGO신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SclNtVXU5aDZrc01BVC1LRHBZTTU0OGxnb2tWU1RKV25jTWZjVDVaMjVzTzlHMFl1ZDhCZmxRMnJHN082YUxQanpkR21XNmJuRkQ0UFNaRDRLQ21SZXVOanFhSmVDaV82?oc=5",
-          "score": 5
-        },
-        {
-          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
+          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
+          "source": "매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5scV9ZMHg4RFNmLW4zRXVLel9EZXl5LXVMbWYzQVljcVdxbnBPQ3Y0T1l4MElTREhQTmFFUzNtZ3ZheFh5ZHlsRDZ4MkZ5eHJzUGc?oc=5",
           "score": 5
         },
         {
@@ -615,12 +609,6 @@
           "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
           "source": "연합뉴스",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
-          "score": 5
-        },
-        {
-          "title": "엔비디아 반등에 마이크론 7%대 급등…美 반도체주 매수세 확산",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdV8yV1ZuVGNWWFI3X2w5Y1k1d0Y5MzlaNnVyZjkzSnRsTzVxZExudW9pdUdWdkN1Sk9RaC0yTmY0S1JkVTZEeHlqckstYWMzZlk4anVqU1ZDaEIxVkJlVEZQb05hZw?oc=5",
           "score": 5
         },
         {
@@ -635,19 +623,13 @@
       "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"SK하이닉스 급락에 낙인…금감원, ELS 10.8조 점검\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -14,
+      "toneScore": -5,
       "theme": "반도체·대형주 실적",
-      "themeCount": 10,
+      "themeCount": 9,
       "posCount": 12,
-      "negCount": 19,
+      "negCount": 16,
       "total": 53,
       "headlines": [
-        {
-          "title": "수익률 116%→15% 급락 ＇반토막＇…＂불모에 사로잡힌 코스피＂ 외신도 놀랐다",
-          "source": "한국경제TV",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TVnVfS194ckUyaUVJakZ0OUw5MVZtNFZaOExHVDRqOTBCWk1CV0MtdjlpQ05JOTBPekNxbTlmanlWSU0yck00VENRVDEyWnNSbWhHZG1nRUFOTV85bGNoTWdma20zdUxpWFRQN3IwU0lQVUswdlYw?oc=5",
-          "score": -6
-        },
         {
           "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
           "source": "연합뉴스",
@@ -671,6 +653,12 @@
           "source": "에너지경제신문",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwTVpXWWhrTGd6d25VOHJOZWhLMlRPMUFxekhxcHRPVTgyOExhWVZzVmpnM19veGtDZl9BVzNYWlBRRjQ4d2VDUUhjOW93c1lCRlB2eFpaVGNMRTg?oc=5",
           "score": 4
+        },
+        {
+          "title": "코스피 고점 대비 47.6% 급락…개미들 “공매도 금지하라”",
+          "source": "애드뉴스인천",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sWmt3TlIxSU83Ui05UHJQTHFhdklmWW9jenJSQXBQaHRqblQwVVhFbXFIRV9pMkVwYl81WTFlOFNZRm1LUXFEaEd1NnMxcVdQNS1faDR3cjhfM0VaUHRvMGdkaHMtbndQSlNn?oc=5",
+          "score": -4
         }
       ]
     }
