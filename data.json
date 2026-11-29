@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 21:40:40",
+  "updatedAt": "2026-11-29 22:02:55",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -38,7 +38,8 @@
     "sox_ratio": 4.69,
     "us10y": 4.94,
     "us10y_change": 0.09,
-    "spread_10y_1y": 0.36
+    "treasury_10y": 3.937,
+    "spread_10y_1y": 0.32
   },
   "valuation": {
     "per": 8.18,
@@ -58,11 +59,13 @@
     "totalScore": 70,
     "passCount": 3,
     "partialCount": 1,
-    "verdict": "🔵 분할 매수 구간 (1~2차 저점 매집)",
-    "verdictColor": "blue",
-    "stockWeight": 50,
-    "cashWeight": 50,
-    "actionSummary": "5대 조건 중 3개 이상이 충족되었습니다. 현금 절반을 남겨둔 채 2~3회 나누어 본격 분할 매수로 접근하세요.",
+    "verdict": "🟡 저평가 바닥 다지기 · 분할 관망 (추세 확인 전 상한 25%)",
+    "verdictColor": "orange",
+    "stockWeight": 25,
+    "cashWeight": 75,
+    "gateCapNote": "🔒 선행 둔화(1/5)·하락장 안전 상한 (최대 25%)",
+    "leadUpCount": 1,
+    "actionSummary": "역추세 바닥 매력도(70점 · 적정가 대비 32.8% 저렴)는 높으나, 5대 선행지표 둔화(1/5 상승) 및 20일선 아래 하락장이 유지 중입니다. 보유분 투매는 금하되 신규 공격 매수는 보류하고 【주식 25%(정찰병) : 현금 75%】 방어 원칙을 지키세요.",
     "disparity20": 95.37,
     "rsi14": 41.25,
     "foreignCum5": -2078.0,
@@ -122,8 +125,8 @@
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(11-27) — 엔비디아 대중 우회 출하 전면 차단과 12월 FOMC 50bp 빅스텝·연속 인상 매파 물결, 중동발 유가 반등(+2%)이 맞물리며 월가는 기술주·비기술주 균형 배분을 권고했습니다.",
-    "🔍 [국내 수급·차트 교차 진단] 코스피 4,915.68P(+4.34%)로 20일선(5,154P) 아래 역배열(이격도 95.4%)에서 급반등이 나왔으나 아직 추세 전환 전 단기 반등 구간이며, 외국인 당일 +11,625억(5일 누적 -2,078억 순매도 이탈 지속) · 환율 1,338.5원 · PBR 0.98배(RSI 41.2) | 📊 선행지표 적정가(7,315P) 대비 32.8% 저렴(1년 내 반등 확률 90%+).",
-    "🛡️ [안전 추세 실전 대응] 🔴 상승장 2대 절대 조건 모두 미충족(하락장 유지) — 주요 일정(12월 1일(화): 크레도 테크놀로지(CRDO) 실적 발표)을 주시하며 리포트·단기 반등에 흔들린 예측 매수를 경계하고, 20일선 3일 연속 안착 및 3개월 전고점(7,172P) 돌파 확인 전까지 현금 중심 방어를 유지하세요."
+    "🔍 [국내 수급·선행 교차 진단] 코스피 4,915.68P(+4.34%)로 20일선(5,154P) 아래 역배열(이격도 95.4%)에서 급반등이 나왔으나 아직 추세 전환 전 단기 반등 구간이며, 외국인 당일 +11,625억(5일 누적 -2,078억 순매도 이탈 지속) · 환율 1,338.5원 · PBR 0.98배(RSI 41.2) | 📊 적정가(7,315P) 대비 32.8% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🛡️ [통합 실전 대응] 🔴 차트 하락장 유지 & 선행지표 저점 미확인 — 주요 일정(12월 1일(화): 크레도 테크놀로지(CRDO) 실적 발표)을 주시하며 가격 저평가만 믿은 예측 매수를 금하고(보유분 투매는 자제), 선행지표 턴어라운드 + 20일선 3일 안착 확인 전까지 통합 권장 비중 【주식 25% : 현금 75%】 방어 원칙을 지키세요."
   ],
   "drawdown": {
     "kospi": {
@@ -170,6 +173,8 @@
     "currentKospi": 4915.68,
     "inputs": {
       "dailyExport": 55.53,
+      "expYoy": 83.69,
+      "expYoySlope": 18.58,
       "gdpTril": 834.93,
       "m2Tril": 4283.91,
       "cli": 104.1,
@@ -331,7 +336,10 @@
       "desc": "가격은 적정가 대비 저렴해졌으나 경기선행지수가 둔화 국면이어서 박스권·추가 조정 가능성이 있습니다. 선행지수 반등 확인 전까지 추격 매수를 자제하세요.",
       "isUndervalued": true,
       "isDirUp": false,
-      "directionScore": -19.2
+      "directionScore": -19.2,
+      "unifiedStockWeight": 25,
+      "unifiedCashWeight": 75,
+      "unifiedGateNote": "🔒 선행 둔화(1/5)·하락장 안전 상한 (최대 25%)"
     },
     "history36m": [
       {
@@ -550,7 +558,51 @@
         "fair": 7154.0,
         "cli": 104.1
       }
-    ]
+    ],
+    "leadingConsensus": {
+      "upCount": 1,
+      "totalCount": 5,
+      "status": "weak",
+      "badge": "🟠 선행지표 합의: 5개 중 1개 우상향 (선행 둔화 · 착시 주의)",
+      "verdictLine": "과거 확정 수출액·통화량 수준으로는 저렴해 보이나, 미래 방향을 가리키는 5대 순수 선행지표 중 상승 전환은 1개뿐입니다. 실물 피크아웃 우려가 주가에 선반영된 구간이므로 최소 3개 이상 상승 전환 전까지 섣부른 예측 매수를 자제하세요.",
+      "items": [
+        {
+          "id": "cli",
+          "name": "선행지수 순환변동치",
+          "value": "104.1 (전월비 -0.1p · Now 103.92)",
+          "isUp": false,
+          "tag": "↘ 둔화 진행"
+        },
+        {
+          "id": "nsi",
+          "name": "뉴스심리지수(NSI)",
+          "value": "20일평균 94.8 (기준100 하회)",
+          "isUp": false,
+          "tag": "↘ 심리 위축"
+        },
+        {
+          "id": "export_slope",
+          "name": "수출 증가율 기울기",
+          "value": "YoY +83.7% (기울기 +18.6%p)",
+          "isUp": true,
+          "tag": "↗ 모멘텀 가속"
+        },
+        {
+          "id": "yield_curve",
+          "name": "장단기 금리차(10Y-1Y)",
+          "value": "+0.32%p (확장기준 +0.40%p)",
+          "isUp": false,
+          "tag": "→ 스프레드 얇음"
+        },
+        {
+          "id": "semi_foreign",
+          "name": "반도체·외인 5일수급",
+          "value": "외인5일 -2,078억 / SOX +4.7%",
+          "isUp": false,
+          "tag": "↘ 수급 미전환"
+        }
+      ]
+    }
   },
   "dangjamsaReport": {
     "date": "2026-11-27",
@@ -574,34 +626,22 @@
     ]
   },
   "newsFactors": {
-    "updatedAt": "2026-11-29 21:40",
+    "updatedAt": "2026-11-29 22:02",
     "external": {
       "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": 7,
+      "toneScore": -2,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 26,
-      "posCount": 13,
-      "negCount": 17,
-      "total": 55,
+      "themeCount": 23,
+      "posCount": 12,
+      "negCount": 18,
+      "total": 57,
       "headlines": [
         {
           "title": "뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감",
           "source": "기독일보",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XeVN2cmpnQW1yU2xaWHpEdUJiN3NuSElEVkFzMDdtN1B3dmRmcmY1b0U1UzZJNVFUUzcyS3Z0QkJaMWd2aVRaeXF1SmpiN2hNSlZuTHNwNNIBXEFVX3lxTFA3dGZJdXVIMm1VSWJHOGFmclg0bW83QUo0X2dLY3lpVm0yM0VyOUhVaGQxRWJxSGRCaUQ4MlJLWDBSX1lJTGVLdENFcUwzZ3VIdjJBekpVZGhTVjNO?oc=5",
-          "score": 5
-        },
-        {
-          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5scV9ZMHg4RFNmLW4zRXVLel9EZXl5LXVMbWYzQVljcVdxbnBPQ3Y0T1l4MElTREhQTmFFUzNtZ3ZheFh5ZHlsRDZ4MkZ5eHJzUGc?oc=5",
-          "score": 5
-        },
-        {
-          "title": "美 AI주 반등에 韓 증시도 훈풍 기대…반도체주 주목",
-          "source": "한국NGO신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SclNtVXU5aDZrc01BVC1LRHBZTTU0OGxnb2tWU1RKV25jTWZjVDVaMjVzTzlHMFl1ZDhCZmxRMnJHN082YUxQanpkR21XNmJuRkQ0UFNaRDRLQ21SZXVOanFhSmVDaV82?oc=5",
           "score": 5
         },
         {
@@ -615,6 +655,18 @@
           "source": "제민일보",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90TzFLM2R6ZGs4U09QanNjdElGN05xTHFQVkppRkQ2N28zSktoMG8xcmxSNzVxZ3VjaEhUWDJNUC1hMEE5dUp1bVcyVGtKQ1lJUkhPLVRkczBpczBPTzd0S21qeG1rUQ?oc=5",
           "score": 4
+        },
+        {
+          "title": "美 가계 금융자산 40%가 미국 주식…AI주 급락에도 증시 떠나지 않았다",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSnR5VGtPTnRFOVh2cHJwN3NNNVVBd1d2aklLX0g3Z1RtSXVfT3F3UkdpeURud05kMm5HSHZtOWdCVW4tcFBJdW9zQndEbFdoYWh2dzN2SjdPT1BFdWQ5X1dTWDVvb2JWTGZHNmtGeGQyQXEyckIybGtGbWZRUF85Y3NBajZfNFpk?oc=5",
+          "score": -3
+        },
+        {
+          "title": "폭락장 끝에 '산타' 올까…증안펀드 '루돌프' 역할 주목",
+          "source": "글로벌이코노믹",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObjFLU3IzNmFic3JzZUR6cXhOMVItX0RIclVCSlN1dnYycGdpVm1XNE8xR2dkX0R3ZHVBVjJ2OGxVNC0tZjhCbVFJM016cUZYMk8zYm5EZlFLMk9ReGtvV09naFVISW9QejdnZElIZFFuU1lDWXZXMEpqRlhRckN4NVBybEpwNmFw?oc=5",
+          "score": -3
         }
       ]
     },
@@ -622,13 +674,19 @@
       "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"SK하이닉스 급락에 낙인…금감원, ELS 10.8조 점검\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -5,
+      "toneScore": -17,
       "theme": "반도체·대형주 실적",
       "themeCount": 9,
-      "posCount": 12,
-      "negCount": 16,
+      "posCount": 11,
+      "negCount": 19,
       "total": 53,
       "headlines": [
+        {
+          "title": "수익률 116%→15% 급락 ＇반토막＇…＂불모에 사로잡힌 코스피＂ 외신도 놀랐다",
+          "source": "한국경제TV",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TVnVfS194ckUyaUVJakZ0OUw5MVZtNFZaOExHVDRqOTBCWk1CV0MtdjlpQ05JOTBPekNxbTlmanlWSU0yck00VENRVDEyWnNSbWhHZG1nRUFOTV85bGNoTWdma20zdUxpWFRQN3IwU0lQVUswdlYw?oc=5",
+          "score": -6
+        },
         {
           "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
           "source": "연합뉴스",
@@ -652,12 +710,6 @@
           "source": "에너지경제신문",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwTVpXWWhrTGd6d25VOHJOZWhLMlRPMUFxekhxcHRPVTgyOExhWVZzVmpnM19veGtDZl9BVzNYWlBRRjQ4d2VDUUhjOW93c1lCRlB2eFpaVGNMRTg?oc=5",
           "score": 4
-        },
-        {
-          "title": "코스피 고점 대비 47.6% 급락…개미들 “공매도 금지하라”",
-          "source": "애드뉴스인천",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sWmt3TlIxSU83Ui05UHJQTHFhdklmWW9jenJSQXBQaHRqblQwVVhFbXFIRV9pMkVwYl81WTFlOFNZRm1LUXFEaEd1NnMxcVdQNS1faDR3cjhfM0VaUHRvMGdkaHMtbndQSlNn?oc=5",
-          "score": -4
         }
       ]
     }
@@ -6678,7 +6730,7 @@
     106.28,
     106.33,
     106.39,
-    106.49,
+    106.48,
     106.55,
     106.57,
     106.6,
@@ -6878,7 +6930,7 @@
     106.8,
     106.74,
     106.66,
-    106.55,
+    106.54,
     106.41,
     106.24,
     106.07,
@@ -6888,7 +6940,7 @@
     105.42,
     105.29,
     105.13,
-    105.01,
+    105.02,
     104.87,
     104.7,
     104.55,
@@ -6934,7 +6986,7 @@
     103.07,
     103.18,
     103.26,
-    103.3,
+    103.31,
     103.32,
     103.28,
     103.22,

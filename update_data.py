@@ -1222,6 +1222,18 @@ def fetch_macro_valuation_compass(api_key, curr_kospi, raw_nsi, ind, cached=None
     cli_mom = round(curr_cli - prev_cli, 2)
     cli_3m_diff = round(curr_cli - prev3_cli, 2)
 
+    # 일평균 수출 YoY 증가율(%) 및 최근 3개월 평균 대비 기울기(피크아웃 검증용)
+    def _calc_exp_yoy(ym_key):
+        prev_y_key = f"{int(ym_key[:4]) - 1}{ym_key[4:6]}"
+        if prev_y_key in dexp and dexp[prev_y_key] > 0:
+            return round((dexp[ym_key] / dexp[prev_y_key] - 1.0) * 100.0, 2)
+        return None
+
+    exp_yoy_curr = _calc_exp_yoy(latest_ym)
+    prev3_yoys = [v for v in (_calc_exp_yoy(k) for k in common[-4:-1]) if v is not None]
+    exp_yoy_prev3 = round(sum(prev3_yoys) / len(prev3_yoys), 2) if prev3_yoys else exp_yoy_curr
+    exp_yoy_slope = round((exp_yoy_curr - exp_yoy_prev3), 2) if (exp_yoy_curr is not None and exp_yoy_prev3 is not None) else 0.0
+
     # HP 필터 추세선 (월간 시계열 + 당월 실시간 코스피 결합, lambda=14400)
     k_months_sorted = sorted(kospi_m.keys())
     hp_input = [kospi_m[k] for k in k_months_sorted] + [curr_kospi]
@@ -1402,6 +1414,8 @@ def fetch_macro_valuation_compass(api_key, curr_kospi, raw_nsi, ind, cached=None
         "currentKospi": round(curr_kospi, 2),
         "inputs": {
             "dailyExport": curr_dexp,
+            "expYoy": exp_yoy_curr,
+            "expYoySlope": exp_yoy_slope,
             "gdpTril": curr_gdp,
             "m2Tril": curr_m2,
             "cli": curr_cli,
@@ -1443,7 +1457,124 @@ def fetch_macro_valuation_compass(api_key, curr_kospi, raw_nsi, ind, cached=None
     }
 
 
-def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign_daily, ind, valuation):
+def build_leading_consensus(macro_compass, raw_nsi, foreign_daily, ind):
+    """
+    🔍 [아이디어 ②] 5대 순수 선행지표 방향성 교차 검증기 (수출 절대금액 착시 제거 & 피크아웃 검증)
+    1) 경기선행지수 순환변동치 (전월비 + 실시간 Nowcast 방향)
+    2) 한국은행 뉴스심리지수 (20일 평균 기준선 100 회복 및 추세)
+    3) 일평균 수출 모멘텀 기울기 (YoY 증가율 유지·확대 vs 피크아웃 둔화)
+    4) 국고채 장단기 금리차 (10Y-1Y 확장 커브 ≥ +0.40%p)
+    5) 글로벌 반도체(SOX) 지지 & 외국인 5일 누적 순매수(+) 전환
+    """
+    if not macro_compass:
+        return None
+
+    inp = macro_compass.get('inputs') or {}
+    nc = macro_compass.get('nowcast') or {}
+
+    # 1) 선행지수 순환변동치
+    cli_val = float(inp.get('cli', 100.0))
+    cli_mom = float(inp.get('cliMom', 0.0))
+    est_cli_d = float(nc.get('estCliDelta', 0.0))
+    c1_up = (cli_mom > 0 and est_cli_d >= -0.05) or (cli_mom >= 0 and est_cli_d > 0.05)
+
+    # 2) 뉴스심리지수 (NSI)
+    nsi_recent = [x['value'] for x in raw_nsi[-20:]] if raw_nsi and len(raw_nsi) >= 20 else None
+    nsi_prev = [x['value'] for x in raw_nsi[-40:-20]] if raw_nsi and len(raw_nsi) >= 40 else nsi_recent
+    nsi_avg = round(sum(nsi_recent) / len(nsi_recent), 2) if nsi_recent else float(inp.get('nsi20dAvg', 95.0))
+    nsi_diff = round(nsi_avg - (sum(nsi_prev) / len(nsi_prev)), 2) if (nsi_recent and nsi_prev) else float(inp.get('nsiDiff', 0.0))
+    c2_up = (nsi_avg >= 100.0 and nsi_diff >= 0.0) or (nsi_avg >= 97.5 and nsi_diff >= 1.5)
+
+    # 3) 일평균 수출 모멘텀 기울기 (YoY 피크아웃 체크)
+    exp_yoy = inp.get('expYoy')
+    exp_slope = float(inp.get('expYoySlope', 0.0))
+    est_exp_g = float(nc.get('estExpGrowthPct', 0.0))
+    if exp_yoy is not None:
+        c3_up = (float(exp_yoy) > 0.0 and exp_slope >= 0.0)
+        c3_val = f"YoY {float(exp_yoy):+.1f}% (기울기 {exp_slope:+.1f}%p)"
+    else:
+        c3_up = (est_exp_g >= 0.8)
+        c3_val = f"Nowcast 수출증감 {est_exp_g:+.2f}%"
+
+    # 4) 국고채 장단기 금리차 (10Y - 1Y)
+    sp10_1 = float(ind.get('spread_10y_1y', inp.get('spread10y1y', ind.get('spread', 0.1))))
+    c4_up = (sp10_1 >= 0.40)
+
+    # 5) 미 반도체(SOX) & 외국인 5일 누적 수급 동조
+    cum5 = int(foreign_daily[-1].get('cum5', 0)) if foreign_daily else 0
+    sox_r = float(ind.get('sox_ratio', 0.0))
+    c5_up = (cum5 > 0 and sox_r >= -0.5)
+
+    items = [
+        {
+            "id": "cli",
+            "name": "선행지수 순환변동치",
+            "value": f"{cli_val:.1f} (전월비 {cli_mom:+.1f}p · Now {nc.get('estCli', cli_val)})",
+            "isUp": c1_up,
+            "tag": "↗ 상승 전환" if c1_up else "↘ 둔화 진행"
+        },
+        {
+            "id": "nsi",
+            "name": "뉴스심리지수(NSI)",
+            "value": f"20일평균 {nsi_avg:.1f} ({'기준100 상회' if nsi_avg >= 100 else '기준100 하회'})",
+            "isUp": c2_up,
+            "tag": "↗ 심리 확장" if c2_up else "↘ 심리 위축"
+        },
+        {
+            "id": "export_slope",
+            "name": "수출 증가율 기울기",
+            "value": c3_val,
+            "isUp": c3_up,
+            "tag": "↗ 모멘텀 가속" if c3_up else "↘ 탄력 둔화"
+        },
+        {
+            "id": "yield_curve",
+            "name": "장단기 금리차(10Y-1Y)",
+            "value": f"{sp10_1:+.2f}%p (확장기준 +0.40%p)",
+            "isUp": c4_up,
+            "tag": "↗ 경기 확장" if c4_up else "→ 스프레드 얇음"
+        },
+        {
+            "id": "semi_foreign",
+            "name": "반도체·외인 5일수급",
+            "value": f"외인5일 {cum5:+,}억 / SOX {sox_r:+.1f}%",
+            "isUp": c5_up,
+            "tag": "↗ 수급 유입" if c5_up else "↘ 수급 미전환"
+        }
+    ]
+
+    up_cnt = sum(1 for x in items if x['isUp'])
+    if up_cnt >= 4:
+        status = "strong"
+        badge = f"🟢 선행지표 합의: 5개 중 {up_cnt}개 우상향 (강한 경기 반등)"
+        verdict_line = f"5대 순수 선행지표 중 {up_cnt}개가 일제히 우상향 동조 중입니다. 거시 사이클 반등 신뢰도가 매우 높습니다."
+    elif up_cnt == 3:
+        status = "turning"
+        badge = f"🔵 선행지표 합의: 5개 중 3개 우상향 (저점 통과 신호)"
+        verdict_line = "5대 선행지표 중 과반(3개)이 상승 전환하여 경기 바닥 통과 신호가 켜졌습니다. 차트 안착 시 적극 대응이 유효합니다."
+    elif up_cnt == 2:
+        status = "mixed"
+        badge = f"🟡 선행지표 합의: 5개 중 2개 개선 (과반 미달 · 바닥 탐색)"
+        verdict_line = "일부 선행지표(2개)가 개선 조짐을 보이나 아직 과반(3개) 미달입니다. 바닥 다지기 변동성을 염두에 두고 분할 관망하세요."
+    else:
+        status = "weak"
+        badge = f"🟠 선행지표 합의: 5개 중 {up_cnt}개 우상향 (선행 둔화 · 착시 주의)"
+        verdict_line = (
+            f"과거 확정 수출액·통화량 수준으로는 저렴해 보이나, 미래 방향을 가리키는 5대 순수 선행지표 중 상승 전환은 {up_cnt}개뿐입니다. "
+            "실물 피크아웃 우려가 주가에 선반영된 구간이므로 최소 3개 이상 상승 전환 전까지 섣부른 예측 매수를 자제하세요."
+        )
+
+    return {
+        "upCount": up_cnt,
+        "totalCount": 5,
+        "status": status,
+        "badge": badge,
+        "verdictLine": verdict_line,
+        "items": items
+    }
+
+
+def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign_daily, ind, valuation, uptrend=None, macro_compass=None):
     """
     🎯 실전 매수 타점 5대 체크리스트 & 종합 스코어(0~100점) 및 권장 현금/주식 비중 산출
     각 항목 최대 20점 (pass=20, partial=10~12, fail=0~4)
@@ -1625,37 +1756,90 @@ def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign
     pass_count = sum(1 for item in checklist if item['status'] == 'pass')
     partial_count = sum(1 for item in checklist if item['status'] == 'partial')
 
-    # 과열장 예외 처리 (RSI >= 70 & 이격도 >= 105%)
-    if curr_rsi >= 70.0 and disparity20 >= 105.0:
-        verdict = "🔴 단기 과열 · 분할 차익실현 구간"
+    # 🔗 [아이디어 ①] 3단계 게이트(가치 × 선행지표 합의도 × 차트 추세) 마스터 엔진 — 대시보드 전체 비중·결론 완전 단일화
+    u_stage = (uptrend or {}).get('stage', 'downtrend')
+    w10 = ((macro_compass or {}).get('windows') or {}).get('10y') or {}
+    comp_gap = float(w10.get('compositeGapPct', -10.0))
+    quad = (macro_compass or {}).get('quadrant') or {}
+    is_dir_up = bool(quad.get('isDirUp', False))
+    lc = (macro_compass or {}).get('leadingConsensus') or {}
+    lead_up = int(lc.get('upCount', 0))
+
+    if (curr_rsi >= 70.0 and disparity20 >= 105.0) or (comp_gap >= 15.0 and not is_dir_up):
+        verdict = "🔴 고평가·과열 위험 경보 (비중 축소 · 현금 확보)"
         verdict_color = "red"
-        stock_weight = 30
-        cash_weight = 70
-        action_summary = "단기 과열권 진입으로 추격 매수를 금하고, 수익 실현을 통해 현금 비중을 확보하세요."
-    elif total_score >= 76 and pass_count >= 4:
-        verdict = "🟢 적극 매수 타점 (진바닥 시그널 점등)"
-        verdict_color = "green"
-        stock_weight = 75
-        cash_weight = 25
-        action_summary = "가격·기술·수급 핵심 바닥 조건 4개 이상이 충족되었습니다. 주도주(반도체·대형주) 및 지수 ETF 비중을 적극 확대하세요."
-    elif total_score >= 60 and pass_count >= 3:
-        verdict = "🔵 분할 매수 구간 (1~2차 저점 매집)"
-        verdict_color = "blue"
-        stock_weight = 50
-        cash_weight = 50
-        action_summary = "5대 조건 중 3개 이상이 충족되었습니다. 현금 절반을 남겨둔 채 2~3회 나누어 본격 분할 매수로 접근하세요."
-    elif total_score >= 40:
-        verdict = "🟡 관망 · 소액 정찰병 구간 (진바닥 탐색 중)"
-        verdict_color = "orange"
-        stock_weight = 25
-        cash_weight = 75
-        action_summary = "가격·밸류 매력은 높으나 외국인 누적 수급 전환과 확실한 반등 캔들이 아직 대기 중입니다. 현금 75%를 지키며 정찰병(20~25%)만 유지하세요."
+        stock_weight, cash_weight = 20, 80
+        gate_cap_note = "🚨 고평가·과열 브레이크 작동 (주식 상한 20%)"
+        action_summary = "거시 고평가 또는 단기 기술적 과열 구간입니다. 신규 추격 매수를 금하고 차익실현을 통해 현금 비중을 80%까지 확보하세요."
+    elif u_stage == 'uptrend':
+        if comp_gap >= 10.0:
+            verdict = "🔵 상승장 유지 · 고평가 분할익절 병행 (주식 50%)"
+            verdict_color = "blue"
+            stock_weight, cash_weight = 50, 50
+            gate_cap_note = "⚖️ 상승 추세이나 거시 고평가로 비중 50% 조절"
+            action_summary = "차트 상승장 2대 조건은 유지 중이나 거시 적정가를 상회했습니다. 추격 매수는 금하고 보유분 절반(50%) 중심으로 분할 익절을 병행하세요."
+        else:
+            stock_weight = 75 if lead_up >= 3 else 65
+            cash_weight = 100 - stock_weight
+            verdict = f"🟢 통합 상승장 확정 · 적극 매수 구간 (주식 {stock_weight}%)"
+            verdict_color = "green"
+            gate_cap_note = "✅ 가치·선행·차트 3대 관문 모두 통과"
+            action_summary = (
+                f"가격 메리트와 차트 상승장 2대 조건(20일선 3일 안착 + 3개월 전고점 돌파)이 모두 확인되었습니다. "
+                f"통합 권장 비중 【주식 {stock_weight}% : 현금 {cash_weight}%】로 주도주·지수 ETF 비중을 적극 확대하세요."
+            )
+    elif u_stage == 'gate1_pass':
+        if comp_gap >= 8.0:
+            verdict = "🟡 20일선 회복 · 고평가 경계 관망 (주식 30%)"
+            verdict_color = "orange"
+            stock_weight, cash_weight = 30, 70
+            gate_cap_note = "🔒 거시 고평가 부담으로 상한 30% 제한"
+            action_summary = "20일선은 회복했으나 거시 적정가 대비 비싼 구간입니다. 전고점 돌파 여부를 지켜보며 보수적 비중(30%)을 유지하세요."
+        elif lead_up >= 3 or is_dir_up:
+            verdict = "🔵 1차 추세 회복 + 선행 개선 · 분할 매수 (주식 50%)"
+            verdict_color = "blue"
+            stock_weight, cash_weight = 50, 50
+            gate_cap_note = f"🔓 20일선 안착 + 선행 개선({lead_up}/5) 통과"
+            action_summary = (
+                f"선행지표 개선({lead_up}/5)과 20일선 3일 안착이 확인되었습니다. "
+                "현금 절반(50%)을 남겨둔 채 1~2차 분할 매수로 대응하고, 3개월 전고점 돌파 시 추가 확대하세요."
+            )
+        else:
+            verdict = "🟡 20일선 안착 · 선행지표 전환 대기 (1차 정찰 35%)"
+            verdict_color = "orange"
+            stock_weight, cash_weight = 35, 65
+            gate_cap_note = f"🔒 선행 미전환({lead_up}/5)·전고점 대기 상한 35%"
+            action_summary = (
+                f"20일선 안착(1차 관문)에는 성공했으나 5대 선행지표 합의({lead_up}/5)와 3개월 전고점 돌파가 대기 중입니다. "
+                "【주식 35% : 현금 65%】 이내로 신중히 대응하세요."
+            )
     else:
-        verdict = "🛑 매수 보류 · 현금 방어 구간 (떨어지는 칼날 주의)"
-        verdict_color = "red"
-        stock_weight = 10
-        cash_weight = 90
-        action_summary = "수급 이탈과 하락 추세가 강하게 진행 중입니다. 섣부른 물타기를 멈추고 외국인 5일 누적 순매수 전환까지 현금을 방어하세요."
+        # 하락장 유지(downtrend) 또는 20일선 1~2일 테스트 중(gate1_test): 공격적 매수 잠금(안전 상한선 작동)
+        if lead_up >= 3 and total_score >= 50:
+            verdict = "🟡 선행지표 선제 개선 · 20일선 안착 대기 (정찰 35%)"
+            verdict_color = "orange"
+            stock_weight, cash_weight = 35, 65
+            gate_cap_note = f"🔒 선행 개선({lead_up}/5) · 차트 미안착 상한 35%"
+            action_summary = (
+                f"5대 선행지표({lead_up}/5)는 먼저 우상향 전환했으나 차트가 아직 20일선 3일 안착 전입니다. "
+                "예측 매수를 자제하고 【주식 35% : 현금 65%】 정찰 비중으로 20일선 안착을 기다리세요."
+            )
+        elif total_score >= 45 or comp_gap <= -10.0:
+            verdict = "🟡 저평가 바닥 다지기 · 분할 관망 (추세 확인 전 상한 25%)"
+            verdict_color = "orange"
+            stock_weight, cash_weight = 25, 75
+            gate_cap_note = f"🔒 선행 둔화({lead_up}/5)·하락장 안전 상한 (최대 25%)"
+            action_summary = (
+                f"역추세 바닥 매력도({total_score}점 · 적정가 대비 {abs(comp_gap):.1f}% 저렴)는 높으나, "
+                f"5대 선행지표 둔화({lead_up}/5 상승) 및 20일선 아래 하락장이 유지 중입니다. "
+                "보유분 투매는 금하되 신규 공격 매수는 보류하고 【주식 25%(정찰병) : 현금 75%】 방어 원칙을 지키세요."
+            )
+        else:
+            verdict = "🛑 하락 추세 진행 · 현금 최우선 방어 (매수 보류)"
+            verdict_color = "red"
+            stock_weight, cash_weight = 10, 90
+            gate_cap_note = "🔒 가격·선행·차트 모두 미충족 (상한 10%)"
+            action_summary = "거시 선행지표 둔화와 차트 하락 추세, 외국인 수급 이탈이 겹친 구간입니다. 섣부른 물타기를 멈추고 현금 90%를 방어하세요."
 
     return {
         "totalScore": total_score,
@@ -1665,6 +1849,8 @@ def evaluate_buy_strategy(raw_nsi, kospi_candles, ma20_daily, rsi_daily, foreign
         "verdictColor": verdict_color,
         "stockWeight": stock_weight,
         "cashWeight": cash_weight,
+        "gateCapNote": gate_cap_note,
+        "leadUpCount": lead_up,
         "actionSummary": action_summary,
         "disparity20": disparity20,
         "rsi14": curr_rsi,
@@ -1709,31 +1895,34 @@ def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_str
         sync_note = "20일선을 회복하며 추세 전환을 시도 중이며"
     else:
         sync_note = "하방 압력이 이어지는 조정 구간이며"
-    # 거시 선행지표 대비 괴리율 & 평균 회귀 확률 요약 문구
+    # 거시 선행지표 대비 괴리율 + 5대 선행 합의도 + 단기/장기 분리 확률 요약 문구
     macro_note = ""
     if macro_compass and macro_compass.get('windows', {}).get('10y'):
         w10 = macro_compass['windows']['10y']
         fair10 = float(w10.get('compositeFair', 0))
         gap10 = float(w10.get('compositeGapPct', 0))
+        lc = macro_compass.get('leadingConsensus') or {}
+        up_cnt = int(lc.get('upCount', 0))
+        is_dir_up = bool((macro_compass.get('quadrant') or {}).get('isDirUp', False)) or (up_cnt >= 3)
         if fair10 > 0:
             if gap10 >= 15:
-                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 +{gap10:.1f}% 비쌈(조정 확률 85%+)"
+                prob_txt = f"적정가({fair10:,.0f}P) 대비 +{gap10:.1f}% 과열(단기·장기 조정 확률 75~85%+)"
             elif gap10 >= 5:
-                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 +{gap10:.1f}% 비쌈(조정 확률 약 70%)"
+                prob_txt = f"적정가({fair10:,.0f}P) 대비 +{gap10:.1f}% 고평가(평균회귀 조정 확률 약 70%)"
             elif gap10 > -5:
-                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 {gap10:+.1f}% 적정 구간(중립)"
-            elif gap10 > -15:
-                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 {abs(gap10):.1f}% 저렴(중장기 반등 확률 약 70%)"
+                prob_txt = f"적정가({fair10:,.0f}P) 대비 {gap10:+.1f}% 적정 중립(선행합의 {up_cnt}/5)"
+            elif is_dir_up:
+                prob_txt = f"적정가({fair10:,.0f}P) 대비 {abs(gap10):.1f}% 저평가 & 선행 개선({up_cnt}/5) ➔ 단기 반등 75% · 장기 회귀 90%+"
             else:
-                prob_txt = f"선행지표 적정가({fair10:,.0f}P) 대비 {abs(gap10):.1f}% 저렴(1년 내 반등 확률 90%+)"
+                prob_txt = f"적정가({fair10:,.0f}P) 대비 {abs(gap10):.1f}% 저평가이나 선행 둔화({up_cnt}/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+"
             macro_note = f" | 📊 {prob_txt}"
 
     line2 = (
-        f"🔍 [국내 수급·차트 교차 진단] 코스피 {kospi:,.2f}P({kospi_change:+.2f}%)로 {pos_str}에서 {sync_note}, "
+        f"🔍 [국내 수급·선행 교차 진단] 코스피 {kospi:,.2f}P({kospi_change:+.2f}%)로 {pos_str}에서 {sync_note}, "
         f"외국인 당일 {f_today:+,}억(5일 누적 {cum5:+,}억 {cum5_str}) · 환율 {usdkrw:,.1f}원 · PBR {pbr:.2f}배(RSI {rsi:.1f}){macro_note}."
     )
 
-    # 3줄 [안전 추세 실전 대응]: 20일선 3일 안착 + 3개월 전고점 돌파 최우선 기준
+    # 3줄 [안전 추세 실전 대응]: 20일선 3일 안착 + 3개월 전고점 돌파 + 통합 권장 비중 단일화
     u_stage = uptrend.get('stage', 'downtrend')
     u_high3m = uptrend.get('high3m', 0)
     ev_hint = ""
@@ -1743,18 +1932,18 @@ def generate_daily_commentary(kospi, kospi_change, ma20, ind, valuation, buy_str
 
     if u_stage == 'uptrend':
         line3 = (
-            f"🛡️ [안전 추세 실전 대응] 🟢 상승장 2대 절대 조건(20일선 3일 안착 + 3개월 전고점 {u_high3m:,.0f}P 돌파) 모두 확정! "
-            f"매수 점수 {score}점 기준 【주식 {st_w}% : 현금 {ca_w}%】로 주도주·지수 ETF 비중을 적극 운용하세요."
+            f"🛡️ [통합 실전 대응] 🟢 상승장 2대 절대 조건(20일선 3일 안착 + 3개월 전고점 {u_high3m:,.0f}P 돌파) 확정! "
+            f"통합 권장 비중 【주식 {st_w}% : 현금 {ca_w}%】로 주도주·지수 ETF 비중을 운용하세요."
         )
     elif u_stage in ('gate1_pass', 'gate1_test'):
         line3 = (
-            f"🛡️ [안전 추세 실전 대응] {uptrend.get('stageLabel', '🟡 1차 관문 테스트 중')} —{ev_hint} "
-            f"3개월 전고점({u_high3m:,.0f}P) 돌파 전까지는 성급한 추격 매수를 자제하고 소액 분할·관망 대응을 유지하세요."
+            f"🛡️ [통합 실전 대응] {uptrend.get('stageLabel', '🟡 1차 관문 테스트 중')} —{ev_hint} "
+            f"선행지표 과반(3/5↑) 전환 및 3개월 전고점({u_high3m:,.0f}P) 돌파 전까지는 통합 권장 비중 【주식 {st_w}% : 현금 {ca_w}%】 원칙으로 분할 대응하세요."
         )
     else:
         line3 = (
-            f"🛡️ [안전 추세 실전 대응] 🔴 상승장 2대 절대 조건 모두 미충족(하락장 유지) —{ev_hint} "
-            f"리포트·단기 반등에 흔들린 예측 매수를 경계하고, 20일선 3일 연속 안착 및 3개월 전고점({u_high3m:,.0f}P) 돌파 확인 전까지 현금 중심 방어를 유지하세요."
+            f"🛡️ [통합 실전 대응] 🔴 차트 하락장 유지 & 선행지표 저점 미확인 —{ev_hint} "
+            f"가격 저평가만 믿은 예측 매수를 금하고(보유분 투매는 자제), 선행지표 턴어라운드 + 20일선 3일 안착 확인 전까지 통합 권장 비중 【주식 {st_w}% : 현금 {ca_w}%】 방어 원칙을 지키세요."
         )
 
     return [line1, line2, line3]
@@ -1886,17 +2075,7 @@ def main():
         f"배당 {valuation['divYield']}% | 일드갭 +{valuation['yieldGap']}%p"
     )
 
-    # 6. 실전 매수 타점 5대 체크리스트 & 종합 스코어 산출
-    buy_strategy = evaluate_buy_strategy(
-        raw_data, kospi_daily, ma20_daily, rsi14_daily, foreign_daily, indicators, valuation
-    )
-    print(
-        f"✓ 매수 타점 스코어: {buy_strategy['totalScore']}점 "
-        f"(5개 중 {buy_strategy['passCount']}개 충족) -> {buy_strategy['verdict']} "
-        f"[주식 {buy_strategy['stockWeight']}% : 현금 {buy_strategy['cashWeight']}%]"
-    )
-
-    # 7. 다우존스 · 코스피 고점 대비 등락률 & 상승장 진입 2대 절대 조건 & 당잠사 리포트 수집
+    # 6. 다우존스 · 코스피 고점 대비 등락률 & 상승장 진입 2대 절대 조건 & 당잠사 리포트 수집
     drawdown = {
         "kospi": calc_kospi_drawdown(kospi_daily, kospi_monthly, indicators),
         "dow": fetch_dow_drawdown((cached_data.get('drawdown') or {}).get('dow')),
@@ -1913,17 +2092,36 @@ def main():
 
     dangjamsa_report = fetch_dangjamsa_report(cached_data.get('dangjamsaReport'))
 
-    # 7-1. 김영익 거시 적정코스피 4대 모델 · 가치×방향 4분면 · Nowcast 산출
+    # 7. 김영익 거시 적정코스피 4대 모델 · 가치×방향 4분면 · Nowcast · 5대 선행지표 교차 검증 산출
     macro_compass = fetch_macro_valuation_compass(
         API_KEY, curr_kospi, raw_data, indicators, cached_data.get('macroCompass')
     )
     if macro_compass:
+        macro_compass['currentKospi'] = round(curr_kospi, 2)
+        macro_compass['leadingConsensus'] = build_leading_consensus(
+            macro_compass, raw_data, foreign_daily, indicators
+        )
         w10 = macro_compass['windows']['10y']
+        lc_badge = (macro_compass.get('leadingConsensus') or {}).get('badge', '')
         print(
             f"✓ 거시 적정코스피(10Y): 적정 {w10['compositeFair']}P vs 현재 {curr_kospi}P "
             f"({w10['compositeGapPct']:+.2f}%, 백분위 {w10['percentile']}%) | "
-            f"{macro_compass['quadrant']['title']}"
+            f"{macro_compass['quadrant']['title']} | {lc_badge}"
         )
+
+    # 7-1. 3단계 게이트(가치 × 선행합의 × 차트추세) 통합 마스터 매수 판정 & 단일 권장 비중 산출
+    buy_strategy = evaluate_buy_strategy(
+        raw_data, kospi_daily, ma20_daily, rsi14_daily, foreign_daily, indicators, valuation,
+        uptrend=uptrend_check, macro_compass=macro_compass
+    )
+    if macro_compass and 'quadrant' in macro_compass:
+        macro_compass['quadrant']['unifiedStockWeight'] = buy_strategy['stockWeight']
+        macro_compass['quadrant']['unifiedCashWeight'] = buy_strategy['cashWeight']
+        macro_compass['quadrant']['unifiedGateNote'] = buy_strategy.get('gateCapNote', '')
+    print(
+        f"✓ 통합 마스터 판정: 바닥매력 {buy_strategy['totalScore']}점 -> {buy_strategy['verdict']} "
+        f"[통합 주식 {buy_strategy['stockWeight']}% : 현금 {buy_strategy['cashWeight']}%] ({buy_strategy.get('gateCapNote', '')})"
+    )
 
     # 8. 당잠사 리포트 + 수급/차트 + 상승장 조건 통합 3줄 실전 논평 생성
     curr_ma20 = ma20_daily[-1] if (ma20_daily and ma20_daily[-1]) else curr_kospi

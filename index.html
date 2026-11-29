@@ -953,6 +953,27 @@ a:hover { text-decoration: underline; }
   font-size: 0.88rem; font-weight: 700; color: #e2e8f0; line-height: 1.55;
 }
 
+/* 🔍 5대 선행지표 방향성 교차 검증 박스 */
+.lc-box {
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid rgba(255, 209, 102, 0.38);
+  border-radius: 10px; padding: 11px 14px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.lc-head {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 6px; font-size: 0.86rem; font-weight: 900; color: #f8fafc;
+}
+.lc-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.lc-chip {
+  font-size: 0.78rem; font-weight: 800; padding: 4px 9px; border-radius: 6px;
+  border: 1px solid var(--border); background: #0d172e; color: #cbd5e1;
+  display: inline-flex; align-items: center; gap: 5px;
+}
+.lc-chip.up { border-color: rgba(0,245,160,0.45); color: #00f5a0; background: rgba(0,214,143,0.12); }
+.lc-chip.down { border-color: rgba(255,107,122,0.38); color: #fca5a5; background: rgba(255,77,94,0.1); }
+.lc-verdict { font-size: 0.83rem; font-weight: 700; color: #cbd5e1; line-height: 1.5; }
+
 /* 🎛️ What-If 슬라이더 */
 .whatif-grid {
   display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; align-items: center;
@@ -995,10 +1016,10 @@ a:hover { text-decoration: underline; }
   <!-- ⭐ 1. 오늘의 한눈 요약: 매수 판정 · 권장 비중 · 안전추세 방아쇠 · 고점대비 등락률 -->
   <section class="hero">
     <div class="hero-left">
-      <div class="hero-cap">🎯 오늘의 매수 판정</div>
+      <div class="hero-cap">🎯 오늘의 통합 매수 판정 <small style="font-size:0.8rem;color:#94a3b8;font-weight:700;">(가치 · 선행지표 · 차트 3대 관문 단일화)</small></div>
       <div class="verdict-banner v-orange" id="elVerdictBanner">데이터 분석 중…</div>
       <div class="hero-score-row">
-        <div class="score-num-wrap"><span class="score-big" id="elBuyScore">-</span><span class="score-max">/ 100점</span></div>
+        <div class="score-num-wrap"><span style="font-size:0.86rem;color:#94a3b8;font-weight:800;margin-right:6px;">역추세 바닥 매력도</span><span class="score-big" id="elBuyScore">-</span><span class="score-max">/ 100점</span></div>
         <div class="score-count-badge" id="elPassCountBadge">5대 조건 분석중</div>
       </div>
       <div class="alloc-box">
@@ -1142,6 +1163,15 @@ a:hover { text-decoration: underline; }
             <div class="q-cond">고평가 + 선행지수 하락 ↘</div>
             <div class="q-act">주식 비중 20% 이하 축소</div>
           </div>
+        </div>
+
+        <div class="lc-box" id="mcLeadConsensusBox">
+          <div class="lc-head">
+            <span>🔍 5대 순수 선행지표 교차 검증 (착시 방지)</span>
+            <span id="mcLeadBadge" style="color:#ffd166;">검증 중…</span>
+          </div>
+          <div class="lc-chips" id="mcLeadChips"></div>
+          <div class="lc-verdict" id="mcLeadVerdict">-</div>
         </div>
 
         <div class="nowcast-bar" id="mcNowcastBox">
@@ -3125,38 +3155,53 @@ function renderMacroCompass(){
   gb.className = 'pt-gap-badge ' + (isCheap ? 'cheap' : 'dear');
   gb.textContent = `적정가 대비 ${Math.abs(compGap).toFixed(1)}% ${isCheap ? '저렴 (저평가)' : '비쌈 (고평가)'}`;
 
-  // 📊 평균 회귀 통계 확률 진단 배너
+  // 📊 [아이디어 ③] 단기(1~3개월) vs 장기(6~12개월) 조건부 분리 확률 진단 배너
+  const LC = MC.leadingConsensus || null;
+  const leadUp = LC ? (LC.upCount ?? 0) : 0;
   const ps = $('mcProbSummary');
   if (ps) {
     const kTxt = `${Math.round(currK).toLocaleString()}P`;
     const fTxt = `${Math.round(compFair).toLocaleString()}P`;
     const absGap = Math.abs(compGap).toFixed(1);
     const upsidePct = currK > 0 ? ((compFair - currK) / currK) * 100 : 0;
-    const ncDirUp = S.mcUseNowcast ? (MC.nowcast && MC.nowcast.estCliDelta > 0) : (MC.quadrant ? MC.quadrant.isDirUp : false);
-    const dirHint = ncDirUp
-      ? '선행지수도 상승 전환되어 방향성까지 우호적입니다.'
-      : '단, 선행지수가 둔화 중이라 단기 변동성·횡보 구간을 동반할 수 있습니다.';
+    const ncDirUp = (S.mcUseNowcast ? (MC.nowcast && MC.nowcast.estCliDelta > 0) : (MC.quadrant ? MC.quadrant.isDirUp : false)) || (leadUp >= 3);
 
     if (compGap >= 15) {
       ps.style.background = 'rgba(255,77,94,0.14)';
       ps.style.borderColor = 'rgba(255,77,94,0.45)';
-      ps.innerHTML = `🚨 <b>극단적 고평가 경보:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#ff6b7a;">+${absGap}% 비쌉니다.</b> 과거 통계상 향후 3~6개월 내 하락 조정(평균 회귀) 확률 <b style="color:#ff6b7a;">85% 이상</b> 구간이므로 추격 매수를 금하고 현금 비중을 높이세요.`;
+      ps.innerHTML =
+        `🚨 <b>극단적 고평가 경보:</b> 현재 코스피(${kTxt})는 적정가(${fTxt}) 대비 <b style="color:#ff6b7a;">+${absGap}% 비쌉니다.</b><br>` +
+        `• <b>단기(1~3개월):</b> 과열 피로 누적에 따른 <b style="color:#ff6b7a;">변동성 확대·하락 조정 확률 약 75%</b><br>` +
+        `• <b>장기(6~12개월):</b> 적정 가치 방향 <b style="color:#ff6b7a;">평균 회귀 하락 확률 85% 이상</b> (주식 20% 이하 축소 권고)`;
     } else if (compGap >= 5) {
       ps.style.background = 'rgba(255,159,28,0.14)';
       ps.style.borderColor = 'rgba(255,159,28,0.45)';
-      ps.innerHTML = `⚠️ <b>고평가 주의:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#ffd166;">+${absGap}% 비쌉니다.</b> 과거 통계상 상승 탄력 둔화 및 하락 조정 확률 <b style="color:#ffd166;">약 70%</b> 수준이므로 분할 익절 관점으로 대응하세요.`;
+      ps.innerHTML =
+        `⚠️ <b>고평가 주의 구간:</b> 현재 코스피(${kTxt})는 적정가(${fTxt}) 대비 <b style="color:#ffd166;">+${absGap}% 비쌉니다.</b><br>` +
+        `• <b>단기(1~3개월):</b> ${ncDirUp ? '경기 모멘텀으로 관성 유지 가능하나 상승 탄력 둔화(조정 확률 55%)' : '<b style="color:#ffd166;">선행 둔화 동반으로 단기 조정 확률 약 70%</b>'}<br>` +
+        `• <b>장기(6~12개월):</b> 평균 회귀에 따른 <b style="color:#ffd166;">조정 확률 약 70%</b> (신규 추격 금지 · 분할 익절)`;
     } else if (compGap > -5) {
       ps.style.background = 'rgba(148,163,184,0.12)';
       ps.style.borderColor = 'rgba(148,163,184,0.35)';
-      ps.innerHTML = `⚖️ <b>적정 가치 중립:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt})와 유사한 수준(${compGap >= 0 ? '+' : ''}${compGap.toFixed(1)}%)입니다. 상승·하락 확률 <b>50:50 중립</b> 구간으로, 수급과 실적 추세에 집중하세요.`;
-    } else if (compGap > -15) {
-      ps.style.background = 'rgba(59,130,246,0.14)';
-      ps.style.borderColor = 'rgba(59,130,246,0.45)';
-      ps.innerHTML = `🟢 <b>저평가 매력 구간:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#60a5fa;">${absGap}% 저렴합니다.</b> 과거 통계상 중장기 반등 확률 <b style="color:#00f5a0;">약 70%</b> (적정가까지 +${upsidePct.toFixed(1)}% 여력) · ${dirHint}`;
+      ps.innerHTML =
+        `⚖️ <b>적정 가치 균형:</b> 현재 코스피(${kTxt})는 적정가(${fTxt}) 부근(${compGap >= 0 ? '+' : ''}${compGap.toFixed(1)}%)입니다.<br>` +
+        `• <b>단기(1~3개월):</b> 선행지표 합의(${leadUp}/5) 기준 ${ncDirUp ? '<b style="color:#00f5a0;">완만한 우상향 우위(60%)</b>' : '<b style="color:#ffd166;">박스권 등락 우위(60%)</b>'}<br>` +
+        `• <b>장기(6~12개월):</b> 상승·하락 확률 <b>50:50 중립</b> (차트 추세·외국인 수급 중심 대응)`;
+    } else if (ncDirUp) {
+      ps.style.background = 'rgba(0,214,143,0.13)';
+      ps.style.borderColor = 'rgba(0,214,143,0.45)';
+      ps.innerHTML =
+        `🟢 <b>저평가 + 선행 개선 동조:</b> 현재 코스피(${kTxt})는 적정가(${fTxt}) 대비 <b style="color:#00f5a0;">${absGap}% 저렴</b>하며 선행 방향도 우호적입니다.<br>` +
+        `• <b>단기(1~3개월):</b> 선행 모멘텀 개선(합의 ${leadUp}/5)으로 <b style="color:#00f5a0;">추세 반등 확률 약 75%</b><br>` +
+        `• <b>장기(6~12개월):</b> 적정가까지 <b style="color:#00f5a0;">평균 회귀 상승 확률 90%+ (+${upsidePct.toFixed(1)}% 여력)</b>`;
     } else {
-      ps.style.background = 'rgba(0,214,143,0.12)';
-      ps.style.borderColor = 'rgba(0,214,143,0.42)';
-      ps.innerHTML = `💎 <b>역사적 바닥권 저평가:</b> 현재 코스피(${kTxt})는 선행지표 적정가(${fTxt}) 대비 <b style="color:#00f5a0;">${absGap}% 저렴합니다.</b> 과거 통계상 1년 내 반등 회귀 확률 <b style="color:#00f5a0;">90% 이상</b> (적정가까지 +${upsidePct.toFixed(1)}% 여력) · ${dirHint}`;
+      const longProb = compGap <= -15 ? '85% 이상' : '약 70%';
+      ps.style.background = 'rgba(255,176,32,0.12)';
+      ps.style.borderColor = 'rgba(255,209,102,0.42)';
+      ps.innerHTML =
+        `💎 <b>시간축 분리 진단 (저평가 vs 선행 둔화):</b> 현재 코스피(${kTxt})는 적정가(${fTxt}) 대비 <b style="color:#00f5a0;">${absGap}% 저렴</b>합니다.<br>` +
+        `• <b>단기(1~3개월):</b> 선행지표 둔화(합의 ${leadUp}/5)로 <b style="color:#ffd166;">박스권 횡보·추가 조정 확률 약 65%</b> <span style="color:#94a3b8;">(예측 매수 금지)</span><br>` +
+        `• <b>장기(6~12개월):</b> 선행지표 저점 통과 후 <b style="color:#00f5a0;">평균 회귀 반등 확률 ${longProb} (+${upsidePct.toFixed(1)}% 여력)</b> <span style="color:#94a3b8;">(투매 금지)</span>`;
     }
   }
 
@@ -3194,27 +3239,32 @@ function renderMacroCompass(){
     `;
   }).join('');
 
-  // 4분면 동적 업데이트 (현재 선택된 가중치/Nowcast 기준 괴리율 & 방향성 반영)
+  // 4분면 동적 업데이트 + 상단 마스터 엔진과 권장 비중 완전 동기화
   const nc = MC.nowcast || {};
   const inp = MC.inputs || {};
-  const isDirUp = S.mcUseNowcast ? (nc.estCliDelta > 0) : (MC.quadrant ? MC.quadrant.isDirUp : false);
+  const B = S.buyStrategy || {};
+  const uniSw = B.stockWeight ?? (MC.quadrant && MC.quadrant.unifiedStockWeight) ?? 25;
+  const uniCw = B.cashWeight ?? (MC.quadrant && MC.quadrant.unifiedCashWeight) ?? 75;
+  const uniTag = `【통합 권장 비중 — 주식 ${uniSw}% : 현금 ${uniCw}%】`;
+
+  const isDirUp = (S.mcUseNowcast ? (nc.estCliDelta > 0) : (MC.quadrant ? MC.quadrant.isDirUp : false)) || (leadUp >= 3);
   let qCode, qColor, qTitle, qDesc;
   if (isCheap && isDirUp) {
     qCode = 'Q1_BUY'; qColor = 'green';
-    qTitle = '🟢 [1사분면] 저평가 + 선행지수 상승 ➔ 적극 매수 (주식 60%+)';
-    qDesc = '가격 저평가와 경기선행 반등이 겹친 최적 구간입니다. 차트 상승장 조건 확인과 함께 비중을 적극 확대하세요.';
+    qTitle = '🟢 [1사분면] 저평가 + 선행 개선 ➔ 적극 매수 탐색';
+    qDesc = `가격 저평가와 경기선행 개선이 맞물린 구간입니다. 차트 20일선·전고점 관문 통과 여부에 맞춘 ${uniTag} 원칙을 적용하세요.`;
   } else if (isCheap && !isDirUp) {
     qCode = 'Q2_WAIT'; qColor = 'orange';
-    qTitle = '🟡 [2사분면] 저평가 + 선행지수 둔화 ➔ 분할 관망 (현금 방어)';
-    qDesc = '적정가 대비 저렴해졌으나 선행지수가 둔화 중이어서 박스권·추가 조정 가능성이 있습니다. 현금을 지키며 추세 전환을 기다리세요.';
+    qTitle = `🟡 [2사분면] 저평가 + 선행 둔화 ➔ 분할 관망 (주식 상한 ${uniSw}%)`;
+    qDesc = `적정가 대비 저렴하나 5대 선행지표(${leadUp}/5 상승)가 둔화 중이어서 단기 박스권·조정 가능성이 높습니다. ${uniTag}로 현금을 방어하며 추세 전환을 기다리세요.`;
   } else if (!isCheap && isDirUp) {
     qCode = 'Q3_HOLD'; qColor = 'blue';
-    qTitle = '🔵 [3사분면] 고평가 + 선행지수 상승 ➔ 보유 · 분할 익절';
-    qDesc = '경기 확장에 힘입은 낙관 장세이나 적정가를 넘어섰습니다. 신규 추격 매수는 금하고 괴리율 확대 시 분할 익절하세요.';
+    qTitle = '🔵 [3사분면] 고평가 + 선행 상승 ➔ 보유 · 분할 익절';
+    qDesc = `경기 확장에 힘입은 낙관 장세이나 적정가를 상회 중입니다. 신규 추격 매수는 금하고 ${uniTag} 범위에서 분할 익절을 병행하세요.`;
   } else {
     qCode = 'Q4_RISK'; qColor = 'red';
-    qTitle = '🔴 [4사분면] 고평가 + 선행지수 하락 ➔ 위험 경보 (주식 20% 이하)';
-    qDesc = '고평가 상태에서 경기선행지수마저 꺾인 가장 위험한 구간입니다. 주식 비중을 20% 이하로 축소해 리스크를 방어하세요.';
+    qTitle = '🔴 [4사분면] 고평가 + 선행 하락 ➔ 위험 경보 (현금 확보)';
+    qDesc = `고평가 상태에서 선행지표마저 꺾인 위험 구간입니다. ${uniTag} 이하로 주식 비중을 축소해 리스크를 방어하세요.`;
   }
 
   $('mcQuadBanner').textContent = qTitle;
@@ -3225,6 +3275,23 @@ function renderMacroCompass(){
     const el = $('qCell_' + code);
     if (el) el.classList.toggle('active', code === qCode);
   });
+
+  // 🔍 [아이디어 ②] 5대 순수 선행지표 교차 검증 렌더링
+  if (LC && $('mcLeadConsensusBox')) {
+    const bCol = leadUp >= 4 ? '#00f5a0' : leadUp === 3 ? '#60a5fa' : '#ffd166';
+    if ($('mcLeadBadge')) {
+      $('mcLeadBadge').textContent = LC.badge || `선행 합의: ${leadUp}/5`;
+      $('mcLeadBadge').style.color = bCol;
+    }
+    if ($('mcLeadChips') && Array.isArray(LC.items)) {
+      $('mcLeadChips').innerHTML = LC.items.map(it =>
+        `<span class="lc-chip ${it.isUp ? 'up' : 'down'}" title="${it.value}">${it.isUp ? '🟢' : '🔻'} ${it.name} <b>${it.tag}</b></span>`
+      ).join('');
+    }
+    if ($('mcLeadVerdict')) {
+      $('mcLeadVerdict').textContent = LC.verdictLine || '';
+    }
+  }
 
   if ($('mcNowcastBox')) {
     $('mcNowcastBox').innerHTML =
@@ -3395,7 +3462,8 @@ function renderBuyStrategy(){
   const cMap = { green: '#00f5a0', blue: '#60a5fa', orange: '#ffd166', red: '#ff6b7a' };
   $('elBuyScore').style.color = cMap[B.verdictColor] || '#ffd166';
 
-  $('elPassCountBadge').textContent = `5개 중 ${B.passCount}개 충족 · ${B.partialCount || 0}개 대기`;
+  const capTxt = B.gateCapNote ? ` · ${B.gateCapNote}` : ` · ${B.partialCount || 0}개 대기`;
+  $('elPassCountBadge').textContent = `5대 바닥 ${B.passCount}개 충족${capTxt}`;
 
   const vb = $('elVerdictBanner');
   vb.textContent = B.verdict;
@@ -3403,8 +3471,8 @@ function renderBuyStrategy(){
 
   const sw = B.stockWeight ?? 25;
   const cw = B.cashWeight ?? 75;
-  $('elStockWLabel').textContent = `📈 권장 주식 비중: ${sw}%`;
-  $('elCashWLabel').textContent = `💵 권장 현금 비중: ${cw}%`;
+  $('elStockWLabel').textContent = `📈 통합 권장 주식 비중: ${sw}%`;
+  $('elCashWLabel').textContent = `💵 통합 권장 현금 비중: ${cw}%`;
   $('elAllocStockBar').style.width = `${sw}%`;
   $('elAllocCashBar').style.width = `${cw}%`;
   $('elActionSummary').textContent = B.actionSummary || '';
