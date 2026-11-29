@@ -2095,25 +2095,32 @@ function renderKospiChart(){
       plugins: {
         legend: { display: false },
         annotation: {
-          annotations: (S.uptrendCheck && S.uptrendCheck.high3m && S.uptrendCheck.high3m <= maxH * 1.15 && S.uptrendCheck.high3m >= minL * 0.85) ? {
-            high3mLine: {
-              type: 'line',
-              yMin: S.uptrendCheck.high3m,
-              yMax: S.uptrendCheck.high3m,
-              borderColor: 'rgba(255, 107, 122, 0.85)',
-              borderWidth: 2,
-              borderDash: [7, 5],
-              label: {
-                display: true,
-                content: `🎯 3개월 전고점 ${Number(S.uptrendCheck.high3m).toLocaleString()}P (${S.uptrendCheck.high3mDate || ''})`,
-                position: 'start',
-                color: '#ff6b7a',
-                font: { size: 12, weight: 'bold' },
-                backgroundColor: 'rgba(15, 23, 42, 0.9)',
-                padding: 5
+          annotations: (() => {
+            const U = S.uptrendCheck;
+            if (!U || !U.high3m || U.high3m > maxH * 1.15 || U.high3m < minL * 0.85) return {};
+            const isBreak = (U.cond2Status === 'pass');
+            return {
+              high3mLine: {
+                type: 'line',
+                yMin: U.high3m,
+                yMax: U.high3m,
+                borderColor: isBreak ? 'rgba(0, 245, 160, 0.95)' : 'rgba(255, 107, 122, 0.85)',
+                borderWidth: isBreak ? 2.6 : 2,
+                borderDash: isBreak ? [5, 3] : [7, 5],
+                label: {
+                  display: true,
+                  content: isBreak
+                    ? `🎉 3개월 전고점 돌파! ${Number(U.high3m).toLocaleString()}P (+${Number(U.gap3mPct || 0).toFixed(2)}%)`
+                    : `🎯 3개월 전고점 ${Number(U.high3m).toLocaleString()}P (${U.high3mDate || ''})`,
+                  position: 'start',
+                  color: isBreak ? '#00f5a0' : '#ff6b7a',
+                  font: { size: 12, weight: 'bold' },
+                  backgroundColor: isBreak ? 'rgba(0, 45, 32, 0.92)' : 'rgba(15, 23, 42, 0.9)',
+                  padding: 5
+                }
               }
-            }
-          } : {}
+            };
+          })()
         },
         tooltip: {
           enabled: (drawState.kospi.tool === 'none'),
