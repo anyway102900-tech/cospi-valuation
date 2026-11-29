@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 10:02:04",
+  "updatedAt": "2026-11-29 08:45:14",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -23,10 +23,10 @@
     "spread": 0.11,
     "treasury_3y": 3.729,
     "treasury_1y": 3.619,
-    "usdkrw": 1337.5,
-    "usdkrw_change": -6.5,
-    "usdkrw_ratio": -0.48,
-    "usdkrw_ma5": 1342.4,
+    "usdkrw": 1338.5,
+    "usdkrw_change": -5.5,
+    "usdkrw_ratio": -0.41,
+    "usdkrw_ma5": 1342.6,
     "dxy": 104.03,
     "dxy_change": 0.37,
     "dxy_ratio": 0.35,
@@ -111,17 +111,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,337.5원 / SOX +4.69%",
+        "current": "환율 1,338.5원 / SOX +4.69%",
         "status": "pass",
         "badge": "✅ 대외 안정",
         "score": 20,
-        "desc": "환율(1,337.5원 ≤ 5일선 1,342.4원) 하향 안정 및 미 반도체(+4.69%)·변동성 진정"
+        "desc": "환율(1,338.5원 ≤ 5일선 1,342.6원) 하향 안정 및 미 반도체(+4.69%)·변동성 진정"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(11-27) — 엔비디아 대중 우회 출하 전면 차단과 12월 FOMC 50bp 빅스텝·연속 인상 매파 물결, 중동발 유가 반등(+2%)이 맞물리며 월가는 기술주·비기술주 균형 배분을 권고했습니다.",
-    "🔍 [국내 수급·차트 교차 진단] 코스피 4,915.68P(+4.34%)로 20일선(5,154P) 아래 역배열(이격도 95.4%)에서 급반등이 나왔으나 아직 추세 전환 전 단기 반등 구간이며, 외국인 당일 +11,625억(5일 누적 -2,078억 순매도 이탈 지속) · 환율 1,337.5원 · PBR 0.98배(RSI 41.2)입니다.",
+    "🔍 [국내 수급·차트 교차 진단] 코스피 4,915.68P(+4.34%)로 20일선(5,154P) 아래 역배열(이격도 95.4%)에서 급반등이 나왔으나 아직 추세 전환 전 단기 반등 구간이며, 외국인 당일 +11,625억(5일 누적 -2,078억 순매도 이탈 지속) · 환율 1,338.5원 · PBR 0.98배(RSI 41.2)입니다.",
     "🛡️ [안전 추세 실전 대응] 🔴 상승장 2대 절대 조건 모두 미충족(하락장 유지) — 주요 일정(12월 1일(화): 크레도 테크놀로지(CRDO) 실적 발표)을 주시하며 리포트·단기 반등에 흔들린 예측 매수를 경계하고, 20일선 3일 연속 안착 및 3개월 전고점(7,172P) 돌파 확인 전까지 현금 중심 방어를 유지하세요."
   ],
   "drawdown": {
@@ -186,18 +186,24 @@
     ]
   },
   "newsFactors": {
-    "updatedAt": "2026-11-29 10:02",
+    "updatedAt": "2026-11-29 08:45",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"엔비디아 반등에 마이크론 7%대 급등…美 반도체주 매수세 확산\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
-      "tone": "호재 우위",
-      "toneClass": "pos",
-      "toneScore": 25,
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": 18,
       "theme": "AI·반도체 빅테크",
       "themeCount": 27,
-      "posCount": 17,
-      "negCount": 12,
-      "total": 56,
+      "posCount": 16,
+      "negCount": 17,
+      "total": 57,
       "headlines": [
+        {
+          "title": "뉴욕증시, 기술주 강세 속 나스닥 주간 6% 급등 마감",
+          "source": "기독일보",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XeVN2cmpnQW1yU2xaWHpEdUJiN3NuSElEVkFzMDdtN1B3dmRmcmY1b0U1UzZJNVFUUzcyS3Z0QkJaMWd2aVRaeXF1SmpiN2hNSlZuTHNwNNIBXEFVX3lxTFA3dGZJdXVIMm1VSWJHOGFmclg0bW83QUo0X2dLY3lpVm0yM0VyOUhVaGQxRWJxSGRCaUQ4MlJLWDBSX1lJTGVLdENFcUwzZ3VIdjJBekpVZGhTVjNO?oc=5",
+          "score": 5
+        },
         {
           "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
           "source": "매일경제 마켓",
@@ -205,41 +211,35 @@
           "score": 5
         },
         {
+          "title": "美 AI주 반등에 韓 증시도 훈풍 기대…반도체주 주목",
+          "source": "한국NGO신문",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SclNtVXU5aDZrc01BVC1LRHBZTTU0OGxnb2tWU1RKV25jTWZjVDVaMjVzTzlHMFl1ZDhCZmxRMnJHN082YUxQanpkR21XNmJuRkQ0UFNaRDRLQ21SZXVOanFhSmVDaV82?oc=5",
+          "score": 5
+        },
+        {
+          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
+          "score": 5
+        },
+        {
           "title": "엔비디아 반등에 마이크론 7%대 급등…美 반도체주 매수세 확산",
           "source": "제민일보",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdV8yV1ZuVGNWWFI3X2w5Y1k1d0Y5MzlaNnVyZjkzSnRsTzVxZExudW9pdUdWdkN1Sk9RaC0yTmY0S1JkVTZEeHlqckstYWMzZlk4anVqU1ZDaEIxVkJlVEZQb05hZw?oc=5",
           "score": 5
-        },
-        {
-          "title": "나스닥 2만4000선 회복…뉴욕증시 연말 반등 시동",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90TzFLM2R6ZGs4U09QanNjdElGN05xTHFQVkppRkQ2N28zSktoMG8xcmxSNzVxZ3VjaEhUWDJNUC1hMEE5dUp1bVcyVGtKQ1lJUkhPLVRkczBpczBPTzd0S21qeG1rUQ?oc=5",
-          "score": 4
-        },
-        {
-          "title": "中암시장서 엔비디아 'B300' 서버값 5배 폭등…대당 40억원 돌파",
-          "source": "지디넷코리아",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Lc0Jwb2o1NXRCYndTOFNudFhJT3ZaQkVEUXJGRnZZNXNtTTd2TVlxdGFCM2NxQUJvQnVnaWlUbnpKS0FoZW9lRUMzWVlKVUhVYUhvaVVR?oc=5",
-          "score": 4
-        },
-        {
-          "title": "뉴욕증시 AI 기술주 강세에 상승 마감...주간 나스닥 4월 이후 최대 상승",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMktmekZYMldHX2dqZ2lody0tb2VxVmpna3BLZE14U0lLaE9EMTF4WUh3YmdZejhWcTZnVG50SW81eHNyVnJaV09UYXBzN3ExWVp1empjNkRsOW5QZEFmMHFzZllLajZ6VGtwNlMwcjc2ZGk5a0RMdDFmYl9tTjR6TA?oc=5",
-          "score": 3
         }
       ]
     },
     "internal": {
-      "line": "🔴 [내부 요인] '정부 정책·증시대책' 이슈가 핵심 — \"외인 돌아온 코스피, 반등 이어갈까…정부 부양 카드·젠슨 황 입 ‘주목’ [주간증시]\" ➔ 정책 불확실성이 시장 신뢰 회복을 지연.",
-      "tone": "악재 우위",
-      "toneClass": "neg",
-      "toneScore": -22,
-      "theme": "정부 정책·증시대책",
-      "themeCount": 12,
-      "posCount": 8,
+      "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"외국인 2조 ‘순매도’…반도체 동반 하락에 코스피 6500선 ‘뚝’\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": -1,
+      "theme": "반도체·대형주 실적",
+      "themeCount": 11,
+      "posCount": 13,
       "negCount": 17,
-      "total": 43,
+      "total": 53,
       "headlines": [
         {
           "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향해 주목",
@@ -248,15 +248,15 @@
           "score": 5
         },
         {
-          "title": "[주간 증시 전망] 코스피 4,900선 회복·코스닥 9.81% 상승…극심한 변동성 속 반등으로 마감",
-          "source": "업코리아",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heXJvbklUelFvQlZfbHFpSW90alI3Y3RBZS0zdW1SVEl1a0NOWTNGaV91dWZ0N000LUJMcTV4b2pmUm5uSXBjSmZ4ZEVmelAwVHNmbnNRc2Q5T1pwOGJCN0M1V2oyOUNXdUc5Ynhn?oc=5",
+          "title": "증안펀드 실탄 투입되나…급등락 끝 반등한 코스피 향배 주목",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUVJsMGZiRW90OV9kLVNzQWFnaUpPVUU1N3FKVG52WUpfd2Q4TEZpcEYyR2w0RERmWlZFT3FjV2J3bldyLUxiODdZbGZhVzFZWWc2S1NaUGJPMknSAWBBVV95cUxQajJ2a2diRlV6ekZ5UHpPRmkzRmx0ZU1vdUFyU04tMWUtd2dLMzNELWxfdWE2N1NSN0kzclgzcHdrQTFJdEZZSjFCQWFsR1BoREt5OHFXTEgyd2JiS2pzU1I?oc=5",
           "score": 5
         },
         {
           "title": "외인 돌아온 코스피, 반등 이어갈까…정부 부양 카드·젠슨 황 입 ‘주목’ [주간증시]",
           "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4ycFN4akkyclJBdEgybnRHR3ptcVI4cFhVN1dRNDlIOG5uaDh0TEZTMEJsZy16aEtqc25ERXBpT3lzSXN4TGUxeVR5UmRPVmRwRVljTnhFU3VWenRoeWlpbGk1OA?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwTVpXWWhrTGd6d25VOHJOZWhLMlRPMUFxekhxcHRPVTgyOExhWVZzVmpnM19veGtDZl9BVzNYWlBRRjQ4d2VDUUhjOW93c1lCRlB2eFpaVGNMRTg?oc=5",
           "score": 4
         },
         {
@@ -266,9 +266,9 @@
           "score": 4
         },
         {
-          "title": "증시 급락 막을 정부의 정책 카드는…증안펀드·자사주 매입·공매도 감시",
-          "source": "진일보 | 전남일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qeEdhX2x4VloxN25wXy1qSkEyZlRacFU2b2dGVTFDZXBhRXRHcEZKSXVzUTVSRU50WU1aUzBQS1ZLNFBZdXY0MVVmUG9qRGxhUXBQSXpzeHduZFVHVGtiVUlXQkZMdGpUaGNnQ3kwNA?oc=5",
+          "title": "코스피 고점 대비 47.6% 급락…개미들 “공매도 금지하라”",
+          "source": "애드뉴스인천",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5sWmt3TlIxSU83Ui05UHJQTHFhdklmWW9jenJSQXBQaHRqblQwVVhFbXFIRV9pMkVwYl81WTFlOFNZRm1LUXFEaEd1NnMxcVdQNS1faDR3cjhfM0VaUHRvMGdkaHMtbndQSlNn?oc=5",
           "score": -4
         }
       ]
@@ -6290,7 +6290,7 @@
     106.28,
     106.33,
     106.39,
-    106.48,
+    106.49,
     106.55,
     106.57,
     106.6,
@@ -6490,7 +6490,7 @@
     106.8,
     106.74,
     106.66,
-    106.54,
+    106.55,
     106.41,
     106.24,
     106.07,
@@ -6500,7 +6500,7 @@
     105.42,
     105.29,
     105.13,
-    105.02,
+    105.01,
     104.87,
     104.7,
     104.55,
@@ -6546,7 +6546,7 @@
     103.07,
     103.18,
     103.26,
-    103.31,
+    103.3,
     103.32,
     103.28,
     103.22,
@@ -12650,11 +12650,11 @@
       2479.44,
       2480.07,
       2482.59,
-      2486.28,
+      2486.27,
       2489.52,
       2494.93,
       2501.01,
-      2506.12,
+      2506.11,
       2507.31,
       2510.11,
       2514.8,
@@ -12862,7 +12862,7 @@
       2604.83,
       2606.31,
       2605.8,
-      2606.12,
+      2606.11,
       2605.07,
       2602.65,
       2603.45,
@@ -12926,7 +12926,7 @@
       2473.69,
       2480.84,
       2484.51,
-      2489.32,
+      2489.33,
       2493.71,
       2496.17,
       2500.28,
@@ -13063,7 +13063,7 @@
       3201.34,
       3200.8,
       3197.84,
-      3195.85,
+      3195.84,
       3193.74,
       3192.66,
       3193.35,
@@ -13081,7 +13081,7 @@
       3193.9,
       3199.89,
       3208.38,
-      3219.88,
+      3219.89,
       3234.79,
       3248.95,
       3264.93,
@@ -13213,7 +13213,7 @@
       5510.9,
       5530.16,
       5512.66,
-      5502.28,
+      5502.29,
       5512.21,
       5510.32,
       5523.44,
@@ -13242,7 +13242,7 @@
       6780.94,
       6881.63,
       6951.72,
-      7016.21,
+      7016.22,
       7070.2,
       7119.69,
       7191.05,
@@ -13361,7 +13361,7 @@
       5710.75,
       5642.48,
       5602.67,
-      5570.99,
+      5571.0,
       5560.42,
       5541.54,
       5508.17,
@@ -13732,7 +13732,7 @@
       2546.06,
       2545.73,
       2544.91,
-      2543.95,
+      2543.96,
       2543.29,
       2542.76,
       2542.24,
@@ -13756,7 +13756,7 @@
       2550.98,
       2549.97,
       2549.08,
-      2549.32,
+      2549.31,
       2549.25,
       2550.06,
       2553.19,
@@ -13805,7 +13805,7 @@
       2935.54,
       2944.64,
       2954.11,
-      2964.45,
+      2964.46,
       2974.3,
       2984.62,
       2994.11,
@@ -13907,7 +13907,7 @@
       3982.7,
       3999.4,
       4015.67,
-      4031.35,
+      4031.34,
       4047.48,
       4064.55,
       4080.68,
@@ -14049,7 +14049,7 @@
       7708.06,
       7689.21,
       7674.22,
-      7648.78,
+      7648.79,
       7625.71,
       7599.97,
       7572.71,
@@ -14284,7 +14284,7 @@
       2647.64,
       2649.28,
       2651.18,
-      2652.8,
+      2652.79,
       2654.33,
       2655.71,
       2657.14,
@@ -14513,7 +14513,7 @@
       2528.77,
       2530.58,
       2532.19,
-      2534.21,
+      2534.22,
       2536.85,
       2539.45,
       2542.72,
@@ -14738,7 +14738,7 @@
       5003.14,
       5023.78,
       5048.22,
-      5076.2,
+      5076.21,
       5105.67,
       5134.21,
       5165.18,
