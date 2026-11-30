@@ -1041,10 +1041,30 @@ def fetch_dangjamsa_report(cached=None):
     bridge_url = os.environ.get('DANGJAMSA_BRIDGE_URL', '').strip()
     if bridge_url:
         try:
-            res = fetch_json(bridge_url, timeout=25, retries=2)
-            if res and res.get('ok') and res.get('text'):
-                parsed = _parse_dangjamsa_text(res['text'], res)
-                parsed = _refine_summary_with_gemini(parsed, res['text'])
+            res = fetch_json(bridge_url, timeout=30, retries=2)
+            if res and res.get('ok'):
+                raw_text = res.get('text', '')
+                if not raw_text and res.get('pdfBase64'):
+                    try:
+                        import base64, io, pypdf
+                        pdf_bytes = base64.b64decode(res['pdfBase64'])
+                        reader = pypdf.PdfReader(io.BytesIO(pdf_bytes))
+                        raw_text = '\n'.join([page.extract_text() or '' for page in reader.pages])
+                        print(f"✓ 당잠사 PDF 직접 텍스트 추출 성공 ({len(reader.pages)}페이지, {len(raw_text)}자)")
+                    except Exception as pe:
+                        print("[경고] PDF 텍스트 추출 오류:", pe)
+                
+                raw_text = raw_text or res.get('fileName', '')
+                parsed = _parse_dangjamsa_text(raw_text, res)
+                parsed = _refine_summary_with_gemini(parsed, raw_text)
+                
+                # 로컬 dangjamsa_latest.json 캐시 동기화
+                try:
+                    with open(DANGJAMSA_LOCAL_FILE, 'w', encoding='utf-8') as f:
+                        json.dump(parsed, f, ensure_ascii=False, indent=2)
+                except Exception:
+                    pass
+
                 print(f"✓ 당잠사 리포트 클라우드 자동 수집 완료: {parsed['date']} ({parsed['fileName']})")
                 return parsed
         except Exception as e:
