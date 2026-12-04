@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 07:41:15",
+  "updatedAt": "2026-12-04 16:22:48",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -13,31 +13,31 @@
     "pbr": 1.05,
     "div_yield": 1.21,
     "yield_gap": 7.72,
-    "vkospi": 18.5,
-    "vkospi_change": 0.08,
+    "vkospi": 21.1,
+    "vkospi_change": 2.6,
     "vkospi_peaked": true,
-    "foreign_flow": -9793,
-    "institution_flow": 4578,
-    "personal_flow": -4171,
-    "program_flow": -11884,
+    "foreign_flow": -10079,
+    "institution_flow": 4706,
+    "personal_flow": -4142,
+    "program_flow": -12003,
     "spread": 0.09,
     "treasury_3y": 3.725,
     "treasury_1y": 3.633,
-    "usdkrw": 1324.6,
-    "usdkrw_change": 3.6,
-    "usdkrw_ratio": 0.27,
-    "usdkrw_ma5": 1325.82,
-    "dxy": 105.22,
-    "dxy_change": 0.17,
-    "dxy_ratio": 0.17,
-    "nasdaq": 24773.02,
-    "nasdaq_change": 84.01,
-    "nasdaq_ratio": 0.34,
-    "sox": 10002.29,
-    "sox_change": 375.49,
-    "sox_ratio": 3.9,
-    "us10y": 5.08,
-    "us10y_change": -0.0,
+    "usdkrw": 1318.8,
+    "usdkrw_change": -2.2,
+    "usdkrw_ratio": -0.17,
+    "usdkrw_ma5": 1324.68,
+    "dxy": 104.84,
+    "dxy_change": -0.2,
+    "dxy_ratio": -0.19,
+    "nasdaq": 24276.53,
+    "nasdaq_change": -496.49,
+    "nasdaq_ratio": -2.0,
+    "sox": 9424.81,
+    "sox_change": -577.48,
+    "sox_ratio": -5.77,
+    "us10y": 5.0,
+    "us10y_change": -0.08,
     "treasury_10y": 3.966,
     "spread_10y_1y": 0.33
   },
@@ -53,23 +53,23 @@
     "drawdownPct": -44.15,
     "riseCount": 128,
     "fallCount": 759,
-    "programNetBuy": -11884
+    "programNetBuy": -12003
   },
   "buyStrategy": {
-    "totalScore": 98,
-    "passCount": 5,
-    "partialCount": 0,
+    "totalScore": 90,
+    "passCount": 4,
+    "partialCount": 1,
     "verdict": "🟡 20일선 안착 · 선행지표 전환 대기 (1차 정찰 35%)",
     "verdictColor": "orange",
     "stockWeight": 35,
     "cashWeight": 65,
-    "gateCapNote": "🔒 선행 미전환(2/5)·전고점 대기 상한 35%",
-    "leadUpCount": 2,
-    "actionSummary": "20일선 안착(1차 관문)에는 성공했으나 5대 선행지표 합의(2/5)와 3개월 전고점 돌파가 대기 중입니다. 【주식 35% : 현금 65%】 이내로 신중히 대응하세요.",
+    "gateCapNote": "🔒 선행 미전환(1/5)·전고점 대기 상한 35%",
+    "leadUpCount": 1,
+    "actionSummary": "20일선 안착(1차 관문)에는 성공했으나 5대 선행지표 합의(1/5)와 3개월 전고점 돌파가 대기 중입니다. 【주식 35% : 현금 65%】 이내로 신중히 대응하세요.",
     "disparity20": 102.71,
     "rsi14": 48.65,
-    "foreignCum5": 47326.0,
-    "foreignCum20": 5186.0,
+    "foreignCum5": 47040.0,
+    "foreignCum20": 4900.0,
     "checklist": [
       {
         "id": "valuation",
@@ -105,27 +105,27 @@
         "id": "foreign",
         "title": "④ 수급 바닥 (외국인 5일 누적 순매수)",
         "target": "외국인 5거래일 누적 순매수(+) 전환",
-        "current": "5일 누적 +47,326억",
+        "current": "5일 누적 +47,040억",
         "status": "pass",
         "badge": "✅ 수급 귀환",
         "score": 20,
-        "desc": "외국인 5일 누적 +47,326억 순매수 전환 완료 — 진정한 추세 수급 유입"
+        "desc": "외국인 5일 누적 +47,040억 순매수 전환 완료 — 진정한 추세 수급 유입"
       },
       {
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,324.6원 / SOX +3.90%",
-        "status": "pass",
-        "badge": "✅ 대외 안정",
-        "score": 20,
-        "desc": "환율(1,324.6원 ≤ 5일선 1,325.8원) 하향 안정 및 미 반도체(+3.90%)·변동성 진정"
+        "current": "환율 1,318.8원 / SOX -5.77%",
+        "status": "partial",
+        "badge": "⏳ 진정 진행중",
+        "score": 12,
+        "desc": "환율(1,318.8원) 진정세이나 VIX(21.1)·미 반도체(-5.77%) 추가 안정 확인 필요"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-04) — 양자암호 쇼크에 양자·보안주 폭등 vs 비트코인 -13% 급락 · 반도체(+3.9%) 반등에 나스닥 상승 전환 · 젠슨 황 미 상원 공개 청문회 3시간 공방 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,241.55P(-5.01%)로 20일선(5,103P) 위 회복(이격도 102.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -9,793억(5일 누적 +47,326억 순매수(+) 전환) · 환율 1,324.6원 · PBR 1.05배(RSI 48.6) | 📊 적정가(7,384P) 대비 29.0% 저평가이나 선행 둔화(2/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,241.55P(-5.01%)로 20일선(5,103P) 위 회복(이격도 102.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -10,079억(5일 누적 +47,040억 순매수(+) 전환) · 환율 1,318.8원 · PBR 1.05배(RSI 48.6) | 📊 적정가(7,384P) 대비 29.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,172P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -44.15
     },
     "dow": {
-      "price": 51156.87,
-      "change": -100.45,
-      "ratio": -0.2,
+      "price": 51087.69,
+      "change": -69.18,
+      "ratio": -0.14,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -6.55,
+      "dd52": -6.68,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -6.55
+      "ddAth": -6.68
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.67,
       "estCliDelta": -0.43,
-      "estDailyExport": 55.55,
-      "estExpGrowthPct": -0.12,
-      "nowcastFair": 7351.78,
-      "nowcastGapPct": -28.7,
+      "estDailyExport": 53.67,
+      "estExpGrowthPct": -3.5,
+      "nowcastFair": 7229.56,
+      "nowcastGapPct": -27.5,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -339,7 +339,7 @@
       "directionScore": -31.9,
       "unifiedStockWeight": 35,
       "unifiedCashWeight": 65,
-      "unifiedGateNote": "🔒 선행 미전환(2/5)·전고점 대기 상한 35%"
+      "unifiedGateNote": "🔒 선행 미전환(1/5)·전고점 대기 상한 35%"
     },
     "history36m": [
       {
@@ -560,11 +560,11 @@
       }
     ],
     "leadingConsensus": {
-      "upCount": 2,
+      "upCount": 1,
       "totalCount": 5,
-      "status": "mixed",
-      "badge": "🟡 선행지표 합의: 5개 중 2개 개선 (과반 미달 · 바닥 탐색)",
-      "verdictLine": "일부 선행지표(2개)가 개선 조짐을 보이나 아직 과반(3개) 미달입니다. 바닥 다지기 변동성을 염두에 두고 분할 관망하세요.",
+      "status": "weak",
+      "badge": "🟠 선행지표 합의: 5개 중 1개 우상향 (선행 둔화 · 착시 주의)",
+      "verdictLine": "과거 확정 수출액·통화량 수준으로는 저렴해 보이나, 미래 방향을 가리키는 5대 순수 선행지표 중 상승 전환은 1개뿐입니다. 실물 피크아웃 우려가 주가에 선반영된 구간이므로 최소 3개 이상 상승 전환 전까지 섣부른 예측 매수를 자제하세요.",
       "items": [
         {
           "id": "cli",
@@ -597,9 +597,9 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 +47,326억 / SOX +3.9%",
-          "isUp": true,
-          "tag": "↗ 수급 유입"
+          "value": "외인5일 +47,040억 / SOX -5.8%",
+          "isUp": false,
+          "tag": "↘ 수급 미전환"
         }
       ]
     }
@@ -622,23 +622,23 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-04 07:41",
+    "updatedAt": "2026-12-04 16:22",
     "external": {
-      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[뉴욕증시] 엔비디아만 비켜간 반도체 훈풍…필리 4% 급등\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": 17,
+      "toneScore": -1,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 30,
-      "posCount": 15,
-      "negCount": 11,
-      "total": 57,
+      "themeCount": 33,
+      "posCount": 14,
+      "negCount": 14,
+      "total": 59,
       "headlines": [
         {
-          "title": "[뉴욕증시] 엔비디아만 비켜간 반도체 훈풍…필리 4% 급등",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Dam9VZktCdWFNT3BLZXZhTzdFcGxWYjFGTS0wV3B4MzRTby1BTjYyM0ZDZGNkalB6VFFFSTRBb1RjMEY2TUM3cVVab2U4SERqRmYzTkV0UVN4clBOSm1BWmppMGlpeFVnOW5nR3hCQjE?oc=5",
-          "score": 5
+          "title": "엔비디아 7% 급락…오픈AI 성장 둔화 우려에 뉴욕증시 출렁[월가 업&다운]",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBzb3hvdXQ0ZmRvc2hqWTd6ZEhkaWJuemJ4dGV5T2JFeTQ0c0NfeGQ4bHh5bzdzQnpzNVRmYmdlSUszZ24xR2xQY1dIZ2JOb3A0TkJKZVdjVDdjUQ?oc=5",
+          "score": -5
         },
         {
           "title": "[뉴욕증시-1보] 엔비디아만 비켜간 반도체 훈풍…필리 4% 급등",
@@ -647,22 +647,22 @@
           "score": 5
         },
         {
+          "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...오픈AI발 충격에 AI·반도체株 투매",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JekJtNnQxdGZWVUV6Q0tNRUg4S3NqNG5sSTU0SVdTazlmQXByMDZ6dWpyX1JtSmRRT1B5bTZiQVRmamw5cHN0X294VWVoU2JZd2tSRUtpbFgxbFBp?oc=5",
+          "score": -5
+        },
+        {
+          "title": "[뉴욕증시] 엔비디아만 비켜간 반도체 훈풍…필리 4% 급등",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Dam9VZktCdWFNT3BLZXZhTzdFcGxWYjFGTS0wV3B4MzRTby1BTjYyM0ZDZGNkalB6VFFFSTRBb1RjMEY2TUM3cVVab2U4SERqRmYzTkV0UVN4clBOSm1BWmppMGlpeFVnOW5nR3hCQjE?oc=5",
+          "score": 5
+        },
+        {
           "title": "[글로벌증시] 뉴욕증시 혼조…’암호 보안’ 우려에 비트코인 급락",
           "source": "연합뉴스TV",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2ektFM3g5Rmh4cjM1bzk4ZkhPUDk2a2NDdDQ3MHRKcXVXcHdzSnNSZXcwQXlLREx4aXBJcktLWjZJVjViZ1VxcnlQOWJJN2xQRHpwLWpZUXJTRjlFbkFKSDNwTzFkVFk?oc=5",
           "score": -4
-        },
-        {
-          "title": "[개장] 뉴욕증시 혼조, AI 보안 위협과 ’젠슨 황’ 청문회 경계..보안주 급등 By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KUWlsdEFMalg3b0tpdi1hZmZ6dGs2MllJRjdHY0Nxa1pHaTRiZ3Q1WUxMdlZRa1BXQksyV0dxT0hkQldTVEFkem00WW94T0hzTkR6WWNadWd3SHVxTGxNc0JTcnZXMDZYY1BtZnJnWFQ?oc=5",
-          "score": 3
-        },
-        {
-          "title": "뉴욕 증시, 엔비디아 청문회·가상화폐 불안에 하락 출발",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkMFhmdW1tREgyZG1vNEtJMlhBODJyN2g2SHppWG9aVk1SbjdoZ09OOG1RVllQRXJYYUhLTzlsSHpNRFVXX2Jldnl5WVF1aVRfQ0JFUUswcnlSZThhNXc?oc=5",
-          "score": -3
         }
       ]
     },
@@ -670,12 +670,12 @@
       "line": "🔴 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"SK하이닉스 주가 장중 5%대 상승, 미국 반도체주 훈풍에 삼성전자도 강세\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -42,
+      "toneScore": -44,
       "theme": "반도체·대형주 실적",
-      "themeCount": 16,
+      "themeCount": 15,
       "posCount": 14,
-      "negCount": 23,
-      "total": 48,
+      "negCount": 27,
+      "total": 51,
       "headlines": [
         {
           "title": "'오픈AI 쇼크' 코스피·코스닥 동반 폭락…외국인도 다시 '팔자'",
@@ -690,15 +690,15 @@
           "score": -6
         },
         {
-          "title": "[증시-마감] 오픈AI發 불안에 코스피 급락…삼전닉스 6%대↓",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KYUQwXzVFWE9CVDFTd0xtby1CUUJISE9PTDhnN0hKVkVtWWoxOEpodTZTMHpmd0h1UHUta2lyS2x3cmZGdEVSVE9DN1QtcjJlZkM5RWdxdTBCcnFNSDNMNW9ENnR3dGl6NmZqREZNdm8?oc=5",
+          "title": "장중 3% 올랐다가 ‘오픈AI 쇼크’에 5% 급락 마감한 ‘롤러코스피’",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5",
           "score": -5
         },
         {
-          "title": "오픈AI발 충격에 코스피 5% 급락...5300선 내줘 [마감시황]",
-          "source": "매일일보",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oU3BOLVJsRlA2ZXRIbkV2M2FmUnFwaUwtd2hfeTVBYkJUU19LMjFqRGx0U1Q4YVlqalJya2gwUkF2ejRBbkVGcG03UVJIc3ZVdkdILV9qLURKUHBEVDF5S29rb2E?oc=5",
+          "title": "[증시-마감] 오픈AI發 불안에 코스피 급락…삼전닉스 6%대↓",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KYUQwXzVFWE9CVDFTd0xtby1CUUJISE9PTDhnN0hKVkVtWWoxOEpodTZTMHpmd0h1UHUta2lyS2x3cmZGdEVSVE9DN1QtcjJlZkM5RWdxdTBCcnFNSDNMNW9ENnR3dGl6NmZqREZNdm8?oc=5",
           "score": -5
         },
         {
@@ -13098,7 +13098,7 @@
         "high": 5682.55,
         "low": 5226.87,
         "close": 5241.55,
-        "volume": 251498
+        "volume": 261714
       }
     ],
     "ma20": [
@@ -16107,7 +16107,7 @@
       231243.6,
       231836.25,
       231993.6,
-      228405.15
+      228915.95
     ],
     "rsi14": [
       null,
@@ -17342,7 +17342,7 @@
         "high": 5682.55,
         "low": 5220.55,
         "close": 5241.55,
-        "volume": 1069668
+        "volume": 1079884
       }
     ],
     "ma5": [
@@ -17591,7 +17591,7 @@
       8913037.4,
       7520515.8,
       6418718.0,
-      4730142.4
+      4732185.6
     ],
     "rsi14": [
       null,
@@ -24068,12 +24068,12 @@
     {
       "date": "2026-12-04",
       "rawDate": "20261204",
-      "netBuy": -9793.0,
+      "netBuy": -10079.0,
       "ratio": 33.17,
       "foreignHoldingVal": 14266.4,
       "isEstimate": true,
-      "cum5": 47326.0,
-      "cum20": 5186.0
+      "cum5": 47040.0,
+      "cum20": 4900.0
     }
   ],
   "foreignMonthly": [
@@ -24360,21 +24360,21 @@
     {
       "date": "2026-12-04",
       "month": "2026-12",
-      "netBuy": 17612.0,
+      "netBuy": 17326.0,
       "ratio": 33.17,
       "foreignHoldingVal": 14266.4,
-      "cum3": -285996.0,
+      "cum3": -286282.0,
       "isEstimate": true
     }
   ],
   "latestForeign": {
     "date": "2026-12-04",
     "rawDate": "20261204",
-    "netBuy": -9793.0,
+    "netBuy": -10079.0,
     "ratio": 33.17,
     "foreignHoldingVal": 14266.4,
     "isEstimate": true,
-    "cum5": 47326.0,
-    "cum20": 5186.0
+    "cum5": 47040.0,
+    "cum20": 4900.0
   }
 }
