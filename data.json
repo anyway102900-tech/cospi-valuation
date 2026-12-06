@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05 09:02:23",
+  "updatedAt": "2026-12-06 08:52:08",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -12,7 +12,7 @@
     "per": 8.73,
     "pbr": 1.05,
     "div_yield": 1.21,
-    "yield_gap": 7.71,
+    "yield_gap": 7.73,
     "vkospi": 21.7,
     "vkospi_change": 3.21,
     "vkospi_peaked": true,
@@ -20,13 +20,13 @@
     "institution_flow": 4706,
     "personal_flow": -4142,
     "program_flow": -12003,
-    "spread": 0.1,
-    "treasury_3y": 3.736,
-    "treasury_1y": 3.635,
-    "usdkrw": 1319.5,
-    "usdkrw_change": -1.5,
-    "usdkrw_ratio": -0.11,
-    "usdkrw_ma5": 1324.8,
+    "spread": 0.08,
+    "treasury_3y": 3.716,
+    "treasury_1y": 3.636,
+    "usdkrw": 1321.0,
+    "usdkrw_change": 0.0,
+    "usdkrw_ratio": 0.0,
+    "usdkrw_ma5": 1325.1,
     "dxy": 104.94,
     "dxy_change": -0.1,
     "dxy_ratio": -0.09,
@@ -38,15 +38,15 @@
     "sox_ratio": -6.4,
     "us10y": 5.02,
     "us10y_change": -0.05,
-    "treasury_10y": 3.975,
-    "spread_10y_1y": 0.34
+    "treasury_10y": 3.942,
+    "spread_10y_1y": 0.31
   },
   "valuation": {
     "per": 8.73,
     "pbr": 1.05,
     "divYield": 1.21,
     "earningsYield": 11.45,
-    "yieldGap": 7.71,
+    "yieldGap": 7.73,
     "baseMonth": "2026-10",
     "high52w": 9385.59,
     "low52w": 3975.5,
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,319.5원 / SOX -6.40%",
+        "current": "환율 1,321.0원 / SOX -6.40%",
         "status": "partial",
         "badge": "⏳ 진정 진행중",
         "score": 12,
-        "desc": "환율(1,319.5원) 진정세이나 VIX(21.7)·미 반도체(-6.40%) 추가 안정 확인 필요"
+        "desc": "환율(1,321.0원) 진정세이나 VIX(21.7)·미 반도체(-6.40%) 추가 안정 확인 필요"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-04) — 양자암호 쇼크에 양자·보안주 폭등 vs 비트코인 -13% 급락 · 반도체(+3.9%) 반등에 나스닥 상승 전환 · 젠슨 황 미 상원 공개 청문회 3시간 공방 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,241.55P(-5.01%)로 20일선(5,103P) 위 회복(이격도 102.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -10,079억(5일 누적 +46,799억 순매수(+) 전환) · 환율 1,319.5원 · PBR 1.05배(RSI 48.6) | 📊 적정가(7,384P) 대비 29.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,241.55P(-5.01%)로 20일선(5,103P) 위 회복(이격도 102.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -10,079억(5일 누적 +46,799억 순매수(+) 전환) · 환율 1,321.0원 · PBR 1.05배(RSI 48.6) | 📊 적정가(7,384P) 대비 29.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,172P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -182,7 +182,7 @@
       "cli3mDiff": 0.3,
       "nsi20dAvg": 92.08,
       "nsiDiff": -2.97,
-      "spread10y1y": 0.34
+      "spread10y1y": 0.31
     },
     "presets": {
       "balanced": {
@@ -590,7 +590,7 @@
         {
           "id": "yield_curve",
           "name": "장단기 금리차(10Y-1Y)",
-          "value": "+0.34%p (확장기준 +0.40%p)",
+          "value": "+0.31%p (확장기준 +0.40%p)",
           "isUp": false,
           "tag": "→ 스프레드 얇음"
         },
@@ -622,90 +622,90 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-05 09:02",
+    "updatedAt": "2026-12-06 08:52",
     "external": {
-      "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"미국 증시 동향 (12월 5일): 엔비디아 7.8% 급락, 필라델피아 반도체 지수 6…\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
+      "line": "🔴 [외부 요인] '미 연준·금리' 이슈가 핵심 — \"美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속\" ➔ 고금리 장기화 우려로 글로벌 위험자산 할인율 상승 압력.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -82,
-      "theme": "AI·반도체 빅테크",
-      "themeCount": 37,
-      "posCount": 2,
-      "negCount": 26,
-      "total": 41,
+      "toneScore": -71,
+      "theme": "미 연준·금리",
+      "themeCount": 23,
+      "posCount": 5,
+      "negCount": 24,
+      "total": 58,
       "headlines": [
         {
-          "title": "미국 증시 동향 (12월 5일): 엔비디아 7.8% 급락, 필라델피아 반도체 지수 6.4% 폭락, 비농업 고용 지표 예상과 달리 6,000명 감소",
-          "source": "深潮TechFlow",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLXg2d2F2OEpCZzd3RnB3c203R0JMOUZMaGdlaGNwZ09RU3BrZDNSWlJqb29KUS1NVG0yTF9HeGRDV3FuUGhCZXpfZmFGYklDLWVJQXFmc21UQ2xiS1NaWXJNR1ZCNzN6Y0N6M3pCREVVdWUwTEEwRUVQV3p6NnFzZUNEV1Nxb2xRVllPUjNiV3h1d3p1ZURHaHh6WmZDR1ctWlVFRW9Cal9jcDZSd3ZqNUFQd081TXlodm90X1BQeGNVc05QNGc?oc=5",
+          "title": "엔비디아·오픈AI 발 ‘AI 쇼크’에 뉴욕증시 하락… 나스닥 2.4% 급락",
+          "source": "데일리스포츠한국",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1oUGpoZ1A5T1ZZcjI1bm4yaDRTWjBDeFEzejBCYWFBd0tQUTNrMXpKZWtDMU9DSXVUNFE5eXVmaWdHdzNILUpmUTFKTnVmelYyVDVkVnBfOHdxY0ZOUUUzQkY5RFZTbGQ2QmZNdHBfaXlVSTF4d2h3bHpBb9IBf0FVX3lxTE1WQk5hWGgxaEZrckpkd0FmS1JGV3dZZXNlLTQyTEpfckZBMDNmTDdSM2VnWXB5VHNFa2RJUmdka2c0NWJvN2VCSlYwMWVxLWhBZGRxMGJPU0dOUnFHN3ZTQXJRSk9xQWpBUVBTWVB2eEZfNEs1UUZ2QXFkNEpkOVU?oc=5",
           "score": -6
         },
         {
-          "title": "한국 증시 덮친 AI 충격, 뉴욕까지 강타…글로벌 반도체주 동반 급락",
-          "source": "https://www.ppss.kr/",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Uk95RGlXVzV6dXotWHJMT05HOXR6ZGZaZV9CMzY0OWVGLXBnMFd1QWZ2X3JQMzU3NjBlRnE1RE5zN0NsMFdsbk0zN1JvbFFDaUhVcTZYZXI4RG9TYllfT3Ewemw?oc=5",
+          "title": "뉴욕증시, 기술주 약세로 혼조세…엔비디아 7%대 급락",
+          "source": "기독일보",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9hbll5SXI4MjlkcHBGRmhEOE9ucG5Za1Q4NFk0ZFNHQV9aTjBHamVJaWZybVVGTzM4TV9QeWZTWU9oQnhoUmFqeGZkSEc3XzlUY0JneUgxZXFuZnBv0gFcQVVfeXFMT2FuWXlJcjgyOWRwcEZGaEQ4T25wbllrVDg0WTRkU0dBX1pOMEdqZUlpZnJtVUZPMzhNX1B5ZlNZT2hCeGhSYWp4ZmRIRzdfOVRjQmd5SDFlcW5mcG8?oc=5",
           "score": -5
         },
         {
-          "title": "뉴욕증시, 엔비디아 급락에 기술주 약세…비트코인 45K로 하회",
-          "source": "이코노미블록",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQRjA1cTVQa2trUXF1UWlvdDJJN19wSUZxb1hhYnFsTDBfck00MDhiUDJkTXUzRG8yV05oNGVMNHY4anJ1Mno0MDJUekxDdWRP?oc=5",
+          "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
+          "source": "뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
           "score": -5
         },
         {
-          "title": "미국 증시 급락과 엔비디아 공시 지연, AI·반도체 동반 약세",
-          "source": "머니터링",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UU3VUcUlaeWxZQTZmTGRfU2ItVE81bm11M1pEd3lTMDBWbXRDRDB2ZldORFNsZmFXQmtCQWltTGFVUWVFaTZ3aWNmWWwxQQ?oc=5",
-          "score": -5
+          "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락[뉴욕마감]",
+          "source": "머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRHdLUUx1WURNVGRZVTNKZTZUVXNjREwxaU9jUjFuRkxFcWp0QzhLa0xSWXlIQl9LQVlXdEFNek1JcjlWN2FyUlVMaFp6clV3SEhRRURTZlF5X2l5YjBydzZ0ZVZJbjE10gFuQVVfeXFMTUxyNExSOWhhaERKTjZPNF9zeXhPU3RlYTd4RE9xWnNsRm0wcE5vbGZOZVhBenRRajNuWUpaSzUySUdtanMxTnQwQnhWUElLekJnV2l3a0RGM2x3UDZEd1FFQ1J6ampDeGZGeGZjc1E?oc=5",
+          "score": -3
         },
         {
-          "title": "AI 악재에 뉴욕증시 일제히 하락…나스닥 2.37% 급락",
-          "source": "BBS(불교방송)",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9UMzk5RzZmcGowT01sdkQyNkNHZzM5NUJGYm9aMW81ZUV0Snl1cjRCQm53MDJROVlGWi0xa2taSUdxaTRZc0hkVTBBZnpFNDltR2xUWWlqVmg3VkVqbklJTVFaLUdfcHRmX2ZZ?oc=5",
-          "score": -4
+          "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5",
+          "score": -3
         }
       ]
     },
     "internal": {
-      "line": "🔴 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"오픈AI 쇼크에 코스피 5%대 급락, 외국인 선물 매수 주목\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
-      "tone": "악재 우위",
-      "toneClass": "neg",
-      "toneScore": -57,
-      "theme": "외국인·기관 수급",
-      "themeCount": 7,
-      "posCount": 9,
-      "negCount": 25,
-      "total": 45,
+      "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"코스피 5% 급락 뒤 美 반도체 6.4%↓… 월요일 시험대\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": -5,
+      "theme": "반도체·대형주 실적",
+      "themeCount": 9,
+      "posCount": 10,
+      "negCount": 12,
+      "total": 39,
       "headlines": [
         {
-          "title": "\"아침에 팔 걸\"…5600 뚫었던 코스피, 오픈AI·젠슨황 쇼크에 5% 급락",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YZlp4Y0JDQUluSkZPSUFyUmE4eW92TW9YaFE1Uk9pOGhqU2liaHBoQWNwTFdBeDZPMGJraW9TUExaTVBaNG1MTlE0TF9qVFpJdzVEMzFqMXdOQ2IxcmcxcnFmX1o3RXEt0gFuQVVfeXFMUHUzYlFlMEliN1Jxcnptc3diTFZkTUZDYlowN182V0VzUFBsRkZPSzNOMXMzOHJndmsxLTlJeWZWT19BbTg5cnNyTzZpZVlwMldHM1FlRU9MRDB0NTh2MTljS2ZCa2RaREtxMFRxbUE?oc=5",
-          "score": -5
-        },
-        {
-          "title": "장중 3% 올랐다가 ‘오픈AI 쇼크’에 5% 급락 마감한 ‘롤러코스피’",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5",
-          "score": -5
-        },
-        {
-          "title": "오픈AI 쇼크에 코스피 5%대 급락, 외국인 선물 매수 주목",
-          "source": "네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVYXVUSTVoNE9oakpQZ19PVDRLVUtFYjI1YUJyZ2hfbndYaGRKVWJHanVNWW5ES2V2NVBfN3QtWEdGSTAzSTdUcW01U3FORDl6Y1lZNHliYS1mUQ?oc=5",
-          "score": -5
-        },
-        {
-          "title": "오픈AI 성장 둔화 우려에 코스피 5% 급락…5,240선 후퇴",
-          "source": "데일리굿뉴스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HbEV1VE1KQ25ZMHQ5Vkdkc041clpFMU9wUHpiZ0NGTE05c2YzdXl2ZEhmV1AzQ0g5a1puQ3hCX2dqYVo4QW91bWpyUnhXT0VILWw0WTROREUycW5UMEdBU1hLRDBNTmNlejNybTgyaGvSAXBBVV95cUxOR2xFdVRNSkNuWTB0OVZHZHNONXJaRTFPcFB6YmdDRkxNOXNmM3V5dmRIZldQM0NIOWtabkN4Ql9namFaOEFvdW1qclJ4V09FSC1sNFk0TkRFMnFuVDBHQVNYS0QwTU5jZXozcm04Mmhr?oc=5",
-          "score": -5
-        },
-        {
-          "title": "[머니플로우] 최근 증시반등에 예탁금 90조원 회복…추가 증가는 미지수",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JS3ZNUVMxblZkZzFwVF9ZTVNlSXFObDNJNjlsZkVJdy1BQVRvVjY5TEdWTHMyeWw5dzk2d3BEYWloRDNMcnh6VmxURi1ZV0tXdUJjNm4td3VhRTNCWk9oZNIBYEFVX3lxTE1JS3ZNUVMxblZkZzFwVF9ZTVNlSXFObDNJNjlsZkVJdy1BQVRvVjY5TEdWTHMyeWw5dzk2d3BEYWloRDNMcnh6VmxURi1ZV0tXdUJjNm4td3VhRTNCWk9oZA?oc=5",
+          "title": "코스피 20% 반등 후 단기 조정, 과거 회복 공식 닮았다…10일 美 CPI·앤트로픽·외국인 수급 관건",
+          "source": "메가경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnQ2NnX2plOEZsenFMS0xlTnJzTXV2VzVjUXlGVE9tWDAtckdXa0ExUUpIMDhWbmttUUF1Y2VhNEJKUTdDWW13NWFtRng2MkcyY0RNVjhQa3R6Y01jR09peTNfT0VvYmE0YW1RbEVHYTN1d9IBckFVX3lxTFBnQ2NnX2plOEZsenFMS0xlTnJzTXV2VzVjUXlGVE9tWDAtckdXa0ExUUpIMDhWbmttUUF1Y2VhNEJKUTdDWW13NWFtRng2MkcyY0RNVjhQa3R6Y01jR09peTNfT0VvYmE0YW1RbEVHYTN1dw?oc=5",
           "score": 4
+        },
+        {
+          "title": "상승 랠리 급제동…AI에 널뛰는 코스피",
+          "source": "인천일보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TM1hoRWdIRDZVdS1NbW1laVdMRXJSbVNaX3ZaNzdidDlxS1VLbnM5d2tERHJDNENybjN2NHctZmFhM2pwa2RGdTJheG1IcnR3ZnpkRXA1cWl6amZqUzQ0UGZfQmlVOGhndXBWSzNNelQ?oc=5",
+          "score": 3
+        },
+        {
+          "title": "코스피 반등 닷새간 공매도 잔고 1조↑…나스닥 급락에 긴장",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1qMHIyLUJfZnB1LURGb2V3c2FmRXZ4S2k5OFljYjR1MXhnc0tuNEhVTFZJX2hpTGFhTEdRb3NQQ1FXNHhnY3hZeVR2NHY1Q1lBc0xIUXdfT0hqY0NjM0QxNHJzVTdjYnI4Um5zZHE5RUJGWDFy?oc=5",
+          "score": -3
+        },
+        {
+          "title": "코스피 5% 급락 뒤 美 반도체 6.4%↓… 월요일 시험대",
+          "source": "https://www.newscenterkorea.com/",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2REhtUUVNNXVLandqNmpwY1FkRDBiMkdkQlYtSEtpTUx5SGZ6ejNkSVFtbHhHZUpnSTVpcE9CUjN0em1Jay1fa19WTEtZVW91S0pvYVIwY1V4TFhydlhQQ19zT3dhaUxtU1lyVG5JSC1xdw?oc=5",
+          "score": -3
+        },
+        {
+          "title": "[이민우의 투자레터]㉓엿새간 17% 오른 코스피, 하루 5% 반납…\"급등락보다 금리·정책 봐야\"",
+          "source": "콕스뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jaE50WWdBZlpkdWZrV0tsZ3piZE9oMS1IMFRDVHBxWTl5aV9CYWlEdWh2QmhHTjRoeGpHZnFIS05MdGl2cnZNWmozMVVzZ2h2bWZjYTdEN183bzlnZGFyeTJVVzFyZUhVVWc?oc=5",
+          "score": 3
         }
       ]
     }
