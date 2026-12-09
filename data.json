@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09 22:44:14",
+  "updatedAt": "2026-12-09 23:25:12",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "adjustment",
@@ -8,7 +8,7 @@
   "latestDate": "2026-12-06",
   "indicators": {
     "kospi": 5260.88,
-    "kospi_change": -1.27,
+    "kospi_change": 0.0,
     "per": 8.76,
     "pbr": 1.04,
     "div_yield": 1.21,
@@ -16,10 +16,10 @@
     "vkospi": 20.7,
     "vkospi_change": -1.1,
     "vkospi_peaked": true,
-    "foreign_flow": -9306,
-    "institution_flow": -3592,
-    "personal_flow": 3409,
-    "program_flow": -6498,
+    "foreign_flow": 0,
+    "institution_flow": 0,
+    "personal_flow": 0,
+    "program_flow": 0,
     "spread": 0.02,
     "treasury_3y": 3.642,
     "treasury_1y": 3.62,
@@ -27,9 +27,9 @@
     "usdkrw_change": 0.0,
     "usdkrw_ratio": 0.0,
     "usdkrw_ma5": 1318.8,
-    "dxy": 104.57,
-    "dxy_change": -0.17,
-    "dxy_ratio": -0.16,
+    "dxy": 104.58,
+    "dxy_change": -0.16,
+    "dxy_ratio": -0.15,
     "nasdaq": 24063.38,
     "nasdaq_change": 37.27,
     "nasdaq_ratio": 0.16,
@@ -51,9 +51,9 @@
     "high52w": 9385.59,
     "low52w": 3975.5,
     "drawdownPct": -43.95,
-    "riseCount": 479,
-    "fallCount": 390,
-    "programNetBuy": -6498
+    "riseCount": 0,
+    "fallCount": 0,
+    "programNetBuy": 0
   },
   "buyStrategy": {
     "totalScore": 54,
@@ -125,13 +125,13 @@
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-09) — 소프트웨어·보안주가 이끈 3거래일 만의 반등 · 마이크로소프트 AI 안전법 촉구 vs 엔비디아 규제 리스크 심화 · FOMC 25bp 인상 기정사실화 속 노동생산성 서프라이즈 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,260.88P(-1.27%)로 20일선(5,112P) 위 회복(이격도 102.9%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -9,306억(5일 누적 -29,050억 순매도 이탈 지속) · 환율 1,319.5원 · PBR 1.04배(RSI 49.1) | 📊 적정가(7,572P) 대비 30.5% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,260.88P(+0.00%)로 20일선(5,112P) 위 회복(이격도 102.9%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 +0억(5일 누적 -29,050억 순매도 이탈 지속) · 환율 1,319.5원 · PBR 1.04배(RSI 49.1) | 📊 적정가(7,572P) 대비 30.5% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,172P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
     "kospi": {
       "price": 5260.88,
-      "ratio": -1.27,
+      "ratio": 0.0,
       "high52": 9385.59,
       "high52Date": "2026-06-19",
       "dd52": -43.95,
@@ -622,16 +622,16 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-09 22:44",
+    "updatedAt": "2026-12-09 23:25",
     "external": {
       "line": "🔴 [외부 요인] '미 연준·금리' 이슈가 핵심 — \"연준 결정 임박 속 글로벌 증시 보합…옵션시장은 변동성 급락·가이던스 쇼크 대비\" ➔ 고금리 장기화 우려로 글로벌 위험자산 할인율 상승 압력.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -39,
+      "toneScore": -44,
       "theme": "미 연준·금리",
-      "themeCount": 32,
-      "posCount": 4,
-      "negCount": 27,
+      "themeCount": 36,
+      "posCount": 5,
+      "negCount": 26,
       "total": 56,
       "headlines": [
         {
@@ -639,12 +639,6 @@
           "source": "VT Markets",
           "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT3BVSHlBMVNGZjJlN2FmelZjYlNVMl9oeWxyNm1vRnNPNXpTaGJuc2s3M1RJWHNmbVE1b3dzZ1ZhZGRSUkFuWjIwb1RkLU4zNng4d1k4ZTNpZjV4VzNJVmtabHBvcF81dXZDWVhkODMtekJMa1EyeUNOSW94ZnhHNVZDdUJ2MUVWMnA0TFJYUHBrcTR6M3Z1RUp6Ujh6OVA5SUx6eU1Pc2cwa1hFWU5QVUNHbzU2b0ZmTmJkM1otUl81ZmZUMWMweXNTb3RtdjYtM2NUU0xsOUd0ZTNzamc?oc=5",
           "score": -5
-        },
-        {
-          "title": "[굿모닝! 글로벌 뉴욕증시] 마이크로소프트 4% 급등에 나스닥 반등…엔비디아는 5일째 하락",
-          "source": "뉴스퀘스트",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51ZWFjbjUyaG82cENTRi0yRHRUekdsVS13R2ozYW9sZ01aX3ZwakpkdXM5QW1OSDNKOHFFUGQ4dnp3QlRPdjZFVGlIR3E2ZmxxQ3BvMVhJNEcxRnU0aTg1R0tiZVM2bktpMnI0Tnczcw?oc=5",
-          "score": 4
         },
         {
           "title": "美 Fed 고강도 긴축 예고에 뉴욕증시 하락세",
@@ -663,6 +657,12 @@
           "source": "문화일보",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ldTlzRjNEcDQ4UTNoYTR5MkNXa2toald6VDZ2TF96QnQybkxZRTRFN3QwOHFJa0twZ1BRaEszUU8yM0wwOFU5RE1fM2hGMi1T?oc=5",
           "score": 3
+        },
+        {
+          "title": "연준 금리 인상에 성장 우려 확산…미국 국채 금리 하락",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWFNxUG5JSFdjbUpiT0p6NXNCbW5BNm14dkF5bzE1NS05MXYyY3ZwblBEVHhVV290R3l5TjNHWko1YzJ3N1dZVE9WVEJRSm53Y29haVBwVXdieE3SAWBBVV95cUxNamVXNzE0dnlOYVJ2QW90eGtEYmppZzB2dE1rNWdqcERHVUJHNEs1dFE0QVkzanJEMGlQbW1IMHltQlJxbkMwM2E1bTZ6RDFIeXZWUnNWYmNPS0F5Y2xnZlc?oc=5",
+          "score": -3
         }
       ]
     },
@@ -670,12 +670,12 @@
       "line": "🔴 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[오후시황] 외국인 '팔자'에 코스피 약세…삼성바이오는 5%↑, 왜?\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -47,
+      "toneScore": -54,
       "theme": "외국인·기관 수급",
-      "themeCount": 17,
-      "posCount": 7,
+      "themeCount": 16,
+      "posCount": 6,
       "negCount": 27,
-      "total": 44,
+      "total": 42,
       "headlines": [
         {
           "title": "마이크론 급등에 메모리 반도체 훈풍…삼성전자·SK하이닉스 매수 봇물 터지나",
@@ -690,15 +690,15 @@
           "score": -4
         },
         {
-          "title": "[1209마감체크] 코스피, 美 FOMC 앞두고 1%대 하락... 외국인 4거래일 연속 순매도",
-          "source": "인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sMWdpN3l0RmJoREpRakROWVdIbk5EemFTWHVvUXZENUtHYWNNVm5NRzY1R1NaZlA2WkQzV0RNeVlYMGpKU0tIMXo5N0MtSDJYbEZ6blVCa0xMUjVUbkd1ZU03RGFiTVhRaWZraURCc3NtdFFTVkE?oc=5",
-          "score": -3
-        },
-        {
           "title": "코스피 1.27% 하락해 5260선 마감…코스닥도 동반 약세",
           "source": "전남일보|진일보",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WVkJoS0J3UldoeVA5Tzh3dUN4YWNHbFlqZjh3ZUplZFNjOXB5SFJ6bUlIMTZXWWk3bUVqM0JjaXV3STd5TTI3bUh3SXJ5aTZBNU5NWm5JZjRHbjN2VVk2VkhnbFV3eVhaN0xGMDBIWQ?oc=5",
+          "score": -3
+        },
+        {
+          "title": "[1209마감체크] 코스피, 美 FOMC 앞두고 1%대 하락... 외국인 4거래일 연속 순매도",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sMWdpN3l0RmJoREpRakROWVdIbk5EemFTWHVvUXZENUtHYWNNVm5NRzY1R1NaZlA2WkQzV0RNeVlYMGpKU0tIMXo5N0MtSDJYbEZ6blVCa0xMUjVUbkd1ZU03RGFiTVhRaWZraURCc3NtdFFTVkE?oc=5",
           "score": -3
         },
         {
