@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 14:13:34",
+  "updatedAt": "2026-12-10 15:23:21",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "adjustment",
@@ -14,7 +14,7 @@
     "div_yield": 1.19,
     "yield_gap": 7.6,
     "vkospi": 21.9,
-    "vkospi_change": 1.18,
+    "vkospi_change": 1.16,
     "vkospi_peaked": true,
     "foreign_flow": -5429,
     "institution_flow": 1575,
@@ -23,21 +23,21 @@
     "spread": -0.0,
     "treasury_3y": 3.623,
     "treasury_1y": 3.628,
-    "usdkrw": 1323.6,
-    "usdkrw_change": 4.1,
-    "usdkrw_ratio": 0.31,
-    "usdkrw_ma5": 1319.32,
-    "dxy": 105.14,
-    "dxy_change": 0.49,
-    "dxy_ratio": 0.47,
-    "nasdaq": 24063.38,
-    "nasdaq_change": 37.27,
-    "nasdaq_ratio": 0.16,
-    "sox": 9228.15,
-    "sox_change": 294.32,
-    "sox_ratio": 3.29,
-    "us10y": 4.95,
-    "us10y_change": 0.01,
+    "usdkrw": 1326.3,
+    "usdkrw_change": 6.8,
+    "usdkrw_ratio": 0.52,
+    "usdkrw_ma5": 1319.86,
+    "dxy": 105.36,
+    "dxy_change": 0.7,
+    "dxy_ratio": 0.67,
+    "nasdaq": 23860.62,
+    "nasdaq_change": -202.76,
+    "nasdaq_ratio": -0.84,
+    "sox": 9058.61,
+    "sox_change": -169.53,
+    "sox_ratio": -1.84,
+    "us10y": 4.96,
+    "us10y_change": 0.02,
     "treasury_10y": 3.827,
     "spread_10y_1y": 0.2
   },
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,323.6원 / SOX +3.29%",
+        "current": "환율 1,326.3원 / SOX -1.84%",
         "status": "fail",
         "badge": "❌ 대외 경계",
         "score": 4,
-        "desc": "환율 1,323.6원 · VIX 21.9 · 미 반도체 +3.29% — 글로벌 변동성 경계 구간"
+        "desc": "환율 1,326.3원 · VIX 21.9 · 미 반도체 -1.84% — 글로벌 변동성 경계 구간"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-10) — 매파적 점도표 소화하며 혼조 마감·반도체 급반등 · 국채금리 하락 & 구글 보고서에 비트코인 5만 달러 회복 · 반도체·M&A 강세 vs MS·테슬라 부진 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,351.09P(+1.71%)로 20일선(5,113P) 위 회복(이격도 104.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -5,429억(5일 누적 -41,020억 순매도 이탈 지속) · 환율 1,323.6원 · PBR 1.06배(RSI 51.4) | 📊 적정가(7,574P) 대비 29.4% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,351.09P(+1.71%)로 20일선(5,113P) 위 회복(이격도 104.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -5,429억(5일 누적 -41,020억 순매도 이탈 지속) · 환율 1,326.3원 · PBR 1.06배(RSI 51.4) | 📊 적정가(7,574P) 대비 29.4% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,171P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -42.99
     },
     "dow": {
-      "price": 50735.17,
-      "change": -3.63,
-      "ratio": -0.01,
+      "price": 49896.24,
+      "change": -838.93,
+      "ratio": -1.65,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -7.32,
+      "dd52": -8.86,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -7.32
+      "ddAth": -8.86
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.65,
       "estCliDelta": -0.45,
-      "estDailyExport": 55.5,
-      "estExpGrowthPct": -0.21,
-      "nowcastFair": 7537.76,
-      "nowcastGapPct": -29.01,
+      "estDailyExport": 54.51,
+      "estExpGrowthPct": -2.0,
+      "nowcastFair": 7473.4,
+      "nowcastGapPct": -28.4,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -41,020억 / SOX +3.3%",
+          "value": "외인5일 -41,020억 / SOX -1.8%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-10 14:13",
+    "updatedAt": "2026-12-10 15:23",
     "external": {
-      "line": "🟡 [외부 요인] '미 연준·금리' 이슈가 핵심 — \"뉴욕증시 프리마켓 약세…미 연준 추가 긴축 전망에 투자심리 위축\" ➔ 고금리 장기화 우려로 글로벌 위험자산 할인율 상승 압력.",
-      "tone": "호재·악재 혼조",
-      "toneClass": "mix",
-      "toneScore": -13,
+      "line": "🔴 [외부 요인] '미 연준·금리' 이슈가 핵심 — \"뉴욕증시 프리마켓 약세…미 연준 추가 긴축 전망에 투자심리 위축\" ➔ 고금리 장기화 우려로 글로벌 위험자산 할인율 상승 압력.",
+      "tone": "악재 우위",
+      "toneClass": "neg",
+      "toneScore": -23,
       "theme": "미 연준·금리",
-      "themeCount": 39,
-      "posCount": 11,
-      "negCount": 22,
-      "total": 60,
+      "themeCount": 34,
+      "posCount": 9,
+      "negCount": 24,
+      "total": 58,
       "headlines": [
         {
           "title": "[中 증시 마감] 글로벌 반도체 훈풍에 지수 상승...반도체 장비 강세",
@@ -653,16 +653,16 @@
           "score": -4
         },
         {
-          "title": "미국 연방준비제도, 기준금리 인상 단행...뉴욕 증시 하락",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rTUhiX0hnM0JBQTlZLWoxcjZGWHNrdWVodjRTaERrZEJ5RlhGcEpRU1EtbkdXMFhKSy02QnFMUk9lbjYxUjg3dXo0RVdOYk55R0plZ3pPdFZaUy1BcGRBbXNNOFdxQ2VjQXZ4N18xdw?oc=5",
-          "score": -2
+          "title": "[속보]뉴욕증시 하락 출발…인플레·추가 금리 인상 우려",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jeU1SUXhITVB1QXQyQUFWSGR1T1dIek1TRGpTWWxoa0M3NGZiMW1qREM1OE9YRWRvT3VjQURMQUN5VHM2OFlfbVpIc3IwQzhJWlZPYWRNUk5BLU9SQnpGZdIBeEFVX3lxTE5Oc2JuNnJDTG9zcXlBdHpDRzJZeTFNQ3lMSEhsWjZKOUJEdC1yU091ZzN1LUMtWHIwNHRZSTE0NG5NSGZrdTl0bzQyV1BwQUhwR0xKVkFMaWhvaDMtRWpab3FsUEJ1Wmk4dUxJWVBFeEVsU2NDWURpag?oc=5",
+          "score": -3
         },
         {
-          "title": "[뉴스프레소] 뉴욕증시 기술주 반등에 상승… FOMC 금리인상은 기정사실, 관건은?",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWaElSVnVWWjBKd3dOSkJ6bHpGSmlxZ1JvaUZkVG4xODVLcnhoTGRHdUp0MFh1amFHTTJVbW01TjQ0XzJwb3E5MEF2ckpjOE5nMlhPN2RQUUlvZTNuYlBNelFEVEp0WWww0gFuQVVfeXFMTURnSkVBVmI0WTJCdDhuNTM4QzFiYmZEU0hnNWt2WW8xc3k5Nm1paW5Nd1Q2c2o4cHhmT0pxYXExenpzZGZhMWtiaHpVWW1GdEJZQjBIVXZHUmlYTkhZXy1iNHhKbEk3ekx5NW94d3c?oc=5",
-          "score": 2
+          "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...AI 인프라 자금난 현실화에 반도체주 약세",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uRHNDLTk4T0JBWm5LeHlXZF82MVdQU0ItcUFVdENfNnN0QU9XRTFqWmhMNjV6R2QycmJBdVB6M0FiZlVYZE5zZUFndl9Fc3A0bzIzbGE1SUhMbmhS?oc=5",
+          "score": -2
         }
       ]
     },
@@ -670,11 +670,11 @@
       "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"반도체 훈풍에도 외국인은 팔았다...코스피, 3% 급등 출발 뒤 상승폭 축소 [마감시…\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 46,
+      "toneScore": 50,
       "theme": "반도체·대형주 실적",
-      "themeCount": 29,
-      "posCount": 22,
-      "negCount": 10,
+      "themeCount": 30,
+      "posCount": 25,
+      "negCount": 9,
       "total": 55,
       "headlines": [
         {
@@ -682,6 +682,12 @@
           "source": "매일일보",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGV3Y4ZDZCUUlmMG9zSzBPUnNDVTdQRzdPSkJXc20tVUF6SHpodHcwY0xYUzZ2d0NmcElDZFV1VGlSMVdLZFJzYUhSamNVb1dPcjNnZjd0VTJ6TzBadXUtZE5IOEQ?oc=5",
           "score": 6
+        },
+        {
+          "title": "[1210마감체크]코스피, 美 반도체주 강세에 1%대 상승... 5300선 회복",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HeW5ibWxRUTZXY3FzZ1B0SEdBaV9mcFhyRzN0aWMyNEtnRkljWXhuS1VRc0RyejJKR095Ti1uTGI5dW1YY2xuR2plSEEyOEdIU24zY1hlQmt0SHpqTTNrZHNULXAyQU5EY0pzT09BQTJMWkVwZFE?oc=5",
+          "score": 5
         },
         {
           "title": "코스피, 美 반도체주 강세에 1.71% 상승 마감…5300선 회복",
@@ -696,16 +702,10 @@
           "score": 5
         },
         {
-          "title": "삼성전자·SK하이닉스 주가 상승… 브로드컴 호실적에 투자심리 개선",
-          "source": "미디어워치",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hRW03Y0RkLUE2ZGlNMVZ5UjVGNktvU29McHJaMlNKY29YZEVlVDVXQ1Q2ajVfdjVqNlZXRkJsX0pkVWgwRV9BODVQbjlxTmUzY19UMjRISWUyZzhpV0RRRjJndw?oc=5",
+          "title": "코스피, 반도체 훈풍에 2%대 상승…외국인·기관 순매수",
+          "source": "뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fMnVwQmZvV0U2Z0ItYVBOemVvVm9EUlh0UkZUclBPOWM5Z2ZfTm5wYnIwZ0xtZGQyVlA3VTczUDM0MFF0STVWeUtKZjBXYkxxdGpfSlFwcU1KQnpqT2kwdA?oc=5",
           "score": 5
-        },
-        {
-          "title": "[마감시황] 코스피, AI 투자심리 개선에 1.71% 상승...5350선 회복",
-          "source": "한양경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTX2RGSklxQktGQ1BhaHUwM3BSU3lNRVNEa05oVTMtYzh1WVJDU1lkb0hqZFpmVUYwa2dmR0JLV0pNLWtrNGdTRm92Qjlpd2d6ZmFKalFpdm9oZnZNX1VWd0x6Y090Z2NueUJZUUdCVU5PQQ?oc=5",
-          "score": 4
         }
       ]
     }
