@@ -55,3 +55,17 @@ jobs:
           else
             echo "변경된 데이터가 없어 푸시를 건너뜁니다."
           fi
+
+      - name: KOSPI RS 주도주 검색기 자동 갱신 연쇄 트리거
+        if: always()
+        env:
+          DISPATCH_TOKEN: ${{ secrets.KOSPI_RS_DISPATCH_TOKEN }}
+        run: |
+          if [ -n "$DISPATCH_TOKEN" ]; then
+            curl -sS -X POST \
+              -H "Accept: application/vnd.github+json" \
+              -H "Authorization: Bearer $DISPATCH_TOKEN" \
+              https://api.github.com/repos/anyway102900-tech/kospi-rs-screener/dispatches \
+              -d '{"event_type":"daily-update"}' || echo "kospi-rs-screener dispatch warning"
+            echo "Triggered kospi-rs-screener repository_dispatch."
+          fi
