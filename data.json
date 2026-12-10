@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10 13:55:19",
+  "updatedAt": "2026-12-10 14:12:36",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "adjustment",
@@ -13,8 +13,8 @@
     "pbr": 1.06,
     "div_yield": 1.19,
     "yield_gap": 7.6,
-    "vkospi": 21.6,
-    "vkospi_change": 0.85,
+    "vkospi": 22.0,
+    "vkospi_change": 1.27,
     "vkospi_peaked": true,
     "foreign_flow": -5429,
     "institution_flow": 1575,
@@ -23,13 +23,13 @@
     "spread": -0.0,
     "treasury_3y": 3.623,
     "treasury_1y": 3.628,
-    "usdkrw": 1323.1,
-    "usdkrw_change": 3.6,
-    "usdkrw_ratio": 0.27,
-    "usdkrw_ma5": 1319.22,
-    "dxy": 104.95,
-    "dxy_change": 0.3,
-    "dxy_ratio": 0.29,
+    "usdkrw": 1323.7,
+    "usdkrw_change": 4.2,
+    "usdkrw_ratio": 0.32,
+    "usdkrw_ma5": 1319.34,
+    "dxy": 105.14,
+    "dxy_change": 0.48,
+    "dxy_ratio": 0.46,
     "nasdaq": 24063.38,
     "nasdaq_change": 37.27,
     "nasdaq_ratio": 0.16,
@@ -37,7 +37,7 @@
     "sox_change": 294.32,
     "sox_ratio": 3.29,
     "us10y": 4.95,
-    "us10y_change": 0.02,
+    "us10y_change": 0.01,
     "treasury_10y": 3.827,
     "spread_10y_1y": 0.2
   },
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,323.1원 / SOX +3.29%",
+        "current": "환율 1,323.7원 / SOX +3.29%",
         "status": "fail",
         "badge": "❌ 대외 경계",
         "score": 4,
-        "desc": "환율 1,323.1원 · VIX 21.6 · 미 반도체 +3.29% — 글로벌 변동성 경계 구간"
+        "desc": "환율 1,323.7원 · VIX 22.0 · 미 반도체 +3.29% — 글로벌 변동성 경계 구간"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-10) — 매파적 점도표 소화하며 혼조 마감·반도체 급반등 · 국채금리 하락 & 구글 보고서에 비트코인 5만 달러 회복 · 반도체·M&A 강세 vs MS·테슬라 부진 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,351.09P(+1.71%)로 20일선(5,113P) 위 회복(이격도 104.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -5,429억(5일 누적 -41,020억 순매도 이탈 지속) · 환율 1,323.1원 · PBR 1.06배(RSI 51.4) | 📊 적정가(7,574P) 대비 29.4% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,351.09P(+1.71%)로 20일선(5,113P) 위 회복(이격도 104.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -5,429억(5일 누적 -41,020억 순매도 이탈 지속) · 환율 1,323.7원 · PBR 1.06배(RSI 51.4) | 📊 적정가(7,574P) 대비 29.4% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,171P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-10 13:55",
+    "updatedAt": "2026-12-10 14:12",
     "external": {
       "line": "🟡 [외부 요인] '미 연준·금리' 이슈가 핵심 — \"뉴욕증시 프리마켓 약세…미 연준 추가 긴축 전망에 투자심리 위축\" ➔ 고금리 장기화 우려로 글로벌 위험자산 할인율 상승 압력.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -18,
+      "toneScore": -13,
       "theme": "미 연준·금리",
-      "themeCount": 37,
-      "posCount": 10,
-      "negCount": 24,
-      "total": 60,
+      "themeCount": 38,
+      "posCount": 11,
+      "negCount": 22,
+      "total": 59,
       "headlines": [
         {
           "title": "[中 증시 마감] 글로벌 반도체 훈풍에 지수 상승...반도체 장비 강세",
@@ -670,9 +670,9 @@
       "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"반도체 훈풍에도 외국인은 팔았다...코스피, 3% 급등 출발 뒤 상승폭 축소 [마감시…\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 49,
+      "toneScore": 45,
       "theme": "반도체·대형주 실적",
-      "themeCount": 29,
+      "themeCount": 28,
       "posCount": 23,
       "negCount": 9,
       "total": 54,
@@ -696,16 +696,16 @@
           "score": 5
         },
         {
-          "title": "코스피, 반도체 훈풍에 2%대 상승…외국인·기관 순매수",
-          "source": "뉴스토마토",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fMnVwQmZvV0U2Z0ItYVBOemVvVm9EUlh0UkZUclBPOWM5Z2ZfTm5wYnIwZ0xtZGQyVlA3VTczUDM0MFF0STVWeUtKZjBXYkxxdGpfSlFwcU1KQnpqT2kwdA?oc=5",
-          "score": 5
-        },
-        {
           "title": "삼성전자·SK하이닉스 주가 상승… 브로드컴 호실적에 투자심리 개선",
           "source": "미디어워치",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hRW03Y0RkLUE2ZGlNMVZ5UjVGNktvU29McHJaMlNKY29YZEVlVDVXQ1Q2ajVfdjVqNlZXRkJsX0pkVWgwRV9BODVQbjlxTmUzY19UMjRISWUyZzhpV0RRRjJndw?oc=5",
           "score": 5
+        },
+        {
+          "title": "[마감시황] 코스피, AI 투자심리 개선에 1.71% 상승...5350선 회복",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTX2RGSklxQktGQ1BhaHUwM3BSU3lNRVNEa05oVTMtYzh1WVJDU1lkb0hqZFpmVUYwa2dmR0JLV0pNLWtrNGdTRm92Qjlpd2d6ZmFKalFpdm9oZnZNX1VWd0x6Y090Z2NueUJZUUdCVU5PQQ?oc=5",
+          "score": 4
         }
       ]
     }
