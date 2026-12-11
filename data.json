@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11 12:44:32",
+  "updatedAt": "2026-12-11 16:24:03",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "adjustment",
@@ -13,8 +13,8 @@
     "pbr": 1.01,
     "div_yield": 1.26,
     "yield_gap": 8.22,
-    "vkospi": 25.3,
-    "vkospi_change": -0.97,
+    "vkospi": 23.9,
+    "vkospi_change": -2.28,
     "vkospi_peaked": true,
     "foreign_flow": -26647,
     "institution_flow": -5203,
@@ -23,21 +23,21 @@
     "spread": 0.01,
     "treasury_3y": 3.64,
     "treasury_1y": 3.635,
-    "usdkrw": 1325.4,
-    "usdkrw_change": -7.1,
-    "usdkrw_ratio": -0.53,
-    "usdkrw_ma5": 1321.98,
-    "dxy": 105.15,
-    "dxy_change": -0.52,
-    "dxy_ratio": -0.49,
-    "nasdaq": 23334.34,
-    "nasdaq_change": -729.04,
-    "nasdaq_ratio": -3.03,
-    "sox": 8794.94,
-    "sox_change": -433.19,
-    "sox_ratio": -4.69,
-    "us10y": 4.93,
-    "us10y_change": -0.01,
+    "usdkrw": 1325.9,
+    "usdkrw_change": -6.6,
+    "usdkrw_ratio": -0.5,
+    "usdkrw_ma5": 1322.08,
+    "dxy": 105.45,
+    "dxy_change": -0.22,
+    "dxy_ratio": -0.21,
+    "nasdaq": 23644.76,
+    "nasdaq_change": 310.42,
+    "nasdaq_ratio": 1.33,
+    "sox": 9134.21,
+    "sox_change": 339.26,
+    "sox_ratio": 3.86,
+    "us10y": 4.87,
+    "us10y_change": -0.06,
     "treasury_10y": 3.819,
     "spread_10y_1y": 0.18
   },
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,325.4원 / SOX -4.69%",
+        "current": "환율 1,325.9원 / SOX +3.86%",
         "status": "fail",
         "badge": "❌ 대외 경계",
         "score": 4,
-        "desc": "환율 1,325.4원 · VIX 25.3 · 미 반도체 -4.69% — 글로벌 변동성 경계 구간"
+        "desc": "환율 1,325.9원 · VIX 23.9 · 미 반도체 +3.86% — 글로벌 변동성 경계 구간"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-11) — AI 인프라 자금난 충격에 전방위 투매 · 엔비디아 10-Q 대배심 소환장 공개 vs 브로드컴 홀로 선방 · 11월 CPI 예상 부합에도 끈적한 물가·강달러 압박 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,064.32P(-5.36%)로 20일선(5,101P) 아래 역배열(이격도 99.3%)에서 하방 압력이 이어지는 조정 구간이며, 외국인 당일 -26,647억(5일 누적 -56,708억 순매도 이탈 지속) · 환율 1,325.4원 · PBR 1.01배(RSI 44.5) | 📊 적정가(7,567P) 대비 33.1% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,064.32P(-5.36%)로 20일선(5,101P) 아래 역배열(이격도 99.3%)에서 하방 압력이 이어지는 조정 구간이며, 외국인 당일 -26,647억(5일 누적 -56,708억 순매도 이탈 지속) · 환율 1,325.9원 · PBR 1.01배(RSI 44.5) | 📊 적정가(7,567P) 대비 33.1% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🔴 차트 하락장 유지 & 선행지표 저점 미확인 — 가격 저평가만 믿은 예측 매수를 금하고(보유분 투매는 자제), 선행지표 턴어라운드 + 20일선 3일 안착 확인 전까지 통합 권장 비중 【주식 25% : 현금 75%】 방어 원칙을 지키세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -46.04
     },
     "dow": {
-      "price": 49148.59,
-      "change": -1586.58,
-      "ratio": -3.13,
+      "price": 49430.34,
+      "change": 281.75,
+      "ratio": 0.57,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -10.22,
+      "dd52": -9.71,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -10.22
+      "ddAth": -9.71
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.65,
       "estCliDelta": -0.45,
-      "estDailyExport": 53.95,
-      "estExpGrowthPct": -3.0,
-      "nowcastFair": 7430.05,
-      "nowcastGapPct": -31.84,
+      "estDailyExport": 55.61,
+      "estExpGrowthPct": -0.01,
+      "nowcastFair": 7537.97,
+      "nowcastGapPct": -32.82,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -56,708억 / SOX -4.7%",
+          "value": "외인5일 -56,708억 / SOX +3.9%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -623,17 +623,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-11 12:44",
+    "updatedAt": "2026-12-11 16:24",
     "external": {
       "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓”\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -93,
+      "toneScore": -79,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 33,
-      "posCount": 3,
-      "negCount": 34,
-      "total": 57,
+      "themeCount": 34,
+      "posCount": 7,
+      "negCount": 33,
+      "total": 59,
       "headlines": [
         {
           "title": "추가 긴축·AI 투자 불안에 뉴욕증시 급락…트럼프 “금리 인상 탓”",
@@ -648,9 +648,9 @@
           "score": -8
         },
         {
-          "title": "매파적 연준과 AI 자금난 공포에 글로벌 증시 패닉 급락",
-          "source": "머니터링",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbXRicWtNUDNBdzdLV0FVYVdsMEZuMG05bjJ6TXVnSlhaeEdXSmxEVmVBVjVNR3dUeGhTdmNZZTA0SGt1U051S25SbXhBTlNzZEI3ZmF2aERjYXZTM2wzZkRBUEFXWlJOdTRza0dFTEZCb1ZVWFB5LUowRDFlWGRQNHNGV1FnS19aZFoyWTM0NU8wSkY5M0VQNWhB?oc=5",
+          "title": "월스트리트, 연준의 과도한 금리 인상 우려: 미국 증시 전반적 폭락, 금과 은 동반 급락",
+          "source": "深潮TechFlow",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT1RRUm10LVlYVTgtUWFMNEpUTkN5SmFHeXNWSC1tWFpsai1EWUY1SldTN0MtYTNnNllUQlcwQ1E5UDBzMlptMWF6MUpfNUJZT190NEdYbzJSb3hZbHl0LWlNNXhYaXlKcFQ4OWlDMXBib0pzMlE0ekpiRU92N2ZhWlp0c0xQcVdZVUVWcGdQckE5dDlMQVg3MXFVQWdfckkwUDR5QWV0ZnlPVTBfckZIbTJDbWY?oc=5",
           "score": -8
         },
         {
@@ -673,11 +673,17 @@
       "toneClass": "neg",
       "toneScore": -99,
       "theme": "외국인·기관 수급",
-      "themeCount": 17,
+      "themeCount": 15,
       "posCount": 0,
-      "negCount": 33,
+      "negCount": 32,
       "total": 47,
       "headlines": [
+        {
+          "title": "[1211마감체크] 코스피, AI 투자 불안 ·美 긴축 우려에 급락...5100선 붕괴",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbUdaSnBMaHptOTRIbFR5Wm0wNkYwWjFiWlJpTkxRUUVNTlhQR3IxY3hLYUZrV1NxS21oYjYwR0M1WlpzTFFFcG03Ym80eWlqVXowLVdKNDRGZXlobUM3VUpZazY5N0p0MXZyRUpoS3F1SXIzM0E?oc=5",
+          "score": -8
+        },
         {
           "title": "코스피 5.36% 폭락…AI 투자 불안에 외국인 2.7조원 투매",
           "source": "산경투데이",
@@ -691,21 +697,15 @@
           "score": -8
         },
         {
-          "title": "외국인 7거래일 연속 매도에 코스피 5%대 급락… 美 AI 부채 공포 직격탄",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2EteU53RlhsejQ4NmpMOUtIdVZuRTZudUo0YXRDdFBpRmNNeXROZm9rX3NzZWNvMWNVNTY4Wk9NR19uUTI4cmhpVzNqTDZFNE0ycG14S18xSUxTanRZby1CWWpKT1hteE9QTHQ1Vm5Bb25FX2lDUmYxRDQtaUo5cHlZRFB1a1FteWRB?oc=5",
-          "score": -7
-        },
-        {
-          "title": "삼성전자·SK하이닉스 급락…美 긴축·AI 투자 우려에 외국인 매도 폭증",
-          "source": "스페셜타임스",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaNk4weHlLUzNUcy1UWkUyYnFTN2hrMXh2YzhncTV5ZXMxa3NpWlMtUG00QzdfSkktUnBYSk5kVE84cTcybV9ScTdaZmtRY1pJaGI3REp2RjNCUWZUQ1kxRUhVNTdQX2ZzRmdhRFIzUzFxbnc?oc=5",
-          "score": -7
-        },
-        {
           "title": "[마감] 코스피, 美 AI 자금난·긴축 우려에 5.36% 급락…5060선 마감 By 알파경제 alphabiz",
           "source": "Investing.com 한국어",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ra1hWSUlONTVJbVlEUEVUZ2p2T1ZqTExZRDFwa0hocUZNVm5CN3FhSWRNWjB4S2VxM0VnaDZlb0ozRWdpYTZBUy1aQkl5TDk1UWpFbUVHWkRaZk9RSEg0bndvTXhMRDJUQVpnUFluakc?oc=5",
+          "score": -6
+        },
+        {
+          "title": "코스피, ‘5%대 급락’ 5064.32 마감…외국인 2.7조 원 투매",
+          "source": "부산일보",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BMUNBOUpqZnlHbktzQnFlMW1IcTJzUjVQWWZTQlNZa3doN1MyTnBMLWFvNktqX1NkTDFrTUctd0FpQmxNVTJNMEdrbVc1SXd0WVNVY1BGR0dINXBfbUYzOEs0Z0ZXOF82b1lxRGR0R3NJNFBu?oc=5",
           "score": -6
         }
       ]
