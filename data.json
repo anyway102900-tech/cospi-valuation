@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12 00:47:26",
+  "updatedAt": "2026-12-12 01:10:54",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "adjustment",
@@ -623,17 +623,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-12 00:47",
+    "updatedAt": "2026-12-12 01:10",
     "external": {
       "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"매파적 연준과 AI 자금난 공포에 글로벌 증시 패닉 급락\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -30,
+      "toneScore": -32,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 36,
-      "posCount": 13,
-      "negCount": 20,
-      "total": 57,
+      "themeCount": 21,
+      "posCount": 11,
+      "negCount": 18,
+      "total": 42,
       "headlines": [
         {
           "title": "월스트리트, 연준의 과도한 금리 인상 우려: 미국 증시 전반적 폭락, 금과 은 동반 급락",
@@ -654,40 +654,34 @@
           "score": -7
         },
         {
-          "title": "블룸버그 전략가 \"비트코인 급락, 글로벌 자산시장 하락 전조\"",
-          "source": "블루밍비트",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPMEpnWnZucjJUQ1RJSXE2d3lZSkYtZ1ZPcFpIQjN0OG5FWFA0ak9yaE4tclptWVd1MUxSU3Ntcm1NUkV0ZGxVaElTaTM1Y0ph?oc=5",
-          "score": -4
+          "title": "엔비디아·마이크론 급등…나스닥 1.09% 상승 뉴욕증시 혼조 마감",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPclZnTFpSNVA3YUs1VUhXVFhfVFIyWVNPdzdpZVA5Ym9ILWpHRm81NGFicVFZLUZVelY5MXVxQWFQN2FodUs3eGtXRFRpRzBLMW1LRjJ4b0xLOGRrWDBlMzBSZWVBRnFVMENQOVo4VQ?oc=5",
+          "score": 4
         },
         {
-          "title": "AI 우려 확산에 글로벌 증시 급락",
-          "source": "Traders Union",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQlZULTQxWkZIcjJwdjZYek1TN0F2M2VZODNhTjhsM0N3eGNuQm1ybUtpZ1FyRkpFaW5paWdLUGFBb2w3Z3cwQU1LU3JoQ1J1aDFqV2s2LV84WjZ6NE96ZFhmSFpCUmZhSUVFeTQ4aERiQWZqMFhSYzdvM3lSMDUzS2ZNQkhnQ25KbVBxdHQ0YTVKQVlQV1NR?oc=5",
+          "title": "미 연준, 1월 금리 인상 확률 70% 육박…월가 긴축 장기화에 초긴장",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80dnBuTEZyaVlhTUZ2eEs3bDBPa3NuZlJDZUR1WkRuREtDQTdValhvRGRqVm5HakVPXzI2MlU2RGtITm9KMzJsOWZrTmo1TFZ1OVhyQWY3YWVZTFVITTNvRFNmWDFvYTA?oc=5",
           "score": -4
         }
       ]
     },
     "internal": {
-      "line": "🔴 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"AI 투자 불안에 외국인 2.7조원 투매…코스피 5%대 급락 ‘검은 금요일’\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
+      "line": "🔴 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피 5.36% 폭락…AI 투자 불안에 외국인 2.7조원 투매\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -91,
+      "toneScore": -90,
       "theme": "외국인·기관 수급",
       "themeCount": 15,
       "posCount": 1,
-      "negCount": 33,
-      "total": 45,
+      "negCount": 31,
+      "total": 43,
       "headlines": [
         {
           "title": "[1211마감체크] 코스피, AI 투자 불안 ·美 긴축 우려에 급락...5100선 붕괴",
           "source": "인포스탁데일리",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbUdaSnBMaHptOTRIbFR5Wm0wNkYwWjFiWlJpTkxRUUVNTlhQR3IxY3hLYUZrV1NxS21oYjYwR0M1WlpzTFFFcG03Ym80eWlqVXowLVdKNDRGZXlobUM3VUpZazY5N0p0MXZyRUpoS3F1SXIzM0E?oc=5",
-          "score": -8
-        },
-        {
-          "title": "AI 투자 불안에 외국인 2.7조원 투매…코스피 5%대 급락 ‘검은 금요일’",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04X2xVNHU0by1BZ0d0VUc2X3hSTE9jV284NGRNZmpVdVVpRFBVblJRcWhFeWlhYW9EWGlHV3Q3RXhHVTFNSHNIMW53S0tsVmpsYnRXRjlEWkVoTzh3RlVpMVhPY2d2Z2hHc2R3MEtERQ?oc=5",
           "score": -8
         },
         {
@@ -697,16 +691,22 @@
           "score": -8
         },
         {
+          "title": "AI 투자 불안에 외국인 2.7조원 투매…코스피 5%대 급락 ‘검은 금요일’",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04X2xVNHU0by1BZ0d0VUc2X3hSTE9jV284NGRNZmpVdVVpRFBVblJRcWhFeWlhYW9EWGlHV3Q3RXhHVTFNSHNIMW53S0tsVmpsYnRXRjlEWkVoTzh3RlVpMVhPY2d2Z2hHc2R3MEtERQ?oc=5",
+          "score": -8
+        },
+        {
           "title": "외국인 7거래일 연속 매도에 코스피 5%대 급락… 美 AI 부채 공포 직격탄",
           "source": "조선일보",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2EteU53RlhsejQ4NmpMOUtIdVZuRTZudUo0YXRDdFBpRmNNeXROZm9rX3NzZWNvMWNVNTY4Wk9NR19uUTI4cmhpVzNqTDZFNE0ycG14S18xSUxTanRZby1CWWpKT1hteE9QTHQ1Vm5Bb25FX2lDUmYxRDQtaUo5cHlZRFB1a1FteWRB?oc=5",
           "score": -7
         },
         {
-          "title": "[증시-마감] 美CPI 충격에 코스피 '와르르' 5%대 급락…2주래 최저",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmQ1VucWFXNkFDQkpfS1hCU2RoWlE2MWNqMlJOWEZRdmp5QXpKamxjYkJ5RGh2M0Q3T28xbm5SbkNlQW01ZkpmSGM4Q1NGa1dxNExjUUk4RG9tS3dZVVdTb3p3SW1fX2gzbkpWRk1Yd3k?oc=5",
-          "score": -6
+          "title": "삼성전자·SK하이닉스 급락…美 긴축·AI 투자 우려에 외국인 매도 폭증",
+          "source": "스페셜타임스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaNk4weHlLUzNUcy1UWkUyYnFTN2hrMXh2YzhncTV5ZXMxa3NpWlMtUG00QzdfSkktUnBYSk5kVE84cTcybV9ScTdaZmtRY1pJaGI3REp2RjNCUWZUQ1kxRUhVNTdQX2ZzRmdhRFIzUzFxbnc?oc=5",
+          "score": -7
         }
       ]
     }
