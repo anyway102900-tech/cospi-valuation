@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13 01:10:44",
+  "updatedAt": "2026-12-13 14:27:11",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "adjustment",
@@ -623,24 +623,18 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-13 01:10",
+    "updatedAt": "2026-12-13 14:27",
     "external": {
-      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, AI 자금 불안·긴축 우려에 3% 안팎 급락\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -18,
+      "toneScore": 0,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 37,
-      "posCount": 16,
-      "negCount": 20,
-      "total": 59,
+      "themeCount": 32,
+      "posCount": 11,
+      "negCount": 13,
+      "total": 58,
       "headlines": [
-        {
-          "title": "뉴욕증시, AI 자금 불안·긴축 우려에 3% 안팎 급락",
-          "source": "씬짜오베트남",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LeU9URE1udUxvQWgzczdlMktXUWZYREpoTVZ5dmloQ29qY3hEYUtpU3R5VEM2bTNuOGZWdGFaT0RnUWRndDJpUQ?oc=5",
-          "score": -8
-        },
         {
           "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
           "source": "매일경제 마켓",
@@ -648,41 +642,53 @@
           "score": 5
         },
         {
-          "title": "'엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감]",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vLXNpVzFaa2lJVWQ2V3RnWElwU2F1WEhxc1VxRUxNb2ZXdGxkUzNubEtaZjRqU2M3alltUTNqdzZHNTV6bFhPbGdMQ1pQZ2RPSlh0TTJqUkZWeXVHMFU4NnNLYTNET3Ny0gFuQVVfeXFMTVBmQ1QySzRiZDVoZjhDTDJYN0hKSXhXLWFpTkZTcGhJM0xUckxCd0FyT2UzdUdHa1JNdjJuY2ltNV9PeHJWSE56Sk5ucUE4ZDlNZTlYQTc0WlRoY0V3dVdWblozRXZlLXNxS2I1eHc?oc=5",
-          "score": -5
+          "title": "[주간증시전망] 코스피 5000선 위협…美 기술주 반등에 회복 기대",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04ZjRBY0lVemlhSDRjbUV1ak1lMkdBUjZVY255czNCS08wb3kwNTZ0SUVYUmNFSzlCT0h3T2VQUmVBY0syTmFnTklJaDZrRFFneWo3QjhESEhzOGowd2FwUm5sZE1FSWIyakNSanlPN2JqT0Zk0gF0QVVfeXFMTThmNEFjSVV6aWFINGNtRXVqTWUyR0FSNlVjbnlzM0JLTzBveTA1NnRJRVhSY0VLOUJPSHdPZVBSZUFjSzJOYWdOSUloNmtEUWd5ajdCOERISHM4ajB3YXBSbmxkTUVJYjJqQ1JqeU83YmpPRmQ?oc=5",
+          "score": 5
         },
         {
-          "title": "뉴욕증시, 2018년 연말 급락장 닮았다…산타랠리 약세장 경고",
-          "source": "더페어",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1UUw2ZF82UDd0QURRODBxSE9rLWdBOUFTNWUxY1h2ZGYyYVJzUGpKa1pQWjN6WFZfV09tZkVtREtGdVpSSkNQZHU2UDBIWjNvOW9QRkpGRVI5THhwdEpzMS1NOFJkVjdManFsUkd6OTVTZWw20gF0QVVfeXFMUDVRTDZkXzZQN3RBRFE4MHFIT2stZ0E5QVM1ZTFjWHZkZjJhUnNQakprWlBaM3pYVl9XT21mRW1ES0Z1WlJKQ1BkdTZQMEhaM285b1BGSkZFUjlMeHB0SnMxLU04UmRWN0xqcWxSR3o5NVNlbDY?oc=5",
+          "title": "메타 주가 일주일 새 9.9% 급등…S&P500 하락장 뚫고 코인베이스도 강세",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWmY5V2xmZkdVM0h5YjZBd002T1ZCMVRmTHNmLUNQUm9SRW9DdDh5S1o5Y1BCamNVRUVBRE9zSUkwUjJfVzV2OHd1aE5iaHh0NEJGMG96dHdYZEpKWkQ2emNuXzg2ODA?oc=5",
+          "score": 4
+        },
+        {
+          "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등”",
+          "source": "미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWdlIyU0VUNDFUSlFyLUhUM2xJaVR1SUZ1WmZfNHUxVTRKWkJBRl9seVA5YkZDZDh4V1E1Z0dxTndPVkpUNkRTUTk4Y1A0Q2FRMmFxSzJpNl9lM3NTaDJ2YU53?oc=5",
           "score": -4
         },
         {
-          "title": "미국 금리 인상 여파에 아시아 주요 증시 일제히 급락",
-          "source": "기독일보",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PZDYxMkVWbkM1UmhDRXhKRmNwSlVXU014TjVOdWJ4RVpGMC1PYXpOVmdGWWtjWktaT0NCRTRaRm9lV0VGaEF0Y1lRTnZOMzdjb3pQRENDX2t3OXZW0gFcQVVfeXFMTk9kNjEyRVZuQzVSaENFeEpGY3BKVVdTTXhONU51YnhFWkYwLU9hek5WZ0ZZa2NaS1pPQ0JFNFpGb2VXRUZoQXRjWVFOdk4zN2NvelBEQ0Nfa3c5dlY?oc=5",
+          "title": "[위클리 재테크 레터] 금리 올린 연준에 AI 자금난까지…코스피 급락·서울 집값은 2주째 하락",
+          "source": "https://www.theconnectmoney.com/",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1LTdSVXRUZWk5Tl8xUWZ4dzAwY2ZIWTQ1N3VpODExR1JVNk92bG5Cd2tvQVNwUHhnbEN5S3Q0MTdYRjNzNUFqZmQ2UXBTcXRWeFJPT0phNmxRQktBRDdCVA?oc=5",
           "score": -4
         }
       ]
     },
     "internal": {
-      "line": "🔴 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"[코스피 3%대 급락] 외국인·기관 동반 매도 폭격…삼성전자 4%·SK하이닉스 5% …\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
-      "tone": "악재 우위",
-      "toneClass": "neg",
-      "toneScore": -25,
+      "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"美 반도체주 반등에 코스피 회복 기대···오라클·마이크론 실적 분수령\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
+      "tone": "호재 우위",
+      "toneClass": "pos",
+      "toneScore": 28,
       "theme": "반도체·대형주 실적",
-      "themeCount": 15,
-      "posCount": 8,
-      "negCount": 15,
-      "total": 38,
+      "themeCount": 21,
+      "posCount": 13,
+      "negCount": 12,
+      "total": 43,
       "headlines": [
         {
-          "title": "美 AI 신용위기 우려에 코스피 5.36% 급락…매도 사이드카 발동",
-          "source": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMZE1BQjNVLXhHZ0FkemhTOWltUm1ISUtCSXZ2ak1CTHhZVzlWVzI0VThJTkprcWg2R29fMDZ2MjhjWFc4RmMxZXNGZ09wM3pGM1HSAVNBVV95cUxNbm1JLWU4bE9rZ2E3eU1MSTFiOHRXV0d0Y0FVeDUzbm5hWm1Cd2NSZUp0Q21ESTM0VlUteEQ3T05SMjlfVWd4MWE0ajV3RXlVbWNLZw?oc=5",
-          "score": -7
+          "title": "美 반도체주 반등에 코스피 회복 기대···오라클·마이크론 실적 분수령",
+          "source": "시사저널e",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1uRFdGXzU1T3l4ODlUdFVmM3VDRDlXVkZrSGRnMW15cnpyTFdXS3FMNWdQT1paTkxuMDJJeUtYRU1ZcU43LTlVclFXMFZ1RmJ4VEVmMU0zTWMwUHVKSUE2NzJfVmVPUkpwdXY1NUVfUlhhRFl1eFHSAXZBVV95cUxNbkRXRl81NU95eDg5VHRVZjN1Q0Q5V1ZGa0hkZzFteXJ6ckxXV0txTDVnUE9aWk5MbjAySXlLWEVNWXFONy05VXJRVzBWdUZieFRFZjFNM01jMFB1SklBNjcyX1ZlT1JKcHV2NTVFX1JYYURZdXhR?oc=5",
+          "score": 5
+        },
+        {
+          "title": "[주간증시전망] 코스피 5000선 위협…美 기술주 반등에 회복 기대",
+          "source": "산경투데이",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE04ZjRBY0lVemlhSDRjbUV1ak1lMkdBUjZVY255czNCS08wb3kwNTZ0SUVYUmNFSzlCT0h3T2VQUmVBY0syTmFnTklJaDZrRFFneWo3QjhESEhzOGowd2FwUm5sZE1FSWIyakNSanlPN2JqT0Zk0gF0QVVfeXFMTThmNEFjSVV6aWFINGNtRXVqTWUyR0FSNlVjbnlzM0JLTzBveTA1NnRJRVhSY0VLOUJPSHdPZVBSZUFjSzJOYWdOSUloNmtEUWd5ajdCOERISHM4ajB3YXBSbmxkTUVJYjJqQ1JqeU83YmpPRmQ?oc=5",
+          "score": 5
         },
         {
           "title": "또다시 '5천피' 턱걸이…美기술주 반등에 저가매수 유입되나",
@@ -691,21 +697,15 @@
           "score": 5
         },
         {
-          "title": "[코스피 3%대 급락] 외국인·기관 동반 매도 폭격…삼성전자 4%·SK하이닉스 5% 하락하며 지수 끌어내려",
-          "source": "CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yQlhqT2RpVEJnU3dTbnhfaklsNU1fLWRjYXl3VlN6ZDZQT2NxSlBPbTUtbHhlUnNlQnFtMS1vREV5ZTFaWVEwQVFUcXBmWU5wZkFGYjF2c2s5dnZ5WTNUMkNVcw?oc=5",
-          "score": -5
+          "title": "코스피 5% 떨어질 때 25% 뛴 지주사株…“연말 강세 기대”",
+          "source": "마켓인",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xbXZBZGRzVjc1VUJHQWRjNlI3a1Y5WDhUcTh0dXZ0NXlRSS1hTGRTVEV5LWg3VVhPaFNXdTFlR2p3NjJ5RUU2VENOTDdsS1Fvb0I1b21FUWUtSDhtZHlZUGZGX3NEdzczQ3VTdmpYQWktRjA?oc=5",
+          "score": 3
         },
         {
-          "title": "또 검은 금요일…코스피, 매도 사이드카 이어 5%대 급락 마감",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUlZBcEtMdndOWmtKQUhjbmRSS2xRc2drMkVyQ0VLMEpiUy1DaThFR2tHd05MbVdXUjZtb3JUYjB3UjBIR1N0Zy14WDdrc2xpSV9zOFcxYlhMQlgzdnhUbXdBNFBRTFZS0gFuQVVfeXFMTUJfV2dsaHhTTHFMS19sWWNUa1AwNXdNZ1h5SWRUVDV6ZW1WU1NCU2FqY3pzNkNPNnR2S1l1b0V6SjBobUp1Nkl3MXM2aC10QnJGTFlzY3ZOVnpoVnVqTDNISy1GM2p5RHZQci1FYnc?oc=5",
-          "score": -4
-        },
-        {
-          "title": "[분석]코스피 5% 폭락 개미 2조3천억 받아낸 '검은 금요일' 대출이자까지 허덕",
-          "source": "뉴스클레임",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzazNsTGdRd1NQWXpoc1dkUXBVSUlPcVlBQmE5ZkU5QWg0eVhud2pLX25RbnAtcnhDYTBqT2hBS3FtV3BTTkJia3pvekhBbS0yU2MzdHZQWlR6dy1RdGlkYXdsX2ZMd081ZnpNRlpHTnjSAXRBVV95cUxNcGtVdEFGWUpQXzZKVUFIWVpRLWxocGVZMEk2dzg0VFJ5azd6UnpkRW9BaG5YZENhTUtQaGFDRV9ZdnNUVlZqaW5hN0NzN3BLeUl4VkM0bmY2eEFhOEJHcVdzbGEzcnZmT0dKb2c4dWMzd0l1LQ?oc=5",
+          "title": "폭락 하루 전 4135억 팔았다…외국인의 '기막힌 타이밍' [한경우의 돈 되는 데이터]",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKeDFtWi1Dbno1ZlE3QkIycmhOS2FIdWV5QmRIZWQ0NkVFNjFwV2xjdUxIZFJOb3RxWWdTLTAwdmNLYjRmdW13cmFsLVhxWHA3Nm5uMF9PXzUzQQ?oc=5",
           "score": -3
         }
       ]
