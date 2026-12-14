@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14 07:41:09",
+  "updatedAt": "2026-12-14 15:39:13",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -13,31 +13,31 @@
     "pbr": 1.02,
     "div_yield": 1.24,
     "yield_gap": 8.03,
-    "vkospi": 23.2,
-    "vkospi_change": -2.98,
+    "vkospi": 22.3,
+    "vkospi_change": -0.94,
     "vkospi_peaked": true,
-    "foreign_flow": -9550,
-    "institution_flow": 4186,
-    "personal_flow": -4010,
-    "program_flow": 1803,
+    "foreign_flow": -9626,
+    "institution_flow": 4125,
+    "personal_flow": -3869,
+    "program_flow": 1603,
     "spread": 0.01,
     "treasury_3y": 3.685,
     "treasury_1y": 3.677,
-    "usdkrw": 1321.9,
-    "usdkrw_change": -5.6,
-    "usdkrw_ratio": -0.42,
-    "usdkrw_ma5": 1324.18,
-    "dxy": 105.56,
-    "dxy_change": 0.05,
-    "dxy_ratio": 0.05,
-    "nasdaq": 23587.96,
-    "nasdaq_change": 253.62,
-    "nasdaq_ratio": 1.09,
-    "sox": 9167.84,
-    "sox_change": 372.89,
-    "sox_ratio": 4.24,
-    "us10y": 4.88,
-    "us10y_change": -0.05,
+    "usdkrw": 1324.3,
+    "usdkrw_change": -3.2,
+    "usdkrw_ratio": -0.24,
+    "usdkrw_ma5": 1324.62,
+    "dxy": 105.89,
+    "dxy_change": 0.38,
+    "dxy_ratio": 0.36,
+    "nasdaq": 23783.8,
+    "nasdaq_change": 195.84,
+    "nasdaq_ratio": 0.83,
+    "sox": 9283.19,
+    "sox_change": 115.36,
+    "sox_ratio": 1.26,
+    "us10y": 4.9,
+    "us10y_change": 0.01,
     "treasury_10y": 3.832,
     "spread_10y_1y": 0.15
   },
@@ -53,7 +53,7 @@
     "drawdownPct": -45.33,
     "riseCount": 641,
     "fallCount": 231,
-    "programNetBuy": 1803
+    "programNetBuy": 1603
   },
   "buyStrategy": {
     "totalScore": 78,
@@ -68,8 +68,8 @@
     "actionSummary": "역추세 바닥 매력도(78점 · 적정가 대비 32.2% 저렴)는 높으나, 5대 선행지표 둔화(1/5 상승) 및 20일선 아래 하락장이 유지 중입니다. 보유분 투매는 금하되 신규 공격 매수는 보류하고 【주식 25%(정찰병) : 현금 75%】 방어 원칙을 지키세요.",
     "disparity20": 100.56,
     "rsi14": 46.34,
-    "foreignCum5": -61696.0,
-    "foreignCum20": -54853.0,
+    "foreignCum5": -61772.0,
+    "foreignCum20": -54929.0,
     "checklist": [
       {
         "id": "valuation",
@@ -105,27 +105,27 @@
         "id": "foreign",
         "title": "④ 수급 바닥 (외국인 5일 누적 순매수)",
         "target": "외국인 5거래일 누적 순매수(+) 전환",
-        "current": "5일 누적 -61,696억",
+        "current": "5일 누적 -61,772억",
         "status": "fail",
         "badge": "❌ 외국인 이탈중",
         "score": 0,
-        "desc": "외국인 5일 누적 -61,696억 / 20일 누적 -54,853억 — 추세 매도 지속 (속임수 반등 주의)"
+        "desc": "외국인 5일 누적 -61,772억 / 20일 누적 -54,929억 — 추세 매도 지속 (속임수 반등 주의)"
       },
       {
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,321.9원 / SOX +4.24%",
+        "current": "환율 1,324.3원 / SOX +1.26%",
         "status": "pass",
         "badge": "✅ 대외 안정",
         "score": 20,
-        "desc": "환율(1,321.9원 ≤ 5일선 1,324.2원) 하향 안정 및 미 반도체(+4.24%)·변동성 진정"
+        "desc": "환율(1,324.3원 ≤ 5일선 1,324.6원) 하향 안정 및 미 반도체(+1.26%)·변동성 진정"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-14) — 반도체 급반등 vs 유가 6% 급락에 3대 지수 혼조 · 엔비디아 임대 모델 전환과 네오클라우드·서버주 충격 · 셧다운 모면 속 연준 매파 릴레이 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,131.24P(+1.32%)로 20일선(5,103P) 위 회복(이격도 100.6%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -9,550억(5일 누적 -61,696억 순매도 이탈 지속) · 환율 1,321.9원 · PBR 1.02배(RSI 46.3) | 📊 적정가(7,569P) 대비 32.2% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,131.24P(+1.32%)로 20일선(5,103P) 위 회복(이격도 100.6%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -9,626억(5일 누적 -61,772억 순매도 이탈 지속) · 환율 1,324.3원 · PBR 1.02배(RSI 46.3) | 📊 적정가(7,569P) 대비 32.2% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 20일선 안착 테스트 중 (1/3일 · 아직 하락장 연장선) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,171P) 돌파 전까지는 통합 권장 비중 【주식 25% : 현금 75%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -45.33
     },
     "dow": {
-      "price": 48993.88,
-      "change": -154.71,
-      "ratio": -0.31,
+      "price": 49044.32,
+      "change": 50.44,
+      "ratio": 0.1,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -10.5,
+      "dd52": -10.41,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -10.5
+      "ddAth": -10.41
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.63,
       "estCliDelta": -0.47,
-      "estDailyExport": 55.52,
-      "estExpGrowthPct": -0.18,
-      "nowcastFair": 7532.05,
-      "nowcastGapPct": -31.87,
+      "estDailyExport": 54.94,
+      "estExpGrowthPct": -1.22,
+      "nowcastFair": 7494.34,
+      "nowcastGapPct": -31.53,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -61,696억 / SOX +4.2%",
+          "value": "외인5일 -61,772억 / SOX +1.3%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-14 07:41",
+    "updatedAt": "2026-12-14 15:39",
     "external": {
-      "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"AI 투자자금 우려에 글로벌 증시 급락…코스피 · 삼성전자 모두 하락\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
-      "tone": "악재 우위",
-      "toneClass": "neg",
-      "toneScore": -20,
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"AI 투자자금 우려에 글로벌 증시 급락…코스피 · 삼성전자 모두 하락\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": -16,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 32,
-      "posCount": 17,
-      "negCount": 22,
-      "total": 58,
+      "themeCount": 36,
+      "posCount": 20,
+      "negCount": 21,
+      "total": 60,
       "headlines": [
         {
           "title": "AI 투자자금 우려에 글로벌 증시 급락…코스피 · 삼성전자 모두 하락",
@@ -653,36 +653,30 @@
           "score": -4
         },
         {
-          "title": "“증시 아예 박살나야”…금융위기 때도 없었던 연말 약세장 오나 [머니+]",
-          "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84TW5JRUhUaXZWa0poZWdNVDJTTXhaa3pvd3V1VnF1Uld5SUJBSkg1eDRhNl9MNUhfRDRTaEVhQklSU2NVZW9iLS03VjFCWVZQRUFMUDFmcVY5aVU?oc=5",
+          "title": "기준금리 인상에도 은행주 약세…\"경제성장에 대한 우려 과도\"(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YbE04QlVIb3pQWkh6ZGhLR042V2VXVTZzejRZOTNTc3l5TEJKS1FuWFRFUDBDVDNJX3dteEM5RFhTNTAzQldNNWFNbzdBZnpOc2w4RzFMUEQzOW4xaGRsTdIBYEFVX3lxTE5YbE04QlVIb3pQWkh6ZGhLR042V2VXVTZzejRZOTNTc3l5TEJKS1FuWFRFUDBDVDNJX3dteEM5RFhTNTAzQldNNWFNbzdBZnpOc2w4RzFMUEQzOW4xaGRsTQ?oc=5",
           "score": -4
         },
         {
-          "title": "산타랠리 멀어지는 월가…반등의 마지막 퍼즐은",
-          "source": "엠에스투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yZG1JZGJyTTlvS3lFSkZYdElmUmRqRjUwd0tKVzY4eG91QVpNUFQ0VHhYcE92OXlsOVNEM0NsVlJmZGRmQVhTQVdHNFdYblpBaVlIZ0l3ZFREcGZiOEZwMndiOGhfRXBwQkMtN2JYSlrSAXBBVV95cUxOcmRtSWRick05b0t5RUpGWHRJZlJkakY1MHdLSlc2OHhvdUFaTVBUNFR4WHBPdjl5bDlTRDNDbFZSZmRkZkFYU0FXRzRXWG5aQWlZSGdJd2RURHBmYjhGcDJ3YjhoX0VwcEJDLTdiWEpa?oc=5",
-          "score": 4
+          "title": "美 기준금리 두 차례 올렸는데 국채금리 하락...연준 ‘과잉 긴축’ 우려",
+          "source": "메트로신문",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wOEZVVlUtZTBZZmhHLTZ1N0pIbm82dkxUNGVFeGhhdVdrdGM0Z0cyNmdMNjhmX3ZCTlVQUnFsUHBBRHNqZUJuaFN3WFoxSlp4cUx3cXlkWC13VWhzdHpTaQ?oc=5",
+          "score": -4
         }
       ]
     },
     "internal": {
-      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 …\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피, 외국인 9600억 매도에도 1%대 반등…코스닥 3.71% 급등\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 50,
+      "toneScore": 31,
       "theme": "외국인·기관 수급",
-      "themeCount": 17,
-      "posCount": 30,
-      "negCount": 6,
+      "themeCount": 19,
+      "posCount": 22,
+      "negCount": 11,
       "total": 58,
       "headlines": [
-        {
-          "title": "[특징주] 삼성전자·SK하이닉스 동반 강세…美 반도체주 반등에 투심 회복",
-          "source": "브릿지경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BVzBQTE9mU21vRG5fUUhtc1dOQVhWYmwwZGlQUmRBYXJxaGVzbU0xZDRVVzItbmZrNFAyYklQVWttbE1fMnRMQW1Oc2tUalJKbGRjRDlsSlpZUQ?oc=5",
-          "score": 6
-        },
         {
           "title": "[마감시황] 코스피, 美 반도체주 반등에 5130선 회복…코스닥 3.71% 상승",
           "source": "브릿지경제",
@@ -690,22 +684,28 @@
           "score": 5
         },
         {
-          "title": "코스피, 외국인 1조원 가까운 순매도에도 저가매수세에 5130선 회복…코스닥 3%대 급등 [투자360]",
-          "source": "헤럴드경제",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxZFZtTnVhM2ljRkpGNnVDNGd3bmpIQWtXbUp1VU5iNlJpSHA2VVdTZVpoMW5YaU5KVlRiUmJOSGZURFdWOGFKLVNqRDhVN19SNlVIMU9vcw?oc=5",
-          "score": 5
-        },
-        {
-          "title": "삼성전자·SK하이닉스 동반 반등…美 기술주 강세에 매수세 유입",
-          "source": "산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IblBDcENEZ3VRbDFxOHROTkxoTW1ZdGlra29MOW5nU0FXZWZHbUMxNFhKbjViOWdXN1MwaFRKWTBqelluYXNHSlg0VzloMWtMNkJlbWhKVGxWOVdtODBmT01MamttTGRYWDItN3NrNzjSAXRBVV95cUxPVHg0eGItVmtucWo3LThzdW1SU1lRUkpmd0xHZ1NfUzRyR1RrZV9GakpaNFBYbWNUYWtCWllUZ2JyWDBxcndzakNaWk1LRjdXdDh2el9OcEJKUjlkV0NhVTdfM2RENnJlR3hQVUNQcnBReU4yaA?oc=5",
-          "score": 5
-        },
-        {
           "title": "코스피, 외국인 9600억 매도에도 1%대 반등…코스닥 3.71% 급등",
           "source": "이투데이",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xUDBXdnhvWkY3aGRzcHkwZFkwd0pNMWg2cE9fYlRpVk5GY2ZpcUo1LWNlaEdpSGozTU05TnEtWVk5RVFqWDBvUFVxeGJTZG1MUnpNYw?oc=5",
           "score": 4
+        },
+        {
+          "title": "삼성전자·SK하이닉스 반등…외국인 수급 회복이 관건",
+          "source": "팩트인뉴스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cnl0MmRiTzBvdWphYWhBdWQyaE9mckFBemZMX0lnLVltT05tdGFaVFJraElNcnJBWnNvZjBPWGtoeU5RU3NhSDNqNTVyTVQwcHZ0c0tYdTBEaktJT3V5cVZXb21jai1NT29nQVMxUlHSAXRBVV95cUxPOUVuRU5DOWdyVFpuZXpWRFQ5RDdSa1hUU0MxSEU4TE1YLXNFUTFidU9kVzZsV21VRUhvdlN2aGRsV2hxSkRqdkpmNHBxMV9CT3g5aVA0NGl4Nzk4SzBORUUzYXBDSFRDbW9RSXAzUVlHX180eg?oc=5",
+          "score": 4
+        },
+        {
+          "title": "삼성전자·SK하이닉스, 장 초반 동반 강세…美 반도체주 반등",
+          "source": "이코노뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16X3BOWnVxQ0pqRTlYQUFSYUl3dnVHMEc3eWJMaEVnNWRHQ29Pd1hZR0FDWEN2ZGpFaEI4Nkl0R1p0QW1lcFBmcEI2bzdfSGJ6UkZjMHFNN3pXNHB4TjZUUTViXzlXRldwSjNCY2ttYw?oc=5",
+          "score": 4
+        },
+        {
+          "title": "[마감시황] 코스피,저가 매수세에 1.32% 반등...코스닥 3.71% 상승",
+          "source": "한양경제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuOEVxREtxWG1HeHlYZHppVnlRR3lYTXJUdWVfR0s3SmVhZHNINzI5a2R2NjFFcmJ0bVRqOEZoU2tnNU8xUlNPckdDeGRzLVhoeTNMWUU3X0hXMUVvc2M3YTdyTjFxTkI5WnI2SlpmRUZEZw?oc=5",
+          "score": 3
         }
       ]
     }
@@ -13182,7 +13182,7 @@
         "high": 5192.72,
         "low": 5115.62,
         "close": 5131.24,
-        "volume": 175179
+        "volume": 185555
       }
     ],
     "ma20": [
@@ -16191,7 +16191,7 @@
       222814.7,
       223589.6,
       221878.05,
-      219572.2
+      220091.0
     ],
     "rsi14": [
       null,
@@ -17426,7 +17426,7 @@
         "high": 5682.55,
         "low": 5064.08,
         "close": 5131.24,
-        "volume": 2343757
+        "volume": 2354133
       }
     ],
     "ma5": [
@@ -17675,7 +17675,7 @@
       8913037.4,
       7520515.8,
       6418718.0,
-      4984960.2
+      4987035.4
     ],
     "rsi14": [
       null,
@@ -24206,12 +24206,12 @@
     {
       "date": "2026-12-14",
       "rawDate": "20261214",
-      "netBuy": -9550.0,
+      "netBuy": -9626.0,
       "ratio": 33.16,
       "foreignHoldingVal": 13952.3,
       "isEstimate": true,
-      "cum5": -61696.0,
-      "cum20": -54853.0
+      "cum5": -61772.0,
+      "cum20": -54929.0
     }
   ],
   "foreignMonthly": [
@@ -24498,21 +24498,21 @@
     {
       "date": "2026-12-14",
       "month": "2026-12",
-      "netBuy": -51035.0,
+      "netBuy": -51111.0,
       "ratio": 33.16,
       "foreignHoldingVal": 13952.3,
-      "cum3": -354643.0,
+      "cum3": -354719.0,
       "isEstimate": true
     }
   ],
   "latestForeign": {
     "date": "2026-12-14",
     "rawDate": "20261214",
-    "netBuy": -9550.0,
+    "netBuy": -9626.0,
     "ratio": 33.16,
     "foreignHoldingVal": 13952.3,
     "isEstimate": true,
-    "cum5": -61696.0,
-    "cum20": -54853.0
+    "cum5": -61772.0,
+    "cum20": -54929.0
   }
 }
