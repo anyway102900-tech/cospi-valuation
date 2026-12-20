@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 06:17:56",
+  "updatedAt": "2026-12-20 08:08:50",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-20 06:17",
+    "updatedAt": "2026-12-20 08:08",
     "external": {
-      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 기술주·사이버보안주 강세에 다우 600포인트 급등 마감\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"(주간증시전망)'산타랠리' 올까…관건은 반도체 반등\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
       "toneScore": 14,
       "theme": "AI·반도체 빅테크",
       "themeCount": 28,
-      "posCount": 17,
-      "negCount": 18,
-      "total": 57,
+      "posCount": 16,
+      "negCount": 16,
+      "total": 58,
       "headlines": [
         {
           "title": "뉴욕증시 급반등에 '산타랠리' 기대…코스피도 연말 상승장 열릴까",
@@ -647,42 +647,36 @@
           "score": 5
         },
         {
-          "title": "뉴욕증시, 기술주·사이버보안주 강세에 다우 600포인트 급등 마감",
-          "source": "Radio Seoul",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tSHRZVWtnTU01ZmEtSDdCYUoxY0RaMzRHLVQxZi1lREtpdHRJUEU3VEVveENWUkZIOHl1djlWVHhLa1lFcFhqN0FWUk1fYWtYYW9fdnIyZ3ZUQQ?oc=5",
-          "score": 5
-        },
-        {
           "title": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등",
           "source": "뉴스토마토",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT0tjOUhWM1pZUTUtdm92dEc3X00wOGtPaUF0OEQ3dVQ0YVVyVU42NWFQSUpIQTUwYlhiY09lUnhOOHZoYlZxQkJaSFB5Vi1RQ1NSZ2dKVm9BT3VtZG5MVw?oc=5",
           "score": 4
         },
         {
-          "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
-          "source": "에너지경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcWpoTk9LUUE1bkZnQVFwMEwtdVA3UlMteDI4WFEwS0J1SUVaLWt6Tm1oZzYxMURoTXZ3dUN1c1BJTTQ4emV3NkxFVC1lU3k0Zm8zRmNMbFBFak0?oc=5",
-          "score": 4
+          "title": "뉴욕증시 사흘째 상승…23일 밤 美 물가가 연말 랠리 가른다[다음주 주요 변수 미리보기]",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41bUxrNGIxRXVBMkdqUHk4bHJTVXdPb2s5QlR0dzFoNG9sdldGQ042WjBES1dscTg1ZUZEVEx5WXliblRfUlYwc0ppeVRvMV9BMnFLbF9lQU5lZw?oc=5",
+          "score": 3
+        },
+        {
+          "title": "[뉴욕증시-주간전망] 산타 랠리 기대 속 PCE 인플레 지표 주목",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ckZZWnl1QUZ6RmdXVHBSUGtELWpVa25VTHdvcUppNEFqaUVadTU5SGxlRTZWZjl5UDVJNUlXUTBkNTZnQzBNeXFlWWZYdkVIY2E1OE91cUVOMkHSAWBBVV95cUxNUVp1X3NuRVhYb2FzZVpLbEpfbHM0RVM5bUxPeVFuVUt6dkNEb2ZMeGdPUzMtUVpvdXNLN1N6dF84OWVHWVdvbzNvTmNsVjZvRDBfMllzMWtZcUJ5dmV5QzA?oc=5",
+          "score": 3
         }
       ]
     },
     "internal": {
-      "line": "🟡 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉스 회복할까\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
-      "tone": "호재·악재 혼조",
-      "toneClass": "mix",
-      "toneScore": 16,
+      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉스 회복할까\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "tone": "호재 우위",
+      "toneClass": "pos",
+      "toneScore": 22,
       "theme": "외국인·기관 수급",
       "themeCount": 15,
-      "posCount": 16,
-      "negCount": 11,
-      "total": 45,
+      "posCount": 18,
+      "negCount": 10,
+      "total": 43,
       "headlines": [
-        {
-          "title": "美 사흘째 상승인데 산타랠리 요원한 韓 증시…25일 휴장 앞두고 반등할까",
-          "source": "아주경제",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PdFNJUFpLR1cxVVhGXzd3TUYyM0YtNXFaTW40NWRvSUlXT1RYLTZLbURwdE5ZRE9Hd0oxeHIzd1g4ZTg2ZWd5Ti1BMDBZNHNjc0RrdUtKNVN5d9IBWEFVX3lxTE5TV2IyLXdUZTR4eDlGOXJwMFNXUDJEcU5yLVFUMTNrM1kxaS1DeThpQWc2MWN6R3ZYMF80eWRSR2tvVmxWd19GQlRmWnhwRnNJWFlaN0M4VC0?oc=5",
-          "score": 5
-        },
         {
           "title": "코스피가 미국 기술주 급락 여파로 3% 이상 하락하며 장을 마감했다. 23일 코스피는 전 거래일보다 161.42(3.31%) 하락한 4708.54에 장을 마감했다. 이날 서울 중구 하나은행 딜링룸에 코스피 지수가 표시돼 있다. 김민수기자 mskim@etnews.com",
           "source": "전자신문",
@@ -705,6 +699,12 @@
           "title": "[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉스 회복할까",
           "source": "톱스타뉴스",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nYVM1cU5CNnZncTlRdG9Ibmd6Rk9QVWFjLU90YVVTRlZjQ0E3WEY3cHhpV1l4alo4LU5hV3ZzTV9OVWNMRmZ5OGZFZ1A0UUJwTUx3bE9zUFJlMkU2VFo0MGxhaG5WQXduUTRGS1RpZm5Hdw?oc=5",
+          "score": 4
+        },
+        {
+          "title": "SK하이닉스 상한가 기록, 삼성전자 26% 이상 급등; 한국 증시, 정말 하락분을 회복했나?",
+          "source": "TradingKey",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdkVLLVpYT2huUW9ob0Q0UWJpRU5MbUl6Sy1Sa25HcDQwZVRuc3JqUm9PRERna3UwVFVLYU16YVNxTVJ5Uk53d2xMMUJUVkQ0ZTk1WEZDdzJTUjJROEFoaHJacXNGR1pRV25ocWxBU3hkUHkyRE1SdTVseXQyT2tnaG9xdG82N2pDSjRwSUVyVVF3emJtUU1vMkg5aVNEQlV4Q1hCenAwcG1EczBEbVBRYk1PUWJLeTR5OHYwVWVNWjNCR3R4Qmlja3pjQllhcmhWaXc?oc=5",
           "score": 4
         }
       ]
