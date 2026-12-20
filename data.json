@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19 06:11:36",
+  "updatedAt": "2026-12-20 06:17:56",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -12,7 +12,7 @@
     "per": 8.57,
     "pbr": 1.02,
     "div_yield": 1.24,
-    "yield_gap": 7.93,
+    "yield_gap": 7.9,
     "vkospi": 17.4,
     "vkospi_change": -2.99,
     "vkospi_peaked": true,
@@ -20,9 +20,9 @@
     "institution_flow": 4440,
     "personal_flow": -2451,
     "program_flow": 4641,
-    "spread": 0.03,
-    "treasury_3y": 3.739,
-    "treasury_1y": 3.713,
+    "spread": 0.04,
+    "treasury_3y": 3.766,
+    "treasury_1y": 3.722,
     "usdkrw": 1345.0,
     "usdkrw_change": 3.2,
     "usdkrw_ratio": 0.24,
@@ -38,15 +38,15 @@
     "sox_ratio": 0.14,
     "us10y": 4.98,
     "us10y_change": 0.01,
-    "treasury_10y": 3.93,
-    "spread_10y_1y": 0.22
+    "treasury_10y": 3.956,
+    "spread_10y_1y": 0.23
   },
   "valuation": {
     "per": 8.57,
     "pbr": 1.02,
     "divYield": 1.24,
     "earningsYield": 11.67,
-    "yieldGap": 7.93,
+    "yieldGap": 7.9,
     "baseMonth": "2026-10",
     "high52w": 9385.59,
     "low52w": 3997.05,
@@ -182,7 +182,7 @@
       "cli3mDiff": -0.5,
       "nsi20dAvg": 91.34,
       "nsiDiff": -2.63,
-      "spread10y1y": 0.22
+      "spread10y1y": 0.23
     },
     "presets": {
       "balanced": {
@@ -590,7 +590,7 @@
         {
           "id": "yield_curve",
           "name": "장단기 금리차(10Y-1Y)",
-          "value": "+0.22%p (확장기준 +0.40%p)",
+          "value": "+0.23%p (확장기준 +0.40%p)",
           "isUp": false,
           "tag": "→ 스프레드 얇음"
         },
@@ -622,90 +622,90 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-19 06:11",
+    "updatedAt": "2026-12-20 06:17",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
-      "tone": "호재 우위",
-      "toneClass": "pos",
-      "toneScore": 24,
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 기술주·사이버보안주 강세에 다우 600포인트 급등 마감\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": 14,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 32,
-      "posCount": 21,
-      "negCount": 15,
-      "total": 58,
+      "themeCount": 28,
+      "posCount": 17,
+      "negCount": 18,
+      "total": 57,
       "headlines": [
         {
-          "title": "미중 반도체 갈등 완화 기대…뉴욕증시 사흘 연속 상승",
-          "source": "서울경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByN09qTWs3dmQ4STlpSzNnTmpQVHFMLV9vWE1CTVVYeW1sODVqdmFIMWx3RWNXcVBlRzl6QTFTeU5KcHBuT1dfYlNKUEtBekNQdXJIY1ppX0ZlS2hRaW03QzNWQUI?oc=5",
+          "title": "뉴욕증시 급반등에 '산타랠리' 기대…코스피도 연말 상승장 열릴까",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15UWE4YlRBU3h6YVF4aVl3U2oyWlAtSHdYWWZxc2JSOW9BbG9GQWtKUERpYk9GbDJWQkFHQ3U3RkVlcWQ0UElzaVBGU3pNUzdtRGdFOTZNaGdfQl9yOHgwZTRlU21aTHY1aUpYbE5QYw?oc=5",
+          "score": 6
+        },
+        {
+          "title": "美 사흘째 상승인데 산타랠리 요원한 韓 증시…25일 휴장 앞두고 반등할까",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PdFNJUFpLR1cxVVhGXzd3TUYyM0YtNXFaTW40NWRvSUlXT1RYLTZLbURwdE5ZRE9Hd0oxeHIzd1g4ZTg2ZWd5Ti1BMDBZNHNjc0RrdUtKNVN5d9IBWEFVX3lxTE5TV2IyLXdUZTR4eDlGOXJwMFNXUDJEcU5yLVFUMTNrM1kxaS1DeThpQWc2MWN6R3ZYMF80eWRSR2tvVmxWd19GQlRmWnhwRnNJWFlaN0M4VC0?oc=5",
+          "score": 5
+        },
+        {
+          "title": "뉴욕증시, 기술주·사이버보안주 강세에 다우 600포인트 급등 마감",
+          "source": "Radio Seoul",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tSHRZVWtnTU01ZmEtSDdCYUoxY0RaMzRHLVQxZi1lREtpdHRJUEU3VEVveENWUkZIOHl1djlWVHhLa1lFcFhqN0FWUk1fYWtYYW9fdnIyZ3ZUQQ?oc=5",
+          "score": 5
+        },
+        {
+          "title": "(주간증시전망)'산타랠리' 올까…관건은 반도체 반등",
+          "source": "뉴스토마토",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LT0tjOUhWM1pZUTUtdm92dEc3X00wOGtPaUF0OEQ3dVQ0YVVyVU42NWFQSUpIQTUwYlhiY09lUnhOOHZoYlZxQkJaSFB5Vi1RQ1NSZ2dKVm9BT3VtZG5MVw?oc=5",
           "score": 4
         },
         {
-          "title": "뉴욕증시 사흘째 상승…나스닥 3거래일간 7.7% 급등",
-          "source": "코리아리포트",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UcnFVZS10dWVFYUdQZVVfNlpKQmlNaUlKSUJ1enRyTkRXVmF3MW1KZ19xSGVja21nOEp0eGZMYWVDT0xpTVF5eDhEbkJLajdyTExIcUR5SmxpNllPY1NBeEk5a3d1NGkzWDJiakVXWlY?oc=5",
-          "score": 4
-        },
-        {
-          "title": "뉴욕증시, 미중 반도체 갈등 완화 기대에 사흘째 상승...나스닥 1.92%↑",
-          "source": "M이코노미뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RYUNIclN1akpNdDVyblVPNHRrcktEbTVqdTZKRnZaVDFRakVqSHpFQkwyNDA0ZUpuSWd6VjA1eWRKd0prajdIUVJnSkhiVG9RY1d6MXJYX2JKQkd1bUxCRW1QMVprRmc?oc=5",
-          "score": 4
-        },
-        {
-          "title": "AI 반도체 훈풍에 뉴욕증시 이틀째 랠리… 나스닥 4.14%↑",
-          "source": "네이버페이 머니스토리",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lRXJsLWFOQ2VTRDFkbS0wMXdKV2tMemlrNW1hTTQtWUFKOXNyNEpjSlkxUVlaVzZjU0lmYXBCWURiUmE4dDRadTF0amZ0U1lWeHc?oc=5",
-          "score": 4
-        },
-        {
-          "title": "미중 반도체 갈등 완화에 뉴욕증시 상승, 앤트로픽 사상 첫 2조달러 돌파",
-          "source": "이코노미스트",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9WeEZwRjlmeVd0TlNwQmJIaVBtZ0pTNVRBQmJZdjdSbXU1VEY1VTJZeHl4TWk4M3pSYWdjRGNqa0hyaXp3c2JPYWd4ejhjcl9LQ0VxMWo3ckVXSkV6NV9tZ3RR?oc=5",
+          "title": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
+          "source": "에너지경제신문",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EcWpoTk9LUUE1bkZnQVFwMEwtdVA3UlMteDI4WFEwS0J1SUVaLWt6Tm1oZzYxMURoTXZ3dUN1c1BJTTQ4emV3NkxFVC1lU3k0Zm8zRmNMbFBFak0?oc=5",
           "score": 4
         }
       ]
     },
     "internal": {
-      "line": "🔴 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"외인 11거래일째 ‘팔자’…코스피, 5200선 터치 후 하락 마감\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
-      "tone": "악재 우위",
-      "toneClass": "neg",
-      "toneScore": -36,
+      "line": "🟡 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉스 회복할까\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": 16,
       "theme": "외국인·기관 수급",
-      "themeCount": 18,
-      "posCount": 8,
-      "negCount": 23,
-      "total": 43,
+      "themeCount": 15,
+      "posCount": 16,
+      "negCount": 11,
+      "total": 45,
       "headlines": [
         {
-          "title": "[마감] 코스피, 마이크론 시간외 급락에 0.06% 약보합…5150선 마감 By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQU3R4dURVek1XaHhlY1dwcF9aUHQxWVhWQ1c2MnlZQmFOb2FLcllOdTRiVGZfRHliWDZZa1BfcURjTjhSci1EVHMxMnRjOXNlQVVhcmJ1YzAzVjZzNjhxNGFpSTZHOUJjbXJHejhCMXA?oc=5",
-          "score": -3
+          "title": "美 사흘째 상승인데 산타랠리 요원한 韓 증시…25일 휴장 앞두고 반등할까",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9PdFNJUFpLR1cxVVhGXzd3TUYyM0YtNXFaTW40NWRvSUlXT1RYLTZLbURwdE5ZRE9Hd0oxeHIzd1g4ZTg2ZWd5Ti1BMDBZNHNjc0RrdUtKNVN5d9IBWEFVX3lxTE5TV2IyLXdUZTR4eDlGOXJwMFNXUDJEcU5yLVFUMTNrM1kxaS1DeThpQWc2MWN6R3ZYMF80eWRSR2tvVmxWd19GQlRmWnhwRnNJWFlaN0M4VC0?oc=5",
+          "score": 5
         },
         {
-          "title": "외인 11거래일째 ‘팔자’…코스피, 5200선 터치 후 하락 마감",
-          "source": "강원도민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YbVVtUXpxQmxXSi1UUU5hTlUzT1BqTTFfT0RxMXktU3RzcjU5VFJZTWRyaWJ2NVpuSkNSVmtkOUplaE5scnpKS3JiYnI3bFB0S01SdGdFblRNZDV3Y1VvNHdudTFRb2M?oc=5",
-          "score": -3
+          "title": "코스피가 미국 기술주 급락 여파로 3% 이상 하락하며 장을 마감했다. 23일 코스피는 전 거래일보다 161.42(3.31%) 하락한 4708.54에 장을 마감했다. 이날 서울 중구 하나은행 딜링룸에 코스피 지수가 표시돼 있다. 김민수기자 mskim@etnews.com",
+          "source": "전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiwA1BVV95cUxOcGNzTmV2U25BcEVHZG5ZakZIQ0NlVGR6RXNsSzVHY3pXR1NYdGJSbEdidndJRGZjU3NEYWdEempXa243REk4dmh4a2NCOTJ0RnpwNVBEQnJrd2RlbVhqTlhyamI3c1JpZWl4c24xaHpzcDBEeDY0elBwSk1uSlhsQ3ZDc2liWHBTZEdoTGZCVlFzNTNYMG9kMUozemJMa3JUOG5xeEE0ME9XUUxhZHFTRVVlTGpfWFNGaER1bW9hcmlNOUZKRGlHMzd5QlEwMzM3ZWhYaWw3NHRfVmNVaGg3aVBQNFpvVXlmQ1dhOVVXREJzYjVGV0NOTkVGaWtvZEFUcmVFUjZSVW9QdHltZzlkQzRVa3BxUEZuei1CZDNIQ0NJRHhEYVpNcmpnclEzMVptZkVDbTRGdjNuVDhlWkJ4WHE0aVZRVk9WVkEza0U3REw4VVljRmwwTHdaVU1LbmNmenpLb2pNMnFlbk9Dekl2T184akxEY2Q3ZjhsSUZOcXBkZG52VnYwWDRKNk1UY0Y5azNQRldrZnVDVnhOV1V5UkZ4TExWUGJWUDJUbG90ajc3TE1nRlhkYldjeHRFMl9yTWU0al9HV0taM1FQZVJlMnk5ZWF2XzJZWEd5RDBRWjgxc1A4cXhVYUh4clBjR0xhazBENVFScFZEcHRLLXN5bmZibVotUWF3cTFBNHN0eDdKY1pidjJiYVI2UkRIN2ZTYmZRbGV2ZFFWU2N5aXNVSHZZMVo3dFU5a3FqVkU1MzJhSS1yY1l3SkpKemdsQUl3NHdiUWl1VEEwV3FzMEJlZGFYZFlRa01zTFg2cng4ZnZCczRlVW01clFlMWd2VDM1NnhLMmJZMUdxbExtVXNWWE1MN3VWWUJhWkZEY0FLNjFsYmNZMnp4X1llWEx5UTgwbEphdEk3VUE2dlJtcTZLSEVFN2trcGp2OHdEbzlhc3U3R2NyUUIwUnQ0ZnBDZ2Y3ZUNLLW1WaTJJbHVjLU0tdHZIZC1XaHlPd21VcENvcmRUOFA0bEc3eTJYRVpzNnRKNUdWa0dITUFiVUJYbTVyN2RHLXhPUG9IVzF6LTFSSG16MnMyRlV1d3d3cVNhUlhFT2k3ZXhMcmJ4X3RmREExMnlQZ3VPbHNmTWJiTmhMa0gxbFVqUGJEWGdSWlBNSnVhYU1JSFM4UDY1bXhMV2RUMWgzU0VnRUNGVzRSQUtuandzMWJHMmoxbzc0S1NTMmFLa3N1QTR3b3Z0eVdxVms4Sl8xX2k3X2l1ODE3dHM2Um1yOXhPZGkySU1WSWpYMlFoeDZ4bkxPSldwVndGLU1JYUpsNjlIR0JDaHMxQklCTjlteXMyRVhiTXZkUkx3THNacGg0UUtMZGxOOEhWX013Ym16XzZIWjFKQnJoeVhoeExXMTMtX3h5OWxVaVVHNE10YlpKOWZRcS1JNDhXa3QwenF4RlpscjNpTllBQnFHT2JrWW5LNEJnZW96d05ud0hybXBUX0JuSndoYW5rWHdBWnBtTWRMdy1rT2QtbVhNRmRJbDB6anlSOEdNODlEZnRqMHlJOEE4dlJrclJCbGR3TEV2WG5EM19rZHJfUnVtNnB5QmhULWlUN0tRVXduTlRQNlkwVEVpM2x1ZUhRVkRuRVV5YWlrTHRpbmh6MWM5U3dMangtTzdYbXlQaDRJOFNIYWtib3p3dU40SXRoeEt1emd2YmxQSWVoLVF2bjd1MWJhMFp2WkF1R3VZUnRkOEJ6NmdlUWQtRE9yZEVsa0tSSXQxS25XNmV1R05UQWJHV0s5bmdZNlRNMTNJUzlxNDJaSUJtWGZ1VHgzYkJKMnM1ZUliZEc0eEZFekVvc3J5RDJ2TmpIa2xtNjQycFI5MTdleUR6NS1rTHZFWU9uVU8yVnJ3NzNMTUVrUklsZnFwQlFZdF9PbkpwTk1reS1kdDlFQjMwXzlTbjYxNFZXSjh1STVKMFdNaXpZdmhZeHVtY25RaEZpckpULXNEU3lVLVVoaURpQzRRSHpkcmtJbDVRTG5tWjFXS0dRd2E2X1ZuTjF2cFhheExpNERzQ3RzeDBpNjlydzVQa2lMaU5GUTlzQzJLSGYzRDRZX3l2WTZmY1paczNnZVBDTmc2U0FmcWp5OHdkSm5sdHpfWHFld1dfOUNVdVRaV3cyQ2s1Uy1UblRxWVp4V2xtX0Z6Mkw0MlBVYi1ZUS1HaC1vRjV6OEdIeGZDV3JoTmhRVEp4M2cyV3pFTDcxQjNWN1R3cFhWLVBiR3hVM3lGbFhKQmVtaDc5YmV0dmxOaDRuUDh6N0xmS0w?oc=5",
+          "score": -4
         },
         {
-          "title": "코스피, 외국인 11거래일째 순매도에 소폭 하락…5151 마감",
-          "source": "코리아리포트",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vaGNDSFRma0JhU0JVNXA4LTBON01LUUhqS0lPU1dFcTA3NkZ4aVVFOHZBMnVKQVpWZmN0cllNWE9lQ0ZfaG5jc2FfUHpOc2EyRUxiQ2RPVzFVWU43WlZxcGNnaVBlLWVSalZlcDFoakI?oc=5",
-          "score": -3
+          "title": "美 기술주 반등에도 코스피 제자리걸음…산타랠리 불투명",
+          "source": "애드뉴스인천",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43VFdLWlZsNk9NNVBTZWlrSVJ0NEszUmJSWUR3YktUb0haQ0tnaXI5WlBJaE1BTlFXOVJxb3hGeVl4aFFJUjg5Tm1PSHA2SG42dVUtckJoc2lfZjdHOXFqdTNIdmYxYWZ5dUZZ?oc=5",
+          "score": 4
         },
         {
-          "title": "나스닥 일주일 새 5.5% 급등했는데…삼성전자·SK하이닉스 3.4조원 팔아치운 외국인",
-          "source": "녹색경제신문",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XZGd3ODNJVUY3NWY1NXhaNlhfYi1qZzVTT2lGSWZUclFJTlI2VTlaSElnLWc5cWduLVNtOElORDFyVFBQRTh5bG9TV3NKbkMyTjdWYXQxbTcxMmlKX25LT3prZ3pleE9M?oc=5",
-          "score": 3
+          "title": "나스닥 올랐는데 마이크론 6% 급락…삼성전자·SK하이닉스, 월요일 증시 긴장",
+          "source": "데일리25",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Zd0JORFRacmdhcmtfM0FkX3MzeU9kQ3JVWm04Zk9mLWRxaTh6T0JYYnZNeWhSYXpJaGR6MU1qdWEzaXlOd3VPVkFiVTlla19WbWdZRDZCM2x3ZnRmVUE1MjdxM0VzaW1aWTVETzZR?oc=5",
+          "score": -4
         },
         {
-          "title": "‘2009년 이후 무려 17년 만’ 외국인 계속 주식 팔더니…삼성전자 보유율 ‘45.61%’ 급락 [투자360]",
-          "source": "헤럴드경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XNlJwWkphNGsxQUl6R0MtSXNTWHNnNE1xWGxaVFA4VzhrMWR4V1RBOElINHFOU0VoSnFfdmhuckQ5VVV2TXlpcHJsaVBvSi1vcUhOcmZR?oc=5",
-          "score": -3
+          "title": "[국내증시 전망] 외국인 12조원 팔고도 코스피 반등…삼성전자·SK하이닉스 회복할까",
+          "source": "톱스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nYVM1cU5CNnZncTlRdG9Ibmd6Rk9QVWFjLU90YVVTRlZjQ0E3WEY3cHhpV1l4alo4LU5hV3ZzTV9OVWNMRmZ5OGZFZ1A0UUJwTUx3bE9zUFJlMkU2VFo0MGxhaG5WQXduUTRGS1RpZm5Hdw?oc=5",
+          "score": 4
         }
       ]
     }
