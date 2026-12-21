@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 13:51:47",
+  "updatedAt": "2026-12-21 17:10:04",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -13,8 +13,8 @@
     "pbr": 1.05,
     "div_yield": 1.2,
     "yield_gap": 7.61,
-    "vkospi": 17.3,
-    "vkospi_change": -0.05,
+    "vkospi": 17.7,
+    "vkospi_change": 0.35,
     "vkospi_peaked": true,
     "foreign_flow": -4757,
     "institution_flow": 13015,
@@ -27,16 +27,16 @@
     "usdkrw_change": -10.1,
     "usdkrw_ratio": -0.75,
     "usdkrw_ma5": 1343.84,
-    "dxy": 106.2,
-    "dxy_change": -0.09,
+    "dxy": 106.21,
+    "dxy_change": -0.08,
     "dxy_ratio": -0.08,
-    "nasdaq": 24888.18,
-    "nasdaq_change": 468.0,
-    "nasdaq_ratio": 1.92,
-    "sox": 10194.41,
-    "sox_change": 14.38,
-    "sox_ratio": 0.14,
-    "us10y": 5.0,
+    "nasdaq": 24914.94,
+    "nasdaq_change": 26.76,
+    "nasdaq_ratio": 0.11,
+    "sox": 9976.92,
+    "sox_change": -217.49,
+    "sox_ratio": -2.13,
+    "us10y": 5.01,
     "us10y_change": 0.03,
     "treasury_10y": 3.929,
     "spread_10y_1y": 0.21
@@ -56,9 +56,9 @@
     "programNetBuy": 496
   },
   "buyStrategy": {
-    "totalScore": 60,
-    "passCount": 3,
-    "partialCount": 0,
+    "totalScore": 52,
+    "passCount": 2,
+    "partialCount": 1,
     "verdict": "🟡 20일선 안착 · 선행지표 전환 대기 (1차 정찰 35%)",
     "verdictColor": "orange",
     "stockWeight": 35,
@@ -115,11 +115,11 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,334.9원 / SOX +0.14%",
-        "status": "pass",
-        "badge": "✅ 대외 안정",
-        "score": 20,
-        "desc": "환율(1,334.9원 ≤ 5일선 1,343.8원) 하향 안정 및 미 반도체(+0.14%)·변동성 진정"
+        "current": "환율 1,334.9원 / SOX -2.13%",
+        "status": "partial",
+        "badge": "⏳ 진정 진행중",
+        "score": 12,
+        "desc": "환율(1,334.9원) 진정세이나 VIX(17.7)·미 반도체(-2.13%) 추가 안정 확인 필요"
       }
     ]
   },
@@ -142,15 +142,15 @@
       "ddAth": -43.63
     },
     "dow": {
-      "price": 49574.63,
-      "change": 600.84,
-      "ratio": 1.23,
+      "price": 49693.79,
+      "change": 119.16,
+      "ratio": 0.24,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -9.44,
+      "dd52": -9.23,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -9.44
+      "ddAth": -9.23
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.3,
       "estCliDelta": -0.4,
-      "estDailyExport": 51.18,
-      "estExpGrowthPct": -1.1,
-      "nowcastFair": 7033.24,
-      "nowcastGapPct": -24.78,
+      "estDailyExport": 50.77,
+      "estExpGrowthPct": -1.89,
+      "nowcastFair": 7008.47,
+      "nowcastGapPct": -24.52,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -49,128억 / SOX +0.1%",
+          "value": "외인5일 -49,128억 / SOX -2.1%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-21 13:51",
+    "updatedAt": "2026-12-21 17:10",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산타 랠리' 기대\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 …\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 46,
+      "toneScore": 39,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 27,
-      "posCount": 22,
-      "negCount": 11,
-      "total": 60,
+      "themeCount": 26,
+      "posCount": 21,
+      "negCount": 10,
+      "total": 59,
       "headlines": [
         {
           "title": "코스피, 뉴욕증시 훈풍·수출 호조에 5290 마감…현대차 15% 급등",
@@ -641,16 +641,10 @@
           "score": 7
         },
         {
-          "title": "[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산타 랠리' 기대",
+          "title": "[AI MY 뉴스] 뉴욕증시 반도체주 프리뷰...엔비디아 2% 상승·대중 수출 규제 강화에도 연말 랠리 기대",
           "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sZnNsYk41RnphMnhudVB5aVVwUGpVUWpTZE03TGNmcVZzVzhwdUxWRzVaclRVQ0xMVVN3dl9JaldJYTJEQ0tLOGMxSTZCVkZWTENzYkEycDlHZC1j?oc=5",
-          "score": 6
-        },
-        {
-          "title": "[1221마감체크] 코스피, 美 증시 훈풍·역대 최대 수출에 2.72% 급등... 5290선 마감",
-          "source": "인포스탁데일리",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DSlh5TXRvTUxhT0liUlNjUFVUSWhPMWhUT0VvQzBDbko4UVQtd0hOSnlKNWNXOGpvWUlzaFRmZzMxem1nWTVKbEU2Tmd1MDJWUE5iSGduQTBtdVNyMzZUOUtvOFpTSzRlR0VKLVpKU2VhekJYbFE?oc=5",
-          "score": 5
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TOUd4djI4RGdVR3ZEVFlPRjhFMG1EQ3Azelg3UUxIZFRJNmtjVm5GVVpzM1hCcTRZRm1kclZSRGZHM2dBcTJOQUxMVUY3YWJnN2didFFDd21qWkhL?oc=5",
+          "score": 4
         },
         {
           "title": "주말 뉴욕증시 일제히 상승...코스피 반등 기대감",
@@ -659,9 +653,15 @@
           "score": 4
         },
         {
-          "title": "[뉴스프레소] 뉴욕증시 사흘째 상승, 산타랠리 이제부터 시작이다?",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Cb20yUVpmaU9qOWswOTNVVE1lSWdEdGhVcGhTRzZEdWVJWHJDUnhHUWV6ZDZsbHZuUkRZWlpRV2tfQ2dlVUUwUkk1X28wdVQyVlhuUTJGdC16VTM3b2RvdUtVTVMzS2k40gFuQVVfeXFMTkJKYm9UUXU0cVlXMEJuUzk4eFRSUTY3NFByWXBiYXRyMnBaWmlId240bjZjZE5ZMFZNWE51V3ltQ1ozOXFNV1pqV0k1eVJQUEtLWGhfaFlXd2Y0Snl5UDNBNTg1Z19WSV9RWTV1V3c?oc=5",
+          "title": "뉴욕증시, 기술주 강세에 상승 출발…나스닥 0.73%↑",
+          "source": "Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVh1QndsS0EtYTlqYzYyTmpwTy1pQ3FILXRLaDdwSUVyVTBfZnFoRGJPNjFoa1Jnb3pWWTVjQS1nSXFmNXBlcjJzOHozSk1FRUZJYkRKSW10YTBwamZOT1ptbUpuTnRCS2NRZHV5ZlRrNm1Jand2ckh0aUM2dWlDZ25MU1VjcEdRWDVhSERJOWtQcUxucUotOHN2ZTV2UdIBsgFBVV95cUxNb0w5bGNlZFJVUE1wX3hxTFo0Q1l6NHBkcmxSdmx5TWxRaENiNE9iLUhPWlFXRzI2ekxOcnNJdF8yVDQxQS1UVTZfeWVGU3ZmazB5MWd3S3FsTzBJbDY0dm02VXpvWkVVZ0N2SVpsX0tnUDRUMDIyUnItNEMzQXpja3hFOTNuc0I4cTN0NGZJM05aUEphQmpoNzdmdDF1cnhmc2dUSjZvYU5rWk90enh3LS1B?oc=5",
+          "score": 3
+        },
+        {
+          "title": "뉴욕증시, 기술주 강세에 상승 출발",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vdm1wN0RXZWhKa1A3Qnl1LVFkN2dTcW05RGJidFBHZTJCOHRDYTZSb082cXl3ejF0cy1aNkVTOXhhcnRKZnh6RGxvdklSNlJkZm1sVFBnSlJTUlnSAWBBVV95cUxPb3pqN3Bia2VqY1VlaloxOWlhOGMtQXdQMmFiQ3B2WDBsT3dLRjc0aF9LSGFtSWJjb19QRjA3UDRpOXVrb3hMMXc3cVFFSjd5T2JPaWJiXzhtQndsTmhTY3c?oc=5",
           "score": 3
         }
       ]
@@ -670,23 +670,29 @@
       "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[마감시황] 코스피, 기관 1.3조원 '사자'에 2.72% 상승…5290선 회복\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 59,
+      "toneScore": 61,
       "theme": "외국인·기관 수급",
       "themeCount": 18,
-      "posCount": 28,
+      "posCount": 30,
       "negCount": 6,
-      "total": 49,
+      "total": 50,
       "headlines": [
         {
-          "title": "[마감시황] 코스피, 기관 1.3조원 '사자'에 2.72% 상승…5290선 회복",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iUXQ0OC05Z0d3UFVWa2JvY0U2RWhVVTNPemI2T0RoWHhOMjBBQVBOaWVheWRuTW5hRFQxMHZLRW1paFdURWVLb004YWs0WWZoWGtSZVVibmZ4LTJC?oc=5",
-          "score": 5
+          "title": "코스피, 뉴욕증시 훈풍·수출 호조에 5290 마감…현대차 15% 급등",
+          "source": "더나은미래",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOWtBRjJkMkFNcWktZFEyaW5CWHBGbXlnQ2tVMi1OTWxSOXVmckVWeFlHNkVnWGswUlQydGkzMFlCQVFsNG1DR0loaUdsUDU0ZUE?oc=5",
+          "score": 7
         },
         {
           "title": "[1221마감체크] 코스피, 美 증시 훈풍·역대 최대 수출에 2.72% 급등... 5290선 마감 By 인포스탁데일리",
           "source": "Investing.com 한국어",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56b3pVUElrOHdlQ1U5TDEzVlNvbEFwZ1N3dUdNeWRXZy1CY3puTFJZOFc5ZFJxdVNSZGstSXB0WW1venJ1bmFzcFpZWTE2eEtiblB0YnFWUzZaQ0J0bk1SaWZiT3plT0lycTNMUjhBYWY?oc=5",
+          "score": 5
+        },
+        {
+          "title": "[마감시황] 코스피, 기관 1.3조원 '사자'에 2.72% 상승…5290선 회복",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iUXQ0OC05Z0d3UFVWa2JvY0U2RWhVVTNPemI2T0RoWHhOMjBBQVBOaWVheWRuTW5hRFQxMHZLRW1paFdURWVLb004YWs0WWZoWGtSZVVibmZ4LTJC?oc=5",
           "score": 5
         },
         {
@@ -700,12 +706,6 @@
           "source": "글로벌경제신문",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iZlU2dV94ZEFpZUJLRE1ra0NuZ1JpbjFnSkRSUEVNaWFSanU1Y2dKNkIyRWhyanVxV3JyQ3U5elFDMUl1MmtKY2hhZlhxb3NHYnlqdkdjbTg5dDN4dTFwZ3N2Vi1paUFINzdRUNIBcEFVX3lxTE9TS3BJZVlHNlVtRXFpM0hCX2RjT0J5YUlYWElGdDlubGVPZnRqX1Y1RXVCbEREV1lNM1dMbXl1VThoQmhDenNBQnJkd2p3QnJIa01xUVNBVnFrVEVWYmJoTTNzemJ2MFVOVzlYX0tPNEI?oc=5",
           "score": 5
-        },
-        {
-          "title": "삼성전자, 내년 HBM 출하량 '1위' 전망에 4% 급등‥코스피 2%대 상승 마감",
-          "source": "MBC 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3MVhCQnpZd05KZHRpcWM4SzZ0Y2prSEhzN1hKRmxFOC14VkVSMVpGV1pOQlNwd2FvRm4td3JoM0RwOEpzY2l3b0dfNjRkaXUySFVvM2V2X0pEYzJZeG5mTk9ZVlNoVTU4UzlYcGJuallRV1NKRUHSAXZBVV95cUxQZFFuTHVCdUd4bnVCeGhYUmd3b01nQkVpUUV5Y1VhWUdIRFlfWWhoTUxyZ1VVN1g4U2NjLXNiWVBsSDRwemdPUU9RcHl6WnNobHRCblY2Rm9CakpzbldwSktyRmFHWWdyRE04SWNVVEt1QUR1STJR?oc=5",
-          "score": 4
         }
       ]
     }
