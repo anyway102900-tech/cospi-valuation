@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 07:36:15",
+  "updatedAt": "2026-12-24 07:41:06",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -17,8 +17,8 @@
     "vkospi_change": -1.67,
     "vkospi_peaked": true,
     "foreign_flow": -4096,
-    "institution_flow": 15422,
-    "personal_flow": -11786,
+    "institution_flow": 15420,
+    "personal_flow": -11780,
     "program_flow": 2962,
     "spread": -0.0,
     "treasury_3y": 3.704,
@@ -27,9 +27,9 @@
     "usdkrw_change": -2.5,
     "usdkrw_ratio": -0.19,
     "usdkrw_ma5": 1338.7,
-    "dxy": 106.23,
-    "dxy_change": -0.14,
-    "dxy_ratio": -0.13,
+    "dxy": 106.24,
+    "dxy_change": -0.13,
+    "dxy_ratio": -0.12,
     "nasdaq": 25028.96,
     "nasdaq_change": 282.98,
     "nasdaq_ratio": 1.14,
@@ -38,7 +38,8 @@
     "sox_ratio": 1.75,
     "us10y": 5.03,
     "us10y_change": 0.02,
-    "spread_10y_1y": 0.25
+    "treasury_10y": 3.878,
+    "spread_10y_1y": 0.17
   },
   "valuation": {
     "per": 8.68,
@@ -214,15 +215,15 @@
     },
     "windows": {
       "10y": {
-        "compositeFair": 7087.58,
-        "compositeGapPct": -25.96,
+        "compositeFair": 7087.56,
+        "compositeGapPct": -25.98,
         "zScore": -1.91,
         "percentile": 0.0,
         "models": {
           "export": {
             "name": "일평균 수출 모델",
             "fair": 7585.66,
-            "gapPct": -30.83,
+            "gapPct": -30.84,
             "corr": 0.864,
             "r2": 0.746,
             "inputLabel": "일평균 51.75억$ (2026.10)",
@@ -234,7 +235,7 @@
           "gdpM2": {
             "name": "명목 GDP · M2 모델",
             "fair": 6748.99,
-            "gapPct": -22.25,
+            "gapPct": -22.26,
             "r2": 0.796,
             "inputLabel": "GDP 867조 · M2 4,288조",
             "coef": {
@@ -245,15 +246,15 @@
           },
           "hpFilter": {
             "name": "HP 필터 추세 모델",
-            "fair": 6438.23,
-            "gapPct": -18.5,
+            "fair": 6438.12,
+            "gapPct": -18.51,
             "inputLabel": "장기 추세선 (가중치 상한 20%)",
             "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
           },
           "cli": {
             "name": "경기선행지수 모델",
             "fair": 7828.04,
-            "gapPct": -32.97,
+            "gapPct": -32.98,
             "corr": 0.653,
             "r2": 0.427,
             "inputLabel": "순환변동치 103.7 (전월비 -0.4p)",
@@ -266,15 +267,15 @@
         }
       },
       "full": {
-        "compositeFair": 6764.88,
-        "compositeGapPct": -22.43,
+        "compositeFair": 6764.85,
+        "compositeGapPct": -22.45,
         "zScore": -1.8,
         "percentile": 0.4,
         "models": {
           "export": {
             "name": "일평균 수출 모델",
             "fair": 6777.86,
-            "gapPct": -22.58,
+            "gapPct": -22.59,
             "corr": 0.889,
             "r2": 0.79,
             "inputLabel": "일평균 51.75억$ (2026.10)",
@@ -286,7 +287,7 @@
           "gdpM2": {
             "name": "명목 GDP · M2 모델",
             "fair": 6752.19,
-            "gapPct": -22.29,
+            "gapPct": -22.3,
             "r2": 0.876,
             "inputLabel": "GDP 867조 · M2 4,288조",
             "coef": {
@@ -297,15 +298,15 @@
           },
           "hpFilter": {
             "name": "HP 필터 추세 모델",
-            "fair": 6438.23,
-            "gapPct": -18.5,
+            "fair": 6438.12,
+            "gapPct": -18.51,
             "inputLabel": "장기 추세선 (가중치 상한 20%)",
             "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
           },
           "cli": {
             "name": "경기선행지수 모델",
             "fair": 7417.13,
-            "gapPct": -29.25,
+            "gapPct": -29.27,
             "corr": 0.658,
             "r2": 0.432,
             "inputLabel": "순환변동치 103.7 (전월비 -0.4p)",
@@ -323,8 +324,8 @@
       "estCliDelta": -0.41,
       "estDailyExport": 51.48,
       "estExpGrowthPct": -0.53,
-      "nowcastFair": 7047.54,
-      "nowcastGapPct": -25.54,
+      "nowcastFair": 7047.52,
+      "nowcastGapPct": -25.56,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -350,7 +351,7 @@
       {
         "ym": "2023-12",
         "actual": 2655.3,
-        "fair": 2770.8,
+        "fair": 2770.9,
         "cli": 99.3
       },
       {
@@ -530,7 +531,7 @@
       {
         "ym": "2026-06",
         "actual": 8476.5,
-        "fair": 6016.4,
+        "fair": 6016.3,
         "cli": 103.8
       },
       {
@@ -554,7 +555,7 @@
       {
         "ym": "2026-10",
         "actual": 5730.7,
-        "fair": 7009.1,
+        "fair": 7009.0,
         "cli": 103.7
       }
     ],
@@ -589,7 +590,7 @@
         {
           "id": "yield_curve",
           "name": "장단기 금리차(10Y-1Y)",
-          "value": "+0.25%p (확장기준 +0.40%p)",
+          "value": "+0.17%p (확장기준 +0.40%p)",
           "isUp": false,
           "tag": "→ 스프레드 얇음"
         },
@@ -621,12 +622,12 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-24 07:36",
+    "updatedAt": "2026-12-24 07:41",
     "external": {
       "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시 AI 기술주 강세에 하루 만에 반등…3대 지수 모두 상승\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 65,
+      "toneScore": 66,
       "theme": "AI·반도체 빅테크",
       "themeCount": 28,
       "posCount": 31,
@@ -666,22 +667,16 @@
       ]
     },
     "internal": {
-      "line": "🟡 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피, 기관 1.8조 ‘사자’에 5240선 강보합 마감⋯코스닥은 반락\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
-      "tone": "호재·악재 혼조",
-      "toneClass": "mix",
-      "toneScore": 16,
+      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"'낯선 사람들의 불친절'에 휘둘린 증시…외국인 순매수·코스피 동조화 역대 최고\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "tone": "호재 우위",
+      "toneClass": "pos",
+      "toneScore": 30,
       "theme": "외국인·기관 수급",
       "themeCount": 17,
-      "posCount": 20,
-      "negCount": 12,
-      "total": 58,
+      "posCount": 16,
+      "negCount": 7,
+      "total": 43,
       "headlines": [
-        {
-          "title": "소비자심리지수, 주가조정 등에 석 달째 하락…집값 전망은 12p 급락",
-          "source": "KB Think",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PbUw0S0ZIc09iQlBOMkkwNzh6YXRGWnNPVjVQRFNBSnltZG9JR2FkUEVkNnQzYWJoVlJmcG5NaFE5TkFIU0tfZ1dTNHN6bDY1US1jeXV1dlhBLUFGU1I3elJzWGpBTnBIRWx5bkJUbnZ1UQ?oc=5",
-          "score": -4
-        },
         {
           "title": "[마감 시황] 코스피, 상승 마감…현대차 강세",
           "source": "필드뉴스",
@@ -689,10 +684,10 @@
           "score": 3
         },
         {
-          "title": "소비심리 석 달째 하락…증시 조정에 집값 기대도 급락",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbWt6Zk9maEJPNTdraFZPMGl3U29qYS1sSWt5UjZCRkZ6UDR2NlVNNWV4dWVFVVY2eC12Q0dBRDNSalZRY1pBbzlaSmMtUjNIUWNpREpVVGlRLXNzZk84NjVnTVZFaW9s?oc=5",
-          "score": -3
+          "title": "'낯선 사람들의 불친절'에 휘둘린 증시…외국인 순매수·코스피 동조화 역대 최고",
+          "source": "한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
+          "score": 3
         },
         {
           "title": "삼성전자·SK하이닉스, 美 증시 훈풍에 프리마켓서 동반 상승",
@@ -704,6 +699,12 @@
           "title": "코스피, 기관 1.8조 ‘사자’에 5240선 강보합 마감⋯코스닥은 반락",
           "source": "이투데이",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5aVlXRDlkTm5kb2NkX2tsUVJUa2lxTjZTQ1RwMC0tVE5UWXRvOTkxVm04ZEp2ZG10cldCb29PbDVLb0FlMGZTTmwxS2xPUmVjQmhVTQ?oc=5",
+          "score": 2
+        },
+        {
+          "title": "[마감시황] 코스피, 미·중 무역갈등 완화에 5240선 상승 마감…코스닥은 하락",
+          "source": "브릿지경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYa1FaV0dubWV1YWxEdHBJbkZDR1MxWnJMMFZJbXZfd25jSWI0eTV2cEp2ODhFU0QxM2l5S3pmZ3R5VTlKQUMwc3RVS1VEdW1IR2EyVk1tQWpYdw?oc=5",
           "score": 2
         }
       ]
@@ -24611,10 +24612,10 @@
     {
       "date": "2026-12-24",
       "month": "2026-12",
-      "netBuy": -112200.0,
+      "netBuy": -114835.0,
       "ratio": 33.14,
-      "foreignHoldingVal": 14262.1,
-      "cum3": -415808.0,
+      "foreignHoldingVal": 14259.4,
+      "cum3": -418443.0,
       "isEstimate": true
     }
   ],
