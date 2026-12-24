@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 15:45:49",
+  "updatedAt": "2026-12-24 01:10:54",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -7,58 +7,58 @@
   "latestMA": 94.8,
   "latestDate": "2026-12-20",
   "indicators": {
-    "kospi": 5223.44,
-    "kospi_change": 0.97,
-    "per": 8.7,
+    "kospi": 5249.28,
+    "kospi_change": 0.49,
+    "per": 8.68,
     "pbr": 1.04,
-    "div_yield": 1.22,
-    "yield_gap": 7.75,
-    "vkospi": 16.9,
-    "vkospi_change": -0.08,
+    "div_yield": 1.21,
+    "yield_gap": 7.82,
+    "vkospi": 15.7,
+    "vkospi_change": -1.67,
     "vkospi_peaked": true,
-    "foreign_flow": 206,
-    "institution_flow": 9548,
-    "personal_flow": -10021,
-    "program_flow": 11619,
-    "spread": 0.03,
-    "treasury_3y": 3.741,
-    "treasury_1y": 3.714,
-    "usdkrw": 1340.1,
-    "usdkrw_change": 1.6,
-    "usdkrw_ratio": 0.12,
-    "usdkrw_ma5": 1340.18,
-    "dxy": 106.44,
-    "dxy_change": 0.28,
-    "dxy_ratio": 0.26,
-    "nasdaq": 24812.81,
-    "nasdaq_change": -204.47,
-    "nasdaq_ratio": -0.82,
-    "sox": 9605.11,
-    "sox_change": -520.51,
-    "sox_ratio": -5.14,
-    "us10y": 5.02,
-    "us10y_change": 0.01,
-    "treasury_10y": 3.929,
-    "spread_10y_1y": 0.21
+    "foreign_flow": -1461,
+    "institution_flow": 3121,
+    "personal_flow": -1836,
+    "program_flow": -272,
+    "spread": -0.0,
+    "treasury_3y": 3.704,
+    "treasury_1y": 3.707,
+    "usdkrw": 1337.1,
+    "usdkrw_change": -1.4,
+    "usdkrw_ratio": -0.1,
+    "usdkrw_ma5": 1338.92,
+    "dxy": 106.34,
+    "dxy_change": 0.23,
+    "dxy_ratio": 0.21,
+    "nasdaq": 25028.96,
+    "nasdaq_change": 282.98,
+    "nasdaq_ratio": 1.14,
+    "sox": 9831.26,
+    "sox_change": 168.63,
+    "sox_ratio": 1.75,
+    "us10y": 5.03,
+    "us10y_change": 0.02,
+    "treasury_10y": 3.878,
+    "spread_10y_1y": 0.17
   },
   "valuation": {
-    "per": 8.7,
+    "per": 8.68,
     "pbr": 1.04,
-    "divYield": 1.22,
-    "earningsYield": 11.49,
-    "yieldGap": 7.75,
-    "baseMonth": "2026-10",
+    "divYield": 1.21,
+    "earningsYield": 11.52,
+    "yieldGap": 7.82,
+    "baseMonth": "2026-11",
     "high52w": 9385.59,
-    "low52w": 4106.62,
-    "drawdownPct": -44.35,
-    "riseCount": 684,
-    "fallCount": 190,
-    "programNetBuy": 11619
+    "low52w": 4116.53,
+    "drawdownPct": -44.09,
+    "riseCount": 519,
+    "fallCount": 336,
+    "programNetBuy": -272
   },
   "buyStrategy": {
-    "totalScore": 52,
-    "passCount": 2,
-    "partialCount": 1,
+    "totalScore": 60,
+    "passCount": 3,
+    "partialCount": 0,
     "verdict": "🟡 20일선 안착 · 선행지표 전환 대기 (1차 정찰 35%)",
     "verdictColor": "orange",
     "stockWeight": 35,
@@ -66,30 +66,30 @@
     "gateCapNote": "🔒 선행 미전환(1/5)·전고점 대기 상한 35%",
     "leadUpCount": 1,
     "actionSummary": "20일선 안착(1차 관문)에는 성공했으나 5대 선행지표 합의(1/5)와 3개월 전고점 돌파가 대기 중입니다. 【주식 35% : 현금 65%】 이내로 신중히 대응하세요.",
-    "disparity20": 100.8,
-    "rsi14": 49.92,
-    "foreignCum5": -22787.0,
-    "foreignCum20": -70190.0,
+    "disparity20": 100.74,
+    "rsi14": 50.67,
+    "foreignCum5": -19993.0,
+    "foreignCum20": -70811.0,
     "checklist": [
       {
         "id": "valuation",
         "title": "① 가격·밸류 바닥 (PBR · 이격도)",
         "target": "PBR ≤ 1.0배(PER ≤ 9배) & 이격도 ≤ 94%",
-        "current": "PBR 1.04배 / 이격도 100.8%",
+        "current": "PBR 1.04배 / 이격도 100.7%",
         "status": "pass",
         "badge": "✅ 조건 충족",
         "score": 20,
-        "desc": "PBR 1.04배 · PER 8.7배 저평가 영역 및 20일 이격도 100.8% 과매도 메리트 확보"
+        "desc": "PBR 1.04배 · PER 8.7배 저평가 영역 및 20일 이격도 100.7% 과매도 메리트 확보"
       },
       {
         "id": "technical",
         "title": "② 기술적 바닥 (RSI 과매도 반등)",
         "target": "일봉 RSI ≤ 35 찍고 상승 전환 (또는 20일선 회복)",
-        "current": "RSI 49.9 (5일 저점 47.7)",
+        "current": "RSI 50.7 (5일 저점 47.7)",
         "status": "pass",
         "badge": "✅ 추세 회복",
         "score": 18,
-        "desc": "일봉 RSI 49.9 안정권 및 20일 이동평균선(5,182P) 안착"
+        "desc": "일봉 RSI 50.7 안정권 및 20일 이동평균선(5,209P) 안착"
       },
       {
         "id": "sentiment",
@@ -105,72 +105,72 @@
         "id": "foreign",
         "title": "④ 수급 바닥 (외국인 5일 누적 순매수)",
         "target": "외국인 5거래일 누적 순매수(+) 전환",
-        "current": "5일 누적 -22,787억",
+        "current": "5일 누적 -19,993억",
         "status": "fail",
         "badge": "❌ 외국인 이탈중",
         "score": 0,
-        "desc": "외국인 5일 누적 -22,787억 / 20일 누적 -70,190억 — 추세 매도 지속 (속임수 반등 주의)"
+        "desc": "외국인 5일 누적 -19,993억 / 20일 누적 -70,811억 — 추세 매도 지속 (속임수 반등 주의)"
       },
       {
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,340.1원 / SOX -5.14%",
-        "status": "partial",
-        "badge": "⏳ 진정 진행중",
-        "score": 12,
-        "desc": "환율(1,340.1원) 진정세이나 VIX(16.9)·미 반도체(-5.14%) 추가 안정 확인 필요"
+        "current": "환율 1,337.1원 / SOX +1.75%",
+        "status": "pass",
+        "badge": "✅ 대외 안정",
+        "score": 20,
+        "desc": "환율(1,337.1원 ≤ 5일선 1,338.9원) 하향 안정 및 미 반도체(+1.75%)·변동성 진정"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,223.44P(+0.97%)로 20일선(5,182P) 위 회복(이격도 100.8%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 +206억(5일 누적 -22,787억 순매도 이탈 지속) · 환율 1,340.1원 · PBR 1.04배(RSI 49.9) | 📊 적정가(7,089P) 대비 26.3% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
-    "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,171P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,247.35P(+0.49%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -1,461억(5일 누적 -19,993억 순매도 이탈 지속) · 환율 1,337.1원 · PBR 1.04배(RSI 50.7) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,154P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
     "kospi": {
-      "price": 5223.44,
-      "ratio": 0.97,
+      "price": 5247.35,
+      "ratio": 0.49,
       "high52": 9385.59,
       "high52Date": "2026-06-19",
-      "dd52": -44.35,
+      "dd52": -44.09,
       "low52": 3975.5,
-      "upFromLow52": 31.39,
+      "upFromLow52": 31.99,
       "ath": 9385.59,
       "athDate": "2026-06",
-      "ddAth": -44.35
+      "ddAth": -44.09
     },
     "dow": {
-      "price": 49879.04,
-      "change": 79.21,
-      "ratio": 0.16,
+      "price": 50106.46,
+      "change": 325.23,
+      "ratio": 0.65,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -8.89,
+      "dd52": -8.47,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -8.89
+      "ddAth": -8.47
     }
   },
   "uptrendCheck": {
     "stage": "gate1_pass",
     "stageColor": "orange",
     "stageLabel": "🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기)",
-    "ma20": 5182.11,
-    "gapMa20Pct": 0.8,
-    "aboveMa20Days": 5,
+    "ma20": 5208.92,
+    "gapMa20Pct": 0.74,
+    "aboveMa20Days": 6,
     "cond1Status": "pass",
-    "cond1Label": "✅ 안착 완료 (5거래일 연속)",
-    "high3m": 7171.44,
-    "high3mDate": "2026-09-22",
-    "gap3mPct": -27.16,
+    "cond1Label": "✅ 안착 완료 (6거래일 연속)",
+    "high3m": 7153.99,
+    "high3mDate": "2026-09-23",
+    "gap3mPct": -26.65,
     "cond2Status": "fail",
-    "cond2Label": "❌ 미충족 (-27.16%)"
+    "cond2Label": "❌ 미충족 (-26.65%)"
   },
   "macroCompass": {
     "updatedMonth": "2026-10",
-    "currentKospi": 5223.44,
+    "currentKospi": 5247.35,
     "inputs": {
       "dailyExport": 51.75,
       "expYoy": 98.28,
@@ -182,7 +182,7 @@
       "cli3mDiff": -0.5,
       "nsi20dAvg": 93.42,
       "nsiDiff": 1.17,
-      "spread10y1y": 0.21
+      "spread10y1y": 0.17
     },
     "presets": {
       "balanced": {
@@ -215,15 +215,15 @@
     },
     "windows": {
       "10y": {
-        "compositeFair": 7088.96,
-        "compositeGapPct": -26.32,
-        "zScore": -1.94,
+        "compositeFair": 7087.58,
+        "compositeGapPct": -25.96,
+        "zScore": -1.91,
         "percentile": 0.0,
         "models": {
           "export": {
             "name": "일평균 수출 모델",
             "fair": 7585.66,
-            "gapPct": -31.14,
+            "gapPct": -30.83,
             "corr": 0.864,
             "r2": 0.746,
             "inputLabel": "일평균 51.75억$ (2026.10)",
@@ -235,7 +235,7 @@
           "gdpM2": {
             "name": "명목 GDP · M2 모델",
             "fair": 6748.99,
-            "gapPct": -22.6,
+            "gapPct": -22.25,
             "r2": 0.796,
             "inputLabel": "GDP 867조 · M2 4,288조",
             "coef": {
@@ -246,15 +246,15 @@
           },
           "hpFilter": {
             "name": "HP 필터 추세 모델",
-            "fair": 6445.15,
-            "gapPct": -18.96,
+            "fair": 6438.23,
+            "gapPct": -18.5,
             "inputLabel": "장기 추세선 (가중치 상한 20%)",
             "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
           },
           "cli": {
             "name": "경기선행지수 모델",
             "fair": 7828.04,
-            "gapPct": -33.27,
+            "gapPct": -32.97,
             "corr": 0.653,
             "r2": 0.427,
             "inputLabel": "순환변동치 103.7 (전월비 -0.4p)",
@@ -267,15 +267,15 @@
         }
       },
       "full": {
-        "compositeFair": 6766.26,
-        "compositeGapPct": -22.8,
-        "zScore": -1.84,
+        "compositeFair": 6764.88,
+        "compositeGapPct": -22.43,
+        "zScore": -1.8,
         "percentile": 0.4,
         "models": {
           "export": {
             "name": "일평균 수출 모델",
             "fair": 6777.86,
-            "gapPct": -22.93,
+            "gapPct": -22.58,
             "corr": 0.889,
             "r2": 0.79,
             "inputLabel": "일평균 51.75억$ (2026.10)",
@@ -287,7 +287,7 @@
           "gdpM2": {
             "name": "명목 GDP · M2 모델",
             "fair": 6752.19,
-            "gapPct": -22.64,
+            "gapPct": -22.29,
             "r2": 0.876,
             "inputLabel": "GDP 867조 · M2 4,288조",
             "coef": {
@@ -298,15 +298,15 @@
           },
           "hpFilter": {
             "name": "HP 필터 추세 모델",
-            "fair": 6445.15,
-            "gapPct": -18.96,
+            "fair": 6438.23,
+            "gapPct": -18.5,
             "inputLabel": "장기 추세선 (가중치 상한 20%)",
             "note": "끝점 편향 방지를 위해 단기 과매도·과열 보조용(최대 20%) 제한"
           },
           "cli": {
             "name": "경기선행지수 모델",
             "fair": 7417.13,
-            "gapPct": -29.58,
+            "gapPct": -29.25,
             "corr": 0.658,
             "r2": 0.432,
             "inputLabel": "순환변동치 103.7 (전월비 -0.4p)",
@@ -320,12 +320,12 @@
       }
     },
     "nowcast": {
-      "estCli": 103.3,
-      "estCliDelta": -0.4,
-      "estDailyExport": 50.23,
-      "estExpGrowthPct": -2.94,
-      "nowcastFair": 6974.23,
-      "nowcastGapPct": -25.1,
+      "estCli": 103.29,
+      "estCliDelta": -0.41,
+      "estDailyExport": 51.48,
+      "estExpGrowthPct": -0.53,
+      "nowcastFair": 7047.54,
+      "nowcastGapPct": -25.54,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -336,7 +336,7 @@
       "desc": "가격은 적정가 대비 저렴해졌으나 경기선행지수가 둔화 국면이어서 박스권·추가 조정 가능성이 있습니다. 선행지수 반등 확인 전까지 추격 매수를 자제하세요.",
       "isUndervalued": true,
       "isDirUp": false,
-      "directionScore": -43.9,
+      "directionScore": -44.2,
       "unifiedStockWeight": 35,
       "unifiedCashWeight": 65,
       "unifiedGateNote": "🔒 선행 미전환(1/5)·전고점 대기 상한 35%"
@@ -345,217 +345,217 @@
       {
         "ym": "2023-11",
         "actual": 2535.3,
-        "fair": 2690.8,
+        "fair": 2693.0,
         "cli": 99.1
       },
       {
         "ym": "2023-12",
         "actual": 2655.3,
-        "fair": 2768.7,
+        "fair": 2770.8,
         "cli": 99.3
       },
       {
         "ym": "2024-01",
         "actual": 2497.1,
-        "fair": 2763.9,
+        "fair": 2766.1,
         "cli": 99.3
       },
       {
         "ym": "2024-02",
         "actual": 2642.4,
-        "fair": 2871.9,
+        "fair": 2874.0,
         "cli": 99.4
       },
       {
         "ym": "2024-03",
         "actual": 2746.6,
-        "fair": 2863.9,
+        "fair": 2866.0,
         "cli": 99.4
       },
       {
         "ym": "2024-04",
         "actual": 2692.1,
-        "fair": 2860.0,
+        "fair": 2862.0,
         "cli": 99.6
       },
       {
         "ym": "2024-05",
         "actual": 2636.5,
-        "fair": 2906.4,
+        "fair": 2908.3,
         "cli": 99.6
       },
       {
         "ym": "2024-06",
         "actual": 2797.8,
-        "fair": 3024.4,
+        "fair": 3026.1,
         "cli": 99.7
       },
       {
         "ym": "2024-07",
         "actual": 2770.7,
-        "fair": 2865.9,
+        "fair": 2867.4,
         "cli": 99.5
       },
       {
         "ym": "2024-08",
         "actual": 2674.3,
-        "fair": 2941.9,
+        "fair": 2943.2,
         "cli": 99.4
       },
       {
         "ym": "2024-09",
         "actual": 2593.3,
-        "fair": 3123.0,
+        "fair": 3124.0,
         "cli": 99.3
       },
       {
         "ym": "2024-10",
         "actual": 2556.2,
-        "fair": 2988.1,
+        "fair": 2988.7,
         "cli": 99.2
       },
       {
         "ym": "2024-11",
         "actual": 2455.9,
-        "fair": 2997.3,
+        "fair": 2997.6,
         "cli": 99.2
       },
       {
         "ym": "2024-12",
         "actual": 2399.5,
-        "fair": 3103.6,
+        "fair": 3103.4,
         "cli": 98.9
       },
       {
         "ym": "2025-01",
         "actual": 2517.4,
-        "fair": 2763.0,
+        "fair": 2762.4,
         "cli": 98.5
       },
       {
         "ym": "2025-02",
         "actual": 2532.8,
-        "fair": 3124.3,
+        "fair": 3123.1,
         "cli": 98.5
       },
       {
         "ym": "2025-03",
         "actual": 2481.1,
-        "fair": 3119.8,
+        "fair": 3118.0,
         "cli": 98.7
       },
       {
         "ym": "2025-04",
         "actual": 2556.6,
-        "fair": 3150.4,
+        "fair": 3147.9,
         "cli": 98.8
       },
       {
         "ym": "2025-05",
         "actual": 2697.7,
-        "fair": 3158.3,
+        "fair": 3155.0,
         "cli": 98.9
       },
       {
         "ym": "2025-06",
         "actual": 3071.7,
-        "fair": 3320.8,
+        "fair": 3316.7,
         "cli": 99.0
       },
       {
         "ym": "2025-07",
         "actual": 3245.4,
-        "fair": 3291.2,
+        "fair": 3286.2,
         "cli": 99.4
       },
       {
         "ym": "2025-08",
         "actual": 3186.0,
-        "fair": 3398.2,
+        "fair": 3392.2,
         "cli": 99.8
       },
       {
         "ym": "2025-09",
         "actual": 3424.6,
-        "fair": 3631.7,
+        "fair": 3624.6,
         "cli": 99.7
       },
       {
         "ym": "2025-10",
         "actual": 4107.5,
-        "fair": 3521.5,
+        "fair": 3513.2,
         "cli": 99.6
       },
       {
         "ym": "2025-11",
         "actual": 3926.6,
-        "fair": 3662.8,
+        "fair": 3653.3,
         "cli": 99.8
       },
       {
         "ym": "2025-12",
         "actual": 4214.2,
-        "fair": 3742.3,
+        "fair": 3731.5,
         "cli": 100.2
       },
       {
         "ym": "2026-01",
         "actual": 5224.4,
-        "fair": 4239.5,
+        "fair": 4227.2,
         "cli": 100.7
       },
       {
         "ym": "2026-02",
         "actual": 6244.1,
-        "fair": 4631.1,
+        "fair": 4617.3,
         "cli": 101.2
       },
       {
         "ym": "2026-03",
         "actual": 5052.5,
-        "fair": 4888.6,
+        "fair": 4873.2,
         "cli": 101.8
       },
       {
         "ym": "2026-04",
         "actual": 6598.9,
-        "fair": 5416.8,
+        "fair": 5399.7,
         "cli": 102.3
       },
       {
         "ym": "2026-05",
         "actual": 8476.1,
-        "fair": 5653.7,
+        "fair": 5634.8,
         "cli": 102.9
       },
       {
         "ym": "2026-06",
         "actual": 8476.5,
-        "fair": 6037.0,
+        "fair": 6016.4,
         "cli": 103.8
       },
       {
         "ym": "2026-07",
         "actual": 6595.4,
-        "fair": 6204.0,
+        "fair": 6181.4,
         "cli": 104.2
       },
       {
         "ym": "2026-08",
         "actual": 6820.0,
-        "fair": 6419.7,
+        "fair": 6395.1,
         "cli": 104.2
       },
       {
         "ym": "2026-09",
         "actual": 6838.0,
-        "fair": 7142.3,
+        "fair": 7115.7,
         "cli": 104.1
       },
       {
         "ym": "2026-10",
         "actual": 5730.7,
-        "fair": 7037.7,
+        "fair": 7009.1,
         "cli": 103.7
       }
     ],
@@ -569,7 +569,7 @@
         {
           "id": "cli",
           "name": "선행지수 순환변동치",
-          "value": "103.7 (전월비 -0.4p · Now 103.3)",
+          "value": "103.7 (전월비 -0.4p · Now 103.29)",
           "isUp": false,
           "tag": "↘ 둔화 진행"
         },
@@ -590,14 +590,14 @@
         {
           "id": "yield_curve",
           "name": "장단기 금리차(10Y-1Y)",
-          "value": "+0.21%p (확장기준 +0.40%p)",
+          "value": "+0.17%p (확장기준 +0.40%p)",
           "isUp": false,
           "tag": "→ 스프레드 얇음"
         },
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -22,787억 / SOX -5.1%",
+          "value": "외인5일 -19,993억 / SOX +1.8%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,67 +622,61 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-23 15:45",
+    "updatedAt": "2026-12-24 01:10",
     "external": {
-      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"美뉴욕증시, 물가 부담에도 장 초반 강세… 엔비디아 반등\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
-      "tone": "호재·악재 혼조",
-      "toneClass": "mix",
-      "toneScore": 4,
+      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시 AI 기술주 강세에 하루 만에 반등…3대 지수 모두 상승\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "tone": "호재 우위",
+      "toneClass": "pos",
+      "toneScore": 56,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 20,
-      "posCount": 13,
-      "negCount": 16,
-      "total": 43,
+      "themeCount": 27,
+      "posCount": 29,
+      "negCount": 11,
+      "total": 54,
       "headlines": [
         {
-          "title": "美뉴욕증시, 물가 부담에도 장 초반 강세… 엔비디아 반등",
-          "source": "Chosunbiz",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN2JDdC10djFWbzFONU1jQkpzNjQ3bjlzOWNpU1U1T01Mb3pOMGVmaFBjOUZQX1dRVjB0dW10dVg4V3dtZ2R1QmtuOEtNV0toaG1WTjd0TkprdzRLbFA0cVhDMDN6NEcwMDA1TjdaWDlvb0dha1ZCcF91a1FBYzZ2OVA3aW5mRVpZcmNWSkt3VGpLcWVDd2NYUFpaUUJ5dw?oc=5",
+          "title": "뉴욕증시 AI 기술주 강세에 하루 만에 반등…3대 지수 모두 상승",
+          "source": "전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ub05lTVZpbi0zamVyT2FnendzcnRDelZ4bUlYTDhJOFpaUnJ2SmIxRjhuM0hiWmxka0s3LWlncTFhNGtlTG81cWNEVHlSRDZIaWIzLTA3M1EwY3VjMW1BVU5EXzNRVjU5UjhrVXF2bw?oc=5",
+          "score": 5
+        },
+        {
+          "title": "뉴욕증시, 반도체주 반등에 ‘산타랠리’ 기대…나스닥 1.14%↑",
+          "source": "조세일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Tb0g5c2E5eDF2cERMWmR5LVpTU1cxU1hKTUsxMHB5NGprQi1uaGowZEZMaWFMeFV2U0xiVTZlTERBVlhFNTJrSFFLaHA0LVhybE1QTjdvNmVkVVhtUUtjNjNKWmYwOEFHVVVZalVZYw?oc=5",
+          "score": 5
+        },
+        {
+          "title": "[글로벌증시] 뉴욕증시 하루 만에 반등…’산타랠리’ 기대감",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJSmp6Rmd6bnA1ZXh4a2xrWDBNMzRpbXNiaGhCMXlXV0g5bksxNUtuSE1uYkZZelJnOTRMZGtvMXQ4dkRCYUdEbmNFSlR0ZzBDYXBqdDNjRlpOMHJpazhfb1J0VUtyXzA?oc=5",
+          "score": 5
+        },
+        {
+          "title": "[속보]뉴욕증시 일제히 상승 엔비디아 4.36% 반등…반도체 수출통제 변수 속 기술주 강세 엔비디아 브로드컴 인텔 도약",
+          "source": "CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhTzFmV3VLT0pHaVN6dGE0bW9NT1lVanB4RWt0Y0E1VFhoY1p2U1RxSTZ4c0hBSTdBeVYzV3gxSW1vM1FnVzRHQ04yaElTRTZxb1JXN3dtUWZ6b182Q2twZGt5d3F5ZVZp?oc=5",
+          "score": 5
+        },
+        {
+          "title": "뉴욕증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cWd6VDJEcjlqYXpFSTQtM0JuTnZuQk1SQUMtcHpVTFZybWxmeUl0R3haM0hUUWY1Z3J5UUJZZWljLWN1OXNfVjRhMmg3OWFXSzlwS0RxNWhEZXfSAWBBVV95cUxNS0JfQk9BN3E1U1pna1VMRjJoR1hBdGNDMWZyOHRUTGh1bDR2M1Rsb3dZWU9QcTk4blFnLWVPeGFBdFRBSmJQY0U0Tm5GUU4tMW5FU1RZM05oYW1RMFA0VzA?oc=5",
           "score": 4
-        },
-        {
-          "title": "뉴욕증시 프리뷰, 美 PCE 물가 앞두고 선물 소폭 상승…반도체주 혼조·희토류주 급등",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VaGplb2ZNSmc3ckJ1MUQyZnREanJUUEZhejRBNlE4blRJQ0RxbDNqZURYQ2prVTZHU3cwcUkxQ1pJeGNJNGJQdEdOSlctMFNHb0NFbjkxc3YwRFF1?oc=5",
-          "score": 4
-        },
-        {
-          "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NX2RUcHk1T0lxODR4SENBbGRQdDB5aWR3SXAzMi12MTI1Sk9JdzdHbk9jWVkwLW1rSjVTYnN0WVFhaXhJZlRWQlhBTXMwakpPNTFzWkZURU1lMFRIellYckJJVnVfVlJ6TkRaOEx3d2U?oc=5",
-          "score": -3
-        },
-        {
-          "title": "뉴욕증시 개장 전 특징주...中 희토류 수출 규제 검토에 관련주 급등·반도체주 혼조",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EV2FCcUpDeU5yRG9tZjhiTTB2T3IxZ1ZLdW5nLUlxSnBCVi1sbXRZT3pGSW9YQnBTbGJZcW9BWXdXOGRVcWhPUnJHMHBsX1MxZFAwcXB2MUE3ZWZv?oc=5",
-          "score": 3
-        },
-        {
-          "title": "2027년 세계 경제 위험 요인 산재…“금리 인상 지속 땐 금융위기 가능성도”",
-          "source": "헬로티",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13NTAtdzQ0ODlyNjh6Z0VySEZGVXRhMjJNeUVWY2hPOVdXUW9HRGMwb1J1d1hJZjNIWWhlSDJYSGxDSmlWcTczQlBnenNtWG5id000NmIxMHpQbUtQWllV?oc=5",
-          "score": -3
         }
       ]
     },
     "internal": {
-      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피 2%대 급반등…외국인 순매수 전환에 5300선 회복\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"코스피, 연휴 앞두고 상승...반도체주 강세\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
       "tone": "호재 우위",
       "toneClass": "pos",
       "toneScore": 43,
-      "theme": "외국인·기관 수급",
-      "themeCount": 20,
-      "posCount": 27,
+      "theme": "반도체·대형주 실적",
+      "themeCount": 21,
+      "posCount": 30,
       "negCount": 6,
-      "total": 49,
+      "total": 58,
       "headlines": [
-        {
-          "title": "코스피 2%대 급반등…외국인 순매수 전환에 5300선 회복",
-          "source": "전남일보|진일보",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1sOGMwSlRPTldTOWlZaS1mbW8wem9UMFRuRWFPdUlMS01tcnNmdDEtM04wOG1iYldxWm5ZZjlIUEJjMWR0NFhZaklyMlR2R0FWRktNWm5URHFJNTU0Rkw3anE2OUYtVU5UT0o5ZVBpNA?oc=5",
-          "score": 6
-        },
         {
           "title": "[마감시황] 코스피, 기관 1조원 '사자'에 0.97% 상승...5200선 회복",
           "source": "뉴스핌",
@@ -696,16 +690,22 @@
           "score": 5
         },
         {
-          "title": "코스피 2.21% 급락…외국인 13거래일 연속 순매도",
-          "source": "서울경제",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMQlczbU1vWUhxc2s0aHZfa0k4UjJtaEVjV3NRVDdzY01BWlhGSzRMOWotOXl4UWlaUUdVcmpvS1g5SEhKRnN2SlNkRzZxT3hhb1HSAVNBVV95cUxQQzdwZzFaN3pkLTdlcllMSzA5aTA2RjByUEJxSVVmSE1jR3BKQkJtVVB6VTY0bTE0MGktWjB6TEFOSHVwUS1hR3RuX3lmX1pPUlp2OA?oc=5",
-          "score": -5
-        },
-        {
           "title": "코스피, '외국인의 귀환' 1% 오른 5220선 마감···원전·희토류주 강세",
           "source": "서울파이낸스",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nalV0LWxsaGVRUUluZ09JZklDaGpFRDZ5cGxZeEJjckJIUmFtLUlCSWJLaUpyNmwzTjFwY090S29JWTktb0lkb2oyS0twc055M3FuMVNwZ2k2TmdGT0Z6cG13R0VydjU0dFE?oc=5",
           "score": 4
+        },
+        {
+          "title": "[마켓 프리뷰] 美기술주 반등에 코스피 훈풍…외국인 매수세 이어질까",
+          "source": "아주경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuaXRJc1gwT19HUEpybi1VWHF2dWZFcFN6YUtDcmJKdXhDdWhoTm52X2I2bDhxMTM5ZHpMcl9VTGZSU0xHLTNyYU1WSEJheVRBTzBWU2loZkRNZw?oc=5",
+          "score": 4
+        },
+        {
+          "title": "코스피, 연휴 앞두고 상승...반도체주 강세",
+          "source": "스마트투데이",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1abUpNTktxbFBYVUw0WnptWjR3V0FJTFUwLVdUYk01cElaTTgzX2R1V2ViRkczY3VOUDB1dFRvX3JwX0tGODhYV3VpRWpQcElYR1M2N2FXSWxnWGVfZF8w?oc=5",
+          "score": 3
         }
       ]
     }
@@ -7227,14 +7227,6 @@
   "kospiDaily": {
     "candles": [
       {
-        "date": "2023-11-24",
-        "open": 2517.88,
-        "high": 2521.56,
-        "low": 2496.63,
-        "close": 2496.63,
-        "volume": 359383
-      },
-      {
         "date": "2023-11-27",
         "open": 2501.83,
         "high": 2511.37,
@@ -13225,6 +13217,14 @@
         "low": 5177.49,
         "close": 5223.44,
         "volume": 207095
+      },
+      {
+        "date": "2026-12-24",
+        "open": 5293.32,
+        "high": 5297.6,
+        "low": 5236.93,
+        "close": 5247.35,
+        "volume": 54912
       }
     ],
     "ma20": [
@@ -13247,7 +13247,6 @@
       null,
       null,
       null,
-      2530.87,
       2536.02,
       2541.36,
       2545.95,
@@ -13977,7 +13976,8 @@
       5118.36,
       5147.45,
       5155.82,
-      5182.11
+      5182.11,
+      5208.92
     ],
     "ma60": [
       null,
@@ -14039,7 +14039,6 @@
       null,
       null,
       null,
-      2554.01,
       2556.86,
       2559.39,
       2561.11,
@@ -14729,7 +14728,8 @@
       5617.28,
       5588.49,
       5556.69,
-      5528.92
+      5528.92,
+      5501.86
     ],
     "ma120": [
       null,
@@ -14851,7 +14851,6 @@
       null,
       null,
       null,
-      2622.94,
       2624.53,
       2626.42,
       2628.1,
@@ -15481,7 +15480,8 @@
       6260.41,
       6234.41,
       6207.56,
-      6180.45
+      6180.45,
+      6154.99
     ],
     "volMa20": [
       null,
@@ -15503,7 +15503,6 @@
       null,
       null,
       null,
-      461772.55,
       467101.75,
       470885.95,
       466218.1,
@@ -16233,7 +16232,8 @@
       225512.75,
       224964.85,
       223730.75,
-      223815.95
+      223815.95,
+      218011.75
     ],
     "rsi14": [
       null,
@@ -16250,70 +16250,69 @@
       null,
       null,
       null,
-      61.26,
-      64.75,
-      65.32,
-      65.63,
-      72.69,
-      67.99,
-      67.82,
-      68.33,
-      70.14,
-      75.83,
-      77.44,
-      59.18,
-      54.67,
-      52.77,
-      50.59,
-      49.18,
-      45.23,
-      44.88,
-      41.82,
-      42.09,
-      36.7,
-      28.24,
-      29.41,
-      38.05,
-      36.8,
-      40.37,
-      38.89,
-      39.07,
-      41.36,
-      47.11,
-      46.7,
-      46.29,
-      56.94,
-      67.93,
-      62.29,
-      58.97,
-      63.59,
-      64.96,
-      68.44,
-      61.84,
-      60.42,
-      65.0,
-      68.53,
+      64.79,
+      65.33,
+      65.62,
+      72.34,
+      67.88,
+      67.72,
+      68.21,
+      69.95,
+      75.47,
+      77.06,
+      59.34,
+      54.92,
+      53.05,
+      50.9,
+      49.52,
+      45.61,
+      45.27,
+      42.24,
+      42.5,
+      37.14,
+      28.68,
+      29.83,
+      38.33,
+      37.09,
+      40.61,
+      39.13,
+      39.31,
+      41.57,
+      47.25,
+      46.85,
+      46.44,
+      56.99,
+      67.92,
+      62.31,
+      59.0,
       63.6,
-      62.63,
+      64.96,
+      68.43,
+      61.85,
+      60.44,
+      65.0,
+      68.52,
+      63.6,
+      62.64,
       64.07,
       64.53,
-      59.59,
-      54.76,
-      59.17,
-      56.99,
+      59.6,
+      54.78,
+      59.18,
+      57.0,
       61.85,
-      56.49,
-      54.86,
-      55.92,
+      56.5,
+      54.87,
+      55.93,
       61.17,
-      56.62,
+      56.63,
       60.05,
       61.79,
       65.27,
       54.28,
-      57.12,
-      51.71,
-      56.76,
+      57.13,
+      51.72,
+      56.77,
       64.4,
       63.23,
       61.14,
@@ -16325,14 +16324,14 @@
       62.2,
       51.62,
       57.52,
-      52.09,
+      52.1,
       52.69,
       50.25,
-      50.6,
+      50.61,
       45.7,
-      43.63,
+      43.64,
       34.64,
-      31.69,
+      31.7,
       42.2,
       37.0,
       43.57,
@@ -16360,8 +16359,8 @@
       53.17,
       53.15,
       45.07,
-      39.18,
-      39.4,
+      39.19,
+      39.41,
       48.03,
       44.97,
       49.61,
@@ -16985,7 +16984,8 @@
       47.71,
       51.82,
       48.39,
-      49.92
+      49.92,
+      50.67
     ]
   },
   "kospiMonthly": {
@@ -17463,12 +17463,12 @@
         "volume": 4781345
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "open": 5275.4,
         "high": 5682.55,
         "low": 4862.12,
-        "close": 5223.44,
-        "volume": 3862226
+        "close": 5247.35,
+        "volume": 3917138
       }
     ],
     "ma5": [
@@ -17531,7 +17531,7 @@
       7441.23,
       6892.15,
       6241.08,
-      5966.68
+      5971.46
     ],
     "ma20": [
       null,
@@ -17593,7 +17593,7 @@
       4788.51,
       4948.41,
       5085.41,
-      5218.75
+      5219.95
     ],
     "ma60": [
       null,
@@ -17655,7 +17655,7 @@
       null,
       null,
       null,
-      3432.01
+      3432.41
     ],
     "volMa5": [
       null,
@@ -17717,7 +17717,7 @@
       8913037.4,
       7520515.8,
       6418718.0,
-      5288654.0
+      5299636.4
     ],
     "rsi14": [
       null,
@@ -17779,7 +17779,7 @@
       64.23,
       55.4,
       51.87,
-      51.88
+      52.04
     ]
   },
   "foreignDaily": [
@@ -24302,21 +24302,30 @@
     {
       "date": "2026-12-22",
       "rawDate": "20261222",
-      "netBuy": -11410.0,
+      "netBuy": -11280.0,
       "ratio": 33.14,
       "foreignHoldingVal": 14065.8,
-      "cum5": -31881.0,
-      "cum20": -88679.0
+      "cum5": -31751.0,
+      "cum20": -88549.0
     },
     {
       "date": "2026-12-23",
       "rawDate": "20261223",
-      "netBuy": 206.0,
+      "netBuy": 69.0,
       "ratio": 33.14,
-      "foreignHoldingVal": 14201.8,
+      "foreignHoldingVal": 14197.3,
+      "cum5": -22794.0,
+      "cum20": -70197.0
+    },
+    {
+      "date": "2026-12-24",
+      "rawDate": "20261224",
+      "netBuy": -1461.0,
+      "ratio": 33.14,
+      "foreignHoldingVal": 14262.1,
       "isEstimate": true,
-      "cum5": -22787.0,
-      "cum20": -70190.0
+      "cum5": -19993.0,
+      "cum20": -70811.0
     }
   ],
   "foreignMonthly": [
@@ -24601,23 +24610,23 @@
       "cum3": -518857.0
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "month": "2026-12",
-      "netBuy": -110732.0,
+      "netBuy": -112200.0,
       "ratio": 33.14,
-      "foreignHoldingVal": 14201.8,
-      "cum3": -414340.0,
+      "foreignHoldingVal": 14262.1,
+      "cum3": -415808.0,
       "isEstimate": true
     }
   ],
   "latestForeign": {
-    "date": "2026-12-23",
-    "rawDate": "20261223",
-    "netBuy": 206.0,
+    "date": "2026-12-24",
+    "rawDate": "20261224",
+    "netBuy": -1461.0,
     "ratio": 33.14,
-    "foreignHoldingVal": 14201.8,
+    "foreignHoldingVal": 14262.1,
     "isEstimate": true,
-    "cum5": -22787.0,
-    "cum20": -70190.0
+    "cum5": -19993.0,
+    "cum20": -70811.0
   }
 }
