@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 15:05:03",
+  "updatedAt": "2026-12-24 15:39:54",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -13,8 +13,8 @@
     "pbr": 1.04,
     "div_yield": 1.21,
     "yield_gap": 7.82,
-    "vkospi": 15.3,
-    "vkospi_change": -0.37,
+    "vkospi": 15.1,
+    "vkospi_change": -0.56,
     "vkospi_peaked": true,
     "foreign_flow": -3987,
     "institution_flow": 15421,
@@ -23,21 +23,21 @@
     "spread": -0.0,
     "treasury_3y": 3.704,
     "treasury_1y": 3.707,
-    "usdkrw": 1333.9,
-    "usdkrw_change": -4.6,
-    "usdkrw_ratio": -0.34,
-    "usdkrw_ma5": 1338.28,
-    "dxy": 106.07,
-    "dxy_change": -0.3,
-    "dxy_ratio": -0.28,
-    "nasdaq": 25221.27,
-    "nasdaq_change": 192.31,
-    "nasdaq_ratio": 0.77,
-    "sox": 9866.93,
-    "sox_change": 35.66,
-    "sox_ratio": 0.36,
-    "us10y": 5.03,
-    "us10y_change": 0.0,
+    "usdkrw": 1334.1,
+    "usdkrw_change": -4.4,
+    "usdkrw_ratio": -0.33,
+    "usdkrw_ma5": 1338.32,
+    "dxy": 106.05,
+    "dxy_change": -0.32,
+    "dxy_ratio": -0.3,
+    "nasdaq": 25216.34,
+    "nasdaq_change": 187.38,
+    "nasdaq_ratio": 0.75,
+    "sox": 9830.54,
+    "sox_change": -0.73,
+    "sox_ratio": -0.01,
+    "us10y": 5.02,
+    "us10y_change": 0.01,
     "treasury_10y": 3.878,
     "spread_10y_1y": 0.17
   },
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,333.9원 / SOX +0.36%",
+        "current": "환율 1,334.1원 / SOX -0.01%",
         "status": "pass",
         "badge": "✅ 대외 안정",
         "score": 20,
-        "desc": "환율(1,333.9원 ≤ 5일선 1,338.3원) 하향 안정 및 미 반도체(+0.36%)·변동성 진정"
+        "desc": "환율(1,334.1원 ≤ 5일선 1,338.3원) 하향 안정 및 미 반도체(-0.01%)·변동성 진정"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,246.43P(+0.44%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -3,987억(5일 누적 -22,519억 순매도 이탈 지속) · 환율 1,333.9원 · PBR 1.04배(RSI 50.6) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,246.43P(+0.44%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -3,987억(5일 누적 -22,519억 순매도 이탈 지속) · 환율 1,334.1원 · PBR 1.04배(RSI 50.6) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,154P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -44.1
     },
     "dow": {
-      "price": 50421.36,
-      "change": 314.9,
-      "ratio": 0.63,
+      "price": 50488.56,
+      "change": 382.1,
+      "ratio": 0.76,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -7.9,
+      "dd52": -7.77,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -7.9
+      "ddAth": -7.77
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.29,
       "estCliDelta": -0.41,
-      "estDailyExport": 51.22,
-      "estExpGrowthPct": -1.02,
-      "nowcastFair": 7031.82,
-      "nowcastGapPct": -25.39,
+      "estDailyExport": 51.15,
+      "estExpGrowthPct": -1.15,
+      "nowcastFair": 7027.59,
+      "nowcastGapPct": -25.35,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -22,519억 / SOX +0.4%",
+          "value": "외인5일 -22,519억 / SOX -0.0%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-24 15:05",
+    "updatedAt": "2026-12-24 15:39",
     "external": {
       "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류…\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 53,
+      "toneScore": 49,
       "theme": "AI·반도체 빅테크",
       "themeCount": 26,
       "posCount": 32,
-      "negCount": 7,
-      "total": 57,
+      "negCount": 9,
+      "total": 58,
       "headlines": [
         {
           "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락",
@@ -653,15 +653,15 @@
           "score": 5
         },
         {
-          "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5",
-          "score": 4
-        },
-        {
           "title": "뉴욕 증시, 기술주 강세에 하루 만에 반등…나스닥 1.1%↑",
           "source": "KBS 뉴스",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3eHUtS0RYRXN5MFRfRFM1bHlVdURjOExyYjJTSkN0Y2M5RDRvTDBTRG1NLVhiQXlzemxjY3dhd2o0VWExMVZPT3ZNNDk0YXZWWUhjTDFDU0g5TnFnU1N3bHlXQXZxUQ?oc=5",
+          "score": 4
+        },
+        {
+          "title": "뉴욕증시 프리마켓 일제히 상승…미중 무역 휴전에 산타랠리 기대감",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13VlBObFg0Sm9nUHdmRDBnbXd6b0p3bW1jcVJKWmhXUHBsNWhRazJfRHFybG1zOEgyT09SUTFrZUx1TTNub3czUjNxMk1DS09UQ1JXQWRiNk5McUwxZm52WVRYbW9IWUk?oc=5",
           "score": 4
         }
       ]
@@ -670,13 +670,19 @@
       "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"[특징주] 삼성전자·SK하이닉스, 美 반도체주 반등에 '강세'\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 32,
+      "toneScore": 22,
       "theme": "반도체·대형주 실적",
-      "themeCount": 19,
-      "posCount": 20,
-      "negCount": 6,
-      "total": 45,
+      "themeCount": 20,
+      "posCount": 24,
+      "negCount": 11,
+      "total": 60,
       "headlines": [
+        {
+          "title": "소비자심리지수, 주가조정 등에 석 달째 하락…집값 전망은 12p 급락",
+          "source": "KB Think",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PbUw0S0ZIc09iQlBOMkkwNzh6YXRGWnNPVjVQRFNBSnltZG9JR2FkUEVkNnQzYWJoVlJmcG5NaFE5TkFIU0tfZ1dTNHN6bDY1US1jeXV1dlhBLUFGU1I3elJzWGpBTnBIRWx5bkJUbnZ1UQ?oc=5",
+          "score": -4
+        },
         {
           "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 반등에 '강세'",
           "source": "글로벌이코노믹",
@@ -700,12 +706,6 @@
           "source": "자본시장뉴스",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SbWt6Zk9maEJPNTdraFZPMGl3U29qYS1sSWt5UjZCRkZ6UDR2NlVNNWV4dWVFVVY2eC12Q0dBRDNSalZRY1pBbzlaSmMtUjNIUWNpREpVVGlRLXNzZk84NjVnTVZFaW9s?oc=5",
           "score": -3
-        },
-        {
-          "title": "삼성전자·SK하이닉스 주가 2%대 상승…코스피 반등",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwRWtrM0F1NF9UOWloaU0zVnY2QmRvZ2xpMldyQVdwQUpnY2lJYkJackp6RFpnaEJLTkctdGR5YWJsWFBhR3ZHS0M2NA?oc=5",
-          "score": 3
         }
       ]
     }
