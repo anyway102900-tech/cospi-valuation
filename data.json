@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 07:41:14",
+  "updatedAt": "2026-12-25 10:00:06",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -622,71 +622,65 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-25 07:41",
+    "updatedAt": "2026-12-25 10:00",
     "external": {
-      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류…\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
-      "tone": "호재·악재 혼조",
-      "toneClass": "mix",
-      "toneScore": 15,
+      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "tone": "호재 우위",
+      "toneClass": "pos",
+      "toneScore": 50,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 23,
-      "posCount": 10,
-      "negCount": 9,
-      "total": 44,
+      "themeCount": 27,
+      "posCount": 19,
+      "negCount": 8,
+      "total": 57,
       "headlines": [
         {
-          "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnktYU9rOUZBa0dZUUlYdjFPZno4Si1uenZ2OXF2S3ZYNnVpZml5Y0hpVWNod2FyUzQ3N3poa1c5ck9pTUhKRVJodktMYUlLc1pINURxT2dBekFi?oc=5",
-          "score": -5
-        },
-        {
-          "title": "[美증시 특징주] 엔비디아, 최근 7거래일 19% 급등…추세상승 진입 기대감",
-          "source": "미디어펜",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nSzdQZERXakQ2S3ZDVWlqQTd4R19LdVN5bXM3UkIyaXJzOVNxdHptRjEwSUcwTU5OWUZtVTRucXNLOWtWekJ4SG9JZW5ZWGNmVy1sUtIBWEFVX3lxTE5tYTBZdm5SYlJTZUlUUmN4SVd0Ymh6QTZFdWN4ZWNpSmdSYzRCYmtnYWRLYkNNRmpDN2Y3UENxWUp0T3VZTXJ0V2ZwbTZiZlVTMndTZlJUZmk?oc=5",
-          "score": 5
-        },
-        {
-          "title": "[글로벌 마켓시황] 미 증시 일제히 상승…'산타 랠리' 기대감",
-          "source": "SBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1NaGN5VUZOb3ZPU0ZOTVMwYWlyRE5YTGFBYmhEUXh1NEFSdVJmZmNjLXM0UGpoT29MeFY4X194N1otVXcxSGRrYXFVZzdpcXU3WWc3d05RODQwLWJ4aFAwUnpkN3V1WmdLOEHSAWZBVV95cUxORWY3d1RKbDlkVXNfTkd4cVVZOHh4TDdfcUFVTG9GblZfelVkekpuWFFVTVdHa2pnem11UjVqaFpJT3lrNlpsTnpQYjlwZ29FUU5ia1lqVUlHcmZQV3N0R3VyUy12dnc?oc=5",
+          "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yNnlxSUp2SmdpRktfQjRUUHJjRkdJaTVTNU1RUi1wTHpCSDh3M09lVmZCbUF4N1VQUHdPRXdadFY4dzdrOG1fN2R2b2RCMEZnbVJUbWdaclJ6ZEJHVUgxN1AydjRjWjg?oc=5",
           "score": 4
         },
         {
-          "title": "엔비디아, 성탄절 앞두고 이틀 연속 반등…AI 반도체 투자심리 회복 주목",
-          "source": "제민일보",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRV2hiNWxOOUxLTy1pYmgyZ1lwQTlrS1hZTmtFZkdNOEExLVRTNnJXVmVrSGt3TVU5YVRTTmtHMEE2dzRjZ1NQWXJ2SlZhcm91eWJTeTlTRGcwR0RLa0NHYWpWbm1kcHM?oc=5",
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
           "score": 4
         },
         {
-          "title": "도널드 트럼프, 연준 금리인상 후 2.3조 달러 증시 충격 탓",
-          "source": "BeInCrypto",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IeEYyVlNQYXZOZTJ6Z1dJWE9BRmtRMGg2U1FwS0FlcFhwQ2k0eE0taFRROGNrdkhCMkV1TjV3M0MzYVh4TkQwRGNCbXVxd0lEUzlNWmxGZnJaTE9jZG5GS20teTFkMFFLSXJaZQ?oc=5",
-          "score": -3
+          "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2SGNySjBCU0dWUExUNTBGaHJUekVUWGlkcGxOMERHbzlLWC0zRnBwT1RVc0pFdWR0eFczbEwzUXhYamhpTlUwUHVfQWZGYU41b3JkTDdCX2pubjdFam4ta1dmZHRkNEFaVWRXdnlOOW5Md1dhSkE?oc=5",
+          "score": 4
+        },
+        {
+          "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
+          "source": "연합인포맥스",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mbk1hQlQ1YzNtQzM4YjNUeEVEN2tkc0s5UE9nSDdseDNta0YwRkl1S3R5QnprS1VKZm5CV3VVeVdYMEdQNEdHNGg5eWkySGpZT1l6NnNzZHowRWstbHJjNjN4X1o3WnRyOWlJMExZNVI?oc=5",
+          "score": 4
+        },
+        {
+          "title": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감",
+          "source": "KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5",
+          "score": 4
         }
       ]
     },
     "internal": {
-      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[마감] 코스피, 美·中 무역휴전 연장에 0.44% 상승…기관 홀로 ’사자’ By 알…\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 40,
-      "theme": "외국인·기관 수급",
-      "themeCount": 20,
-      "posCount": 19,
-      "negCount": 5,
-      "total": 44,
+      "toneScore": 43,
+      "theme": "반도체·대형주 실적",
+      "themeCount": 12,
+      "posCount": 16,
+      "negCount": 3,
+      "total": 40,
       "headlines": [
         {
-          "title": "[마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세",
-          "source": "자본시장뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaF8zTUJUdURWX08tMk5wV0JOcDFwamZIUUd3Y083VnR3NXdXZmZRcElOc0tfd0xWTTE1VUo0cXQ1R3FidjNTbzl2VERDLVBRcGdhOEV2NGJxbjRsa1FoRG1uOGdXNERW?oc=5",
-          "score": 3
-        },
-        {
-          "title": "[마감] 코스피, 美·中 무역휴전 연장에 0.44% 상승…기관 홀로 ’사자’ By 알파경제 alphabiz",
-          "source": "Investing.com 한국어",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aaHlPNWpjeUQ3dGthbzdEakN6M0dQZFQzQTVYR3VYY1pFTnNWSE1qeGVwWndNNm0yN3FUMTl3ZlNEUFFwd3ljdGpiUFg2SlZYTUdiTDNTOVVMSzYyZnQzamxDRWFaMF96ZUlCcmZXUDY?oc=5",
+          "title": "코스피 5246.43 이틀째 상승…기관 1.5조 순매수, 장중 오름폭은 반납",
+          "source": "ISSUE ON (이슈온)",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NVTlhUlNOTnh0NWJpa05UV3dPbmJnRTA0U3ZNeVRGT0lRMlNiSW1aa3pHYnVNOVplb3R5ZFBseFQtT1MzdFoyRkRHNzIzYTBuY3VTeWtrcW9kZTVHVEdPZ3NMQ1o1bmRQZEpB?oc=5",
           "score": 3
         },
         {
@@ -705,6 +699,12 @@
           "title": "[증시 마감] 코스피 0.44% 올라 5,246.43 마감… 현대모비스·현대차 강세",
           "source": "CEO Economy",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45LUhyZ3ZtYnluaTBRQU9sMmp5alkxdHhPV25aeS1ueVpRNzNuMVAxSDlZQUYzZXR5SExqeHIxVlUtbk1nNVRmTXE0c3pLXzlMQjQ5X2x1UUVUZVFpd2tNSmhvZw?oc=5",
+          "score": 2
+        },
+        {
+          "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外",
+          "source": "연합뉴스TV",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
           "score": 2
         }
       ]
