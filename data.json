@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 01:10:56",
+  "updatedAt": "2026-12-25 07:40:16",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -23,10 +23,10 @@
     "spread": -0.01,
     "treasury_3y": 3.682,
     "treasury_1y": 3.695,
-    "usdkrw": 1333.9,
-    "usdkrw_change": -4.6,
-    "usdkrw_ratio": -0.34,
-    "usdkrw_ma5": 1338.28,
+    "usdkrw": 1337.0,
+    "usdkrw_change": -1.5,
+    "usdkrw_ratio": -0.11,
+    "usdkrw_ma5": 1338.9,
     "dxy": 106.06,
     "dxy_change": -0.31,
     "dxy_ratio": -0.29,
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,333.9원 / SOX -0.90%",
+        "current": "환율 1,337.0원 / SOX -0.90%",
         "status": "partial",
         "badge": "⏳ 진정 진행중",
         "score": 12,
-        "desc": "환율(1,333.9원) 진정세이나 VIX(14.8)·미 반도체(-0.90%) 추가 안정 확인 필요"
+        "desc": "환율(1,337.0원) 진정세이나 VIX(14.8)·미 반도체(-0.90%) 추가 안정 확인 필요"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,246.43P(+0.44%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -3,987억(5일 누적 -22,258억 순매도 이탈 지속) · 환율 1,333.9원 · PBR 1.04배(RSI 50.6) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,246.43P(+0.44%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -3,987억(5일 누적 -22,258억 순매도 이탈 지속) · 환율 1,337.0원 · PBR 1.04배(RSI 50.6) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,154P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-25 01:10",
+    "updatedAt": "2026-12-25 07:40",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류…\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
+      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류…\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 40,
+      "toneScore": 47,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 26,
-      "posCount": 24,
-      "negCount": 10,
-      "total": 56,
+      "themeCount": 29,
+      "posCount": 23,
+      "negCount": 9,
+      "total": 58,
       "headlines": [
         {
           "title": "뉴욕증시 개장 전 특징주...엔비디아 등 반도체주 약세…미중 무역 휴전 연장에 희토류株 급락",
@@ -641,10 +641,10 @@
           "score": -5
         },
         {
-          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
-          "source": "연합뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
-          "score": 4
+          "title": "[美증시 특징주] 엔비디아, 최근 7거래일 19% 급등…추세상승 진입 기대감",
+          "source": "미디어펜",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nSzdQZERXakQ2S3ZDVWlqQTd4R19LdVN5bXM3UkIyaXJzOVNxdHptRjEwSUcwTU5OWUZtVTRucXNLOWtWekJ4SG9JZW5ZWGNmVy1sUtIBWEFVX3lxTE5tYTBZdm5SYlJTZUlUUmN4SVd0Ymh6QTZFdWN4ZWNpSmdSYzRCYmtnYWRLYkNNRmpDN2Y3UENxWUp0T3VZTXJ0V2ZwbTZiZlVTMndTZlJUZmk?oc=5",
+          "score": 5
         },
         {
           "title": "뉴욕증시 3대 지수 상승 마감…’산타랠리’ 기대감",
@@ -653,34 +653,40 @@
           "score": 4
         },
         {
-          "title": "[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세",
-          "source": "연합인포맥스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Mbk1hQlQ1YzNtQzM4YjNUeEVEN2tkc0s5UE9nSDdseDNta0YwRkl1S3R5QnprS1VKZm5CV3VVeVdYMEdQNEdHNGg5eWkySGpZT1l6NnNzZHowRWstbHJjNjN4X1o3WnRyOWlJMExZNVI?oc=5",
+          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+          "source": "연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5",
           "score": 4
         },
         {
-          "title": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감",
-          "source": "KBS 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1WTBxb3BqbTZrNHlOeE1IeS1rbHlXbnItT05BWkpzQ1NGNkxvVUQ3LUxGaElWVGpVb2hxdng5eWtXaTNVTGlMOTNfT211Y1JDM3FMWTY3SFNUQ1k?oc=5",
+          "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2SGNySjBCU0dWUExUNTBGaHJUekVUWGlkcGxOMERHbzlLWC0zRnBwT1RVc0pFdWR0eFczbEwzUXhYamhpTlUwUHVfQWZGYU41b3JkTDdCX2pubjdFam4ta1dmZHRkNEFaVWRXdnlOOW5Md1dhSkE?oc=5",
           "score": 4
         }
       ]
     },
     "internal": {
-      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
+      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[마감] 코스피, 美·中 무역휴전 연장에 0.44% 상승…기관 홀로 ’사자’ By 알…\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 27,
+      "toneScore": 39,
       "theme": "외국인·기관 수급",
-      "themeCount": 22,
-      "posCount": 21,
-      "negCount": 9,
-      "total": 52,
+      "themeCount": 19,
+      "posCount": 18,
+      "negCount": 5,
+      "total": 43,
       "headlines": [
         {
-          "title": "코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjS1RFajZnd3dpNEpYak9YNXVpcG10SW9TNUcydGxYYm5pSXNLN2ZJaktabHo5ZTFwZHRzYkIyb3BwRzNHLU94alBGdkJYdw?oc=5",
+          "title": "[마감시황] 코스피 이틀째 상승…현대차그룹·로봇주 강세",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yaF8zTUJUdURWX08tMk5wV0JOcDFwamZIUUd3Y083VnR3NXdXZmZRcElOc0tfd0xWTTE1VUo0cXQ1R3FidjNTbzl2VERDLVBRcGdhOEV2NGJxbjRsa1FoRG1uOGdXNERW?oc=5",
+          "score": 3
+        },
+        {
+          "title": "[마감] 코스피, 美·中 무역휴전 연장에 0.44% 상승…기관 홀로 ’사자’ By 알파경제 alphabiz",
+          "source": "Investing.com 한국어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1aaHlPNWpjeUQ3dGthbzdEakN6M0dQZFQzQTVYR3VYY1pFTnNWSE1qeGVwWndNNm0yN3FUMTl3ZlNEUFFwd3ljdGpiUFg2SlZYTUdiTDNTOVVMSzYyZnQzamxDRWFaMF96ZUlCcmZXUDY?oc=5",
           "score": 3
         },
         {
@@ -699,12 +705,6 @@
           "title": "[증시 마감] 코스피 0.44% 올라 5,246.43 마감… 현대모비스·현대차 강세",
           "source": "CEO Economy",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45LUhyZ3ZtYnluaTBRQU9sMmp5alkxdHhPV25aeS1ueVpRNzNuMVAxSDlZQUYzZXR5SExqeHIxVlUtbk1nNVRmTXE0c3pLXzlMQjQ5X2x1UUVUZVFpd2tNSmhvZw?oc=5",
-          "score": 2
-        },
-        {
-          "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
           "score": 2
         }
       ]
