@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 10:00:06",
+  "updatedAt": "2026-12-25 15:07:40",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -23,10 +23,10 @@
     "spread": -0.01,
     "treasury_3y": 3.682,
     "treasury_1y": 3.695,
-    "usdkrw": 1337.0,
-    "usdkrw_change": -1.5,
-    "usdkrw_ratio": -0.11,
-    "usdkrw_ma5": 1338.9,
+    "usdkrw": 1339.5,
+    "usdkrw_change": 1.0,
+    "usdkrw_ratio": 0.07,
+    "usdkrw_ma5": 1339.4,
     "dxy": 106.06,
     "dxy_change": -0.31,
     "dxy_ratio": -0.29,
@@ -56,9 +56,9 @@
     "programNetBuy": 3089
   },
   "buyStrategy": {
-    "totalScore": 52,
+    "totalScore": 44,
     "passCount": 2,
-    "partialCount": 1,
+    "partialCount": 0,
     "verdict": "🟡 20일선 안착 · 선행지표 전환 대기 (1차 정찰 35%)",
     "verdictColor": "orange",
     "stockWeight": 35,
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,337.0원 / SOX -0.90%",
-        "status": "partial",
-        "badge": "⏳ 진정 진행중",
-        "score": 12,
-        "desc": "환율(1,337.0원) 진정세이나 VIX(14.8)·미 반도체(-0.90%) 추가 안정 확인 필요"
+        "current": "환율 1,339.5원 / SOX -0.90%",
+        "status": "fail",
+        "badge": "❌ 대외 경계",
+        "score": 4,
+        "desc": "환율 1,339.5원 · VIX 14.8 · 미 반도체 -0.90% — 글로벌 변동성 경계 구간"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,246.43P(+0.44%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -3,987억(5일 누적 -22,258억 순매도 이탈 지속) · 환율 1,337.0원 · PBR 1.04배(RSI 50.6) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,246.43P(+0.44%)로 20일선(5,209P) 위 회복(이격도 100.7%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -3,987억(5일 누적 -22,258억 순매도 이탈 지속) · 환율 1,339.5원 · PBR 1.04배(RSI 50.6) | 📊 적정가(7,088P) 대비 26.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 1차 관문 통과 (20일선 안착 · 3개월 전고점 돌파 대기) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,154P) 돌파 전까지는 통합 권장 비중 【주식 35% : 현금 65%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -622,16 +622,16 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-25 10:00",
+    "updatedAt": "2026-12-25 15:07",
     "external": {
       "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[뉴욕증시] 반도체 빼고 산타 랠리…3대 지수 이틀째 동반 강세\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 50,
+      "toneScore": 47,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 27,
-      "posCount": 19,
-      "negCount": 8,
+      "themeCount": 28,
+      "posCount": 20,
+      "negCount": 9,
       "total": 57,
       "headlines": [
         {
@@ -667,16 +667,28 @@
       ]
     },
     "internal": {
-      "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
+      "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"“산타는 언제쯤 올까”…고점 대비 반토막 난 삼성전자·SK하이닉스\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 43,
+      "toneScore": 60,
       "theme": "반도체·대형주 실적",
-      "themeCount": 12,
-      "posCount": 16,
-      "negCount": 3,
-      "total": 40,
+      "themeCount": 13,
+      "posCount": 17,
+      "negCount": 2,
+      "total": 42,
       "headlines": [
+        {
+          "title": "뉴욕증시, 미중 무역 휴전 연장에 상승 마감…‘산타랠리’ 기대감",
+          "source": "동아일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zT3BXZTFqMHFOelBYdHhLY09Lakl3LWtsQVU3bUNCQk8tY01BMFNiYXVqSjZsa216a0h5djRwZGRsTGFiak1vWVljVTYzNTQ0Tkt5WFB1bW5SLTV5eFVVTjh4MktYN0dLNXR5N245Y3pHdXfSAWZBVV95cUxOdV9EUFBnSm1BbGJDazVfUmVPbm0zakVTczlWN3l4WnBhSm9xNF9hakxTTDk2WWRUTVZiY0hPWk9ESER6SXhjam44RGU0Z09Od19IME45MmFFbEdMMnBabzNaTm4tRXc?oc=5",
+          "score": 4
+        },
+        {
+          "title": "다우 5만539·S&P500 7,430 동반 상승…미·중 무역휴전 6개월 연장에 성탄절 산타랠리 시동",
+          "source": "https://www.newscenterkorea.com/",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tNVlMdGNzTThXWGxZZTVsS0NQUVpqQm9ra2FiYW9mVmJlcXA0eS1UZGFZQmg0TlFKTENmWnVvTU8zYjYyUkljS2Q5b2Z2aDl0V0xLUkMxYzNMSHotX3lZQ3R5Qy0yb0hfZ2dzdWlwR0RRUQ?oc=5",
+          "score": 3
+        },
         {
           "title": "코스피 5246.43 이틀째 상승…기관 1.5조 순매수, 장중 오름폭은 반납",
           "source": "ISSUE ON (이슈온)",
@@ -690,21 +702,9 @@
           "score": -3
         },
         {
-          "title": "삼성전자·SK하이닉스 주가 2%대 상승…코스피 반등",
-          "source": "재경일보",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwRWtrM0F1NF9UOWloaU0zVnY2QmRvZ2xpMldyQVdwQUpnY2lJYkJackp6RFpnaEJLTkctdGR5YWJsWFBhR3ZHS0M2NA?oc=5",
-          "score": 3
-        },
-        {
           "title": "[증시 마감] 코스피 0.44% 올라 5,246.43 마감… 현대모비스·현대차 강세",
           "source": "CEO Economy",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45LUhyZ3ZtYnluaTBRQU9sMmp5alkxdHhPV25aeS1ueVpRNzNuMVAxSDlZQUYzZXR5SExqeHIxVlUtbk1nNVRmTXE0c3pLXzlMQjQ5X2x1UUVUZVFpd2tNSmhvZw?oc=5",
-          "score": 2
-        },
-        {
-          "title": "[포인트뉴스] 외국인 매도에 발목…산타랠리 기대 못 미친 코스피 外",
-          "source": "연합뉴스TV",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Y0ZYUzAwellRS0xqczM5dXd2eGZxR3hoTlZhRjk2VW5SZmpZUGZybzBaQno5VnFsMVljaDgzVDRHa2htZ096ZjZzTEFITWllbTVOamtCeHZzZ3BwZzFUVTlSaU1COXM?oc=5",
           "score": 2
         }
       ]
