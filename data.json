@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 01:10:56",
+  "updatedAt": "2026-12-26 07:16:44",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-26 01:10",
+    "updatedAt": "2026-12-26 07:16",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"반도체주 투매에 코스피 외국인 비중 37.27%…8개월 만에 최저\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 64,
+      "toneScore": 21,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 24,
-      "posCount": 18,
-      "negCount": 5,
-      "total": 56,
+      "themeCount": 26,
+      "posCount": 12,
+      "negCount": 8,
+      "total": 57,
       "headlines": [
         {
           "title": "[머니플로우] 앤트로픽 급등에 서학개미도 한주간 3천억원 순매수",
@@ -641,48 +641,42 @@
           "score": 5
         },
         {
-          "title": "[해외시황] 뉴욕증시, 산타랠리 기대감에 '상승'…나스닥 0.63%↑",
-          "source": "프라임경제",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SOFJXNFc2b29nRlhlSEtaUkdGelFBZkRjRDNRZWhxRWJwcmk3OE9zTjlLdEI5SjdWNko1VFFrNkRRTGpKQ1Jpbm1lMjRtTDZHRERwVEJYUHo1TDNIa0hkelBRUnBoRHI3c0xRVVdDdVZaZw?oc=5",
-          "score": 4
+          "title": "반도체주 투매에 코스피 외국인 비중 37.27%…8개월 만에 최저",
+          "source": "뉴스로드",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56a0N4WHVTV2xrYUh6NURVUnZ5bUtrel9HQTFXN01aeGRfdHJjZE9MY0V6d293VWYxZDRWYW1WcFN3MTZxd0phZ3J1SXJiM1ZhOXluSHQxMHgtWFRSYzY3NEN0ZXhzbjFmZEd30gFvQVVfeXFMUGt1eEl3ek1iUFRPWTJkZ2J1c2JpTkhsbEtpLUx5cWZCTWRnZ1JpM3Q0R1lQeHhKQmZCeXF3MEZHVll5Z1FaVXVEZ0htLTcxb0pOREJfOE5fYUVZZ1FrcHdqQzFzMndOVXZvLUlBMF9Z?oc=5",
+          "score": -4
         },
         {
-          "title": "뉴욕증시, 산타 랠리 기대에 일제히 상승…다우 0.86%↑",
-          "source": "산경투데이",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNTC1NeWdRTHo1MThSNVh6VE5CNXZ5ck5Zc3RlakdvVVc2WWtVWXNuUURMNTlQRW5UdW9EbWtBaTdmMG9NblhiVEdzNG81bWdIVzZGdS1xZDBBQktiMUtWWFl5ZmFJeHR2Q3lONHJ0SHTSAXRBVV95cUxNRlkxeTRzMS1kREZZUnV3NUVMSGg2b2x4REV2SFFPWFdyczRwSlFwMWR0VG8xVXdTVnplV0FDNktwMzUzc1R5SWJMSVpqT3M3cl9BLW8xQWljaVF3MThnMFJNa05vUzVudDVtRmJrbHR1RTJUbQ?oc=5",
-          "score": 4
-        },
-        {
-          "title": "뉴욕 증시 '산타 랠리' 시작...연말연시 상승장 기대감 고조",
-          "source": "YTN",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2SGNySjBCU0dWUExUNTBGaHJUekVUWGlkcGxOMERHbzlLWC0zRnBwT1RVc0pFdWR0eFczbEwzUXhYamhpTlUwUHVfQWZGYU41b3JkTDdCX2pubjdFam4ta1dmZHRkNEFaVWRXdnlOOW5Md1dhSkE?oc=5",
-          "score": 4
-        },
-        {
-          "title": "[뉴스프레소] 뉴욕증시, PCE 3년래 최고에도 반등 성공… 마이클버리 다시 콜옵션?",
-          "source": "머니투데이",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aWkVvYlhtVVBYTWVWM1lPMzJiZkc1bEdaOFpEX21LVzB3SHpPVkhOZVEya2RVYldMSjgyZ0ZHRGFRV0ttcHJlUTFwa3dNTFJlazNSdXlYNzhLVjRTNHdlaTlJQW1CeFFG0gFuQVVfeXFMTnNWejBUSlJoQl9TcV9UQ3ZBeTVYbUhkYnVCeEpWSGdOSkdvQUh1Nk9CWkxZYmx2cHVsN3BvTTlwdThReWtkOXhoRl9lcFRpT1ZIb2R0Z2hCVDQxVG9Lbkg5Y2MyQTlhdy11VWkxenc?oc=5",
+          "title": "[뉴욕증시 전망] 연말 산타랠리 기대감…연준 의사록·AI 기술주 촉각",
+          "source": "더페어",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TYWFDWnVzcUlJOG1Nd19RODN6YVYwSFRFSm1MLW9rTHNuMlpnSTJqdjNRWl83SjhxYnNkMFZRNnFmNVNzWmYzaENucXdOY0hJNUUxbE1ITXNFSG9CVHBBYmxzRFlKVS1wXzRMN2JTWTLSAXRBVV95cUxNVmJGQWxJTjRsalIzdE5PLVJGUmpEX2ZISlA2emM5a2NQTTRCVUY2dmNwbTBub1g2UjAxLU05NVBiOC1xNTdTZ2ZDUUd6N1NwS0lWeXBRV1l1U3NURUt0ak4zMzNrR3g4SE5tX21DQ0Z0ZC1Jdg?oc=5",
           "score": 3
+        },
+        {
+          "title": "미국 증시 산타랠리 첫날 상승, S&P500 7430·다우 5만539…미중 휴전 연장에 웃었다",
+          "source": "제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YaWJyel9kTklQRUdlbzlnQkF3bU12NFQ4X1RHQS15R290cVoxRDdFRWdVX2R3Nl8xMmtzcnRSSndWS0QxdU82UWhjX2U2cnFRUzEtZHppcmRMR0lzd09hSHJfZFJ3Yzg?oc=5",
+          "score": 3
+        },
+        {
+          "title": "[2026 증시 실록] 10월호 해외편 | 나스닥 5.3% 하락…AI 투자비를 둘러싼 월가의 현금흐름 전쟁",
+          "source": "https://www.theconnectmoney.com/",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oYVZqVDNadU1BclBvRWVpY0puMzA5RjdJT05WSFBDVW1zcjlnbW1DTFdPRU4wRW1tRW1tcTdDejd3d3Y4MTlRX1Z3ei1hOHRNbVZVNEw1SEVONDRZaEVZcg?oc=5",
+          "score": -3
         }
       ]
     },
     "internal": {
-      "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"[속보] 삼성전자·SK하이닉스 장전 NXT서 급등…삼성전기·SK스퀘어도 두 자릿수 상…\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
-      "tone": "호재·악재 혼조",
-      "toneClass": "mix",
-      "toneScore": -8,
+      "line": "🔴 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"[오늘의 경제뉴스] 美 증시는 연말 ‘산타랠리’ 기대…코스피는 '반도체 규제' 복병\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
+      "tone": "악재 우위",
+      "toneClass": "neg",
+      "toneScore": -71,
       "theme": "반도체·대형주 실적",
-      "themeCount": 25,
-      "posCount": 9,
-      "negCount": 15,
-      "total": 44,
+      "themeCount": 20,
+      "posCount": 2,
+      "negCount": 19,
+      "total": 41,
       "headlines": [
-        {
-          "title": "[속보] 삼성전자·SK하이닉스 장전 NXT서 급등…삼성전기·SK스퀘어도 두 자릿수 상승률, 젠슨 황 복귀 영향 주목",
-          "source": "CBC뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oU0hxdEVVNlUxRXotUjFYMnBjMmZzV19yVkdDdGNiRFpKZHd5V01NV2h6ZEdvSHd2czMtdUhkamFLd3hvXzF1Sk5Da3FiaUtqRG1sSGwxSG1YQmRyX2R2cW9HQQ?oc=5",
-          "score": 4
-        },
         {
           "title": "외국인 ‘팔자’에 코스피 보유 비중 8개월 만에 최저",
           "source": "헤럴드경제",
@@ -690,22 +684,28 @@
           "score": -3
         },
         {
-          "title": "다우 5만539·S&P500 7,430 동반 상승…미·중 무역휴전 6개월 연장에 성탄절 산타랠리 시동",
-          "source": "https://www.newscenterkorea.com/",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0tNVlMdGNzTThXWGxZZTVsS0NQUVpqQm9ra2FiYW9mVmJlcXA0eS1UZGFZQmg0TlFKTENmWnVvTU8zYjYyUkljS2Q5b2Z2aDl0V0xLUkMxYzNMSHotX3lZQ3R5Qy0yb0hfZ2dzdWlwR0RRUQ?oc=5",
-          "score": 3
-        },
-        {
-          "title": "국민연금, 급등장에 풀었던 빗장 다시 건다…내 노후자금엔 득일까 [증시는 왜]",
-          "source": "파이낸셜뉴스",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TUpaOGRXU2pXRHR3a25PUDVfd2tBcEJxWnRJeUNUTUdZd2I1T2F1RE1QdHUzTndKV2pQb3plMTNiQ3Q0eUJzUHZsQ25UREV1T0hjRW0xR3IyQQ?oc=5",
-          "score": 3
+          "title": "코스피 외국인 순매도 행렬...보유비중 4월이래 최저",
+          "source": "YTN",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pZF9IQjdoZUljX01uczVWVzNJcWd2ZXoyMGJ3V1hLMVVYUmhwemhJbWpzUHhIVVF0MFVDSEtMemVhZDlVR0J2Z3UtUDgtVi12ZWJpWFQ2OWxuZVEyeFBURFZsOTNhMmYzQ3ZvM0FkWQ?oc=5",
+          "score": -3
         },
         {
           "title": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
           "source": "전자신문",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlN2VuRnBiNGExWFZnMjlnMXhXRFVpZGtzMy1Lb253Uzg2ODlmbVZvTjhWSjNadWtwQVZMU0pqRWFkbzBHRmxkOHVVQnhzZw?oc=5",
           "score": -3
+        },
+        {
+          "title": "[오늘의 경제뉴스] 美 증시는 연말 ‘산타랠리’ 기대…코스피는 '반도체 규제' 복병",
+          "source": "뉴스버스",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uWjNGb1QxV2FlOFlIZ2g4ck1ybU90eXVHdXlPNlhIOXRtNVNCZlFHNy1rZmZ3LXFTSEc5QU1OYzdvRERpektlTjg0VHV2RWZoM0VOcXNYclBQT1BxMmhUSldibjJDRXA3eFHSAW5BVV95cUxPaWtZWk5DM3R5UFdsT0pod0ZPLU5idDIzVE5iR1hpV3hwZUgxTE84b1I5RG14dFktT1JwaUJPdVAzMWJ0ZkFhaWpLZVV6VlB6RXAtMFl2RzRfaTZod3Q4YjVLZGJnX1RoVEVRUFVidw?oc=5",
+          "score": 3
+        },
+        {
+          "title": "[마켓] 외국인 올해 232조 순매도…JP모건 코스피 전망 하향",
+          "source": "자본시장뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zSFZPWHBBVVlSSjA0VHZ4cmRIanpLcXNFME1WWl9zSHFHYVJrdVdJODlTMVlBRi1SR1drNXJIblZnV202ck8zckRLdm5wYTVlWkZkUGdTRDNHRDA4bkxYbkNtMmVCTzMz?oc=5",
+          "score": -2
         }
       ]
     }
