@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 01:10:51",
+  "updatedAt": "2026-12-27 07:12:49",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "down",
   "zone": "undervalued",
@@ -622,34 +622,28 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-27 01:10",
+    "updatedAt": "2026-12-27 07:12",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변…\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
+      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"엔비디아, 고점 대비 41% 급락…오픈AI·앤트로픽에 도전장\" ➔ 반도체 업황 기대가 국내 대형 반도체주에 직접 호재.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 28,
+      "toneScore": 20,
       "theme": "AI·반도체 빅테크",
       "themeCount": 24,
-      "posCount": 15,
+      "posCount": 13,
       "negCount": 10,
-      "total": 57,
+      "total": 56,
       "headlines": [
         {
           "title": "[주간 월가 레이더] S&P500 7430선 회복⋯연준 의사록, 연말 랠리 가른다",
           "source": "포커스온경제",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vYmtiR3hVSWU5S28wbE5tVFFyTVBzSkJNSXI2dnBOem83XzhEWFZJNHFOUzlGcl9UNDMzRnI2QzRTNHNXU1prR1JJRFpGUFVadGNzUDRZNDh0VEJWbHhZ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zYVRabEVnVlRaQWxuVy1FN05Sa05zN0gzVWRXbjFHWFVRSUpzMC13QktOSDd2Q3NIeElHXzBHZllEbTV0MlNhWUJUNkJLQzliNE82cFozZXkyOVdxMG5yMw?oc=5",
           "score": 4
         },
         {
           "title": "주가는 웃는데 채권시장은 경고음…경기침체 신호인가",
           "source": "뉴시스",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sWTJuZDRVajcwQzdBMnZEc21PM2FnOTJzWmg0OUhwN0hGeHpmYmZRdDBtVThPem0xcUdOSWhZcjhEZjdqLWZDeXpQVWVvNWM5cVBacTFoSzMybG5BcFkwX9IBeEFVX3lxTE9ZVFJid3pMemptaDBmOHQ3eThReEJ3azNRUmV1dFJvbUk0N05LbVpKYzQ0Qk9KTUtScDNid1pUWHFvRzZLa1U4Ymxib25JUU9CNWVVTFJabnhuMnlzRnV6SzJMR1h4dFVXNENBRnZYWm5kcWt4Q2JMbw?oc=5",
-          "score": -3
-        },
-        {
-          "title": "“올해만 세 차례 인상” 기준금리 긴축 기조 뚜렷…내년 물가·美금리·AI 불확실성 변수로",
-          "source": "헤럴드경제",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4OEFBLUVKUktQN2VZTjhoQ3lpczJFajZlVFhScGJXZlZtVVFnM3daM1hjcVNQU3JucVktLWNBaDBjMEJnaXVFZVllNjhNQ1VfMDJZN3Rn?oc=5",
           "score": -3
         },
         {
@@ -663,6 +657,12 @@
           "source": "블록미디어",
           "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5bkZPREpFTzRhcHl0Tk4yT2JGRXMtcDlGa3JwSEZ5ay14WVZtNGd5Qklwei1LZmI1WjhjaEVISXlSSVFEY0g2bXZmX0h5TF9lMmRLNVVRNWg?oc=5",
           "score": -3
+        },
+        {
+          "title": "뉴욕증시, 연말 산타 랠리 이어갈까...FOMC 의사록·AI 칩 규제법 주목",
+          "source": "M이코노미뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xaVpMZDZVQlU3NF95aENkT3VuNlRqT3dHT3p0SlV6T092YU04YWg5WWhUYjYzaHp0blJ3LVFFLW9sTnAwbjU2cEp3TXNVZ0lwWWw1TERwd3VadmRQUVNjYUFHUFN4S1U?oc=5",
+          "score": 2
         }
       ]
     },
@@ -670,13 +670,19 @@
       "line": "🔴 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"[연말기획/2026 증시] 코스피 9000 환호…반도체 호황에도 급락\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -51,
+      "toneScore": -44,
       "theme": "반도체·대형주 실적",
-      "themeCount": 22,
-      "posCount": 4,
-      "negCount": 16,
-      "total": 42,
+      "themeCount": 21,
+      "posCount": 6,
+      "negCount": 12,
+      "total": 43,
       "headlines": [
+        {
+          "title": "“집 담보로 1억2000만 원 넣었다 반토막”… FT가 본 ‘한국 증시 광풍’",
+          "source": "문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQmd0TFMzMmVfdUxPMVRDZkxRSDhzYk1BTFQ3NEktSDlmNjFSamxwR3Q2TW1RNmJuTGRHNVBCZS1SN0RIcnpreUJ0Q1htN3hQ?oc=5",
+          "score": -3
+        },
         {
           "title": "[연말기획/2026 증시] 코스피 9000 환호…반도체 호황에도 급락",
           "source": "자본시장뉴스",
@@ -696,16 +702,10 @@
           "score": -3
         },
         {
-          "title": "외인 '팔자' 지속…코스피 보유 비중 8개월 만에 최저",
-          "source": "전자신문",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlN2VuRnBiNGExWFZnMjlnMXhXRFVpZGtzMy1Lb253Uzg2ODlmbVZvTjhWSjNadWtwQVZMU0pqRWFkbzBHRmxkOHVVQnhzZw?oc=5",
+          "title": "외국인 '팔자' 행진에…코스피 보유 비중 8개월 만에 최저",
+          "source": "뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRHVtNFRhRG1sNWVpVkhqQXh1cHdjMjM0QWZ5ZG8tekNHMXl0X0hvUW5hZnpfMEltc2M3ODFjdzBaWTdsRlBlUG8tVkl3ZVpVaUg0Mng3NVJlSVVhaWJ4btIBeEFVX3lxTE5nTDdoTk9nZUp4YXhCVHY3SVUtWFBpdUpWU2VxUWU5a1ljR2ZNeTBfRUFiclVtSjdXS2Z5OTJOVDJIRDFQX1Yya0oxclZWRWVVLUw5UmZLMUNSWmk4UFZmRGhVSnYxM0w1cXo3ekhIWHRKWUlQUk0xSA?oc=5",
           "score": -3
-        },
-        {
-          "title": "미·중 반도체 갈등 재점화…코스피 연말 랠리 시험대",
-          "source": "경북매일",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EOGx4R3Vjc0txTDVFR1VjaUIyeEctNVE3YXZITkplWjhvSktDVGlickdyOF9QbHlNMmMzWGZTM3NzdHRwVWJudExzc1p3SVlFVmVhNkRYRW9GUQ?oc=5",
-          "score": 2
         }
       ]
     }
