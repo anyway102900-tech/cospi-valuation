@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 18:09:13",
+  "updatedAt": "2026-12-28 18:57:09",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "flat",
   "zone": "adjustment",
@@ -13,8 +13,8 @@
     "pbr": 1.01,
     "div_yield": 1.24,
     "yield_gap": 8.21,
-    "vkospi": 15.9,
-    "vkospi_change": 1.09,
+    "vkospi": 15.7,
+    "vkospi_change": 0.85,
     "vkospi_peaked": true,
     "foreign_flow": 5294,
     "institution_flow": 17233,
@@ -23,19 +23,19 @@
     "spread": -0.1,
     "treasury_3y": 3.555,
     "treasury_1y": 3.66,
-    "usdkrw": 1339.6,
-    "usdkrw_change": -0.4,
-    "usdkrw_ratio": -0.03,
-    "usdkrw_ma5": 1338.42,
-    "dxy": 106.45,
-    "dxy_change": 0.39,
-    "dxy_ratio": 0.37,
-    "nasdaq": 25005.97,
-    "nasdaq_change": -181.18,
-    "nasdaq_ratio": -0.72,
-    "sox": 9665.64,
-    "sox_change": -77.61,
-    "sox_ratio": -0.8,
+    "usdkrw": 1339.2,
+    "usdkrw_change": -0.8,
+    "usdkrw_ratio": -0.06,
+    "usdkrw_ma5": 1338.34,
+    "dxy": 106.46,
+    "dxy_change": 0.4,
+    "dxy_ratio": 0.38,
+    "nasdaq": 25047.06,
+    "nasdaq_change": -140.09,
+    "nasdaq_ratio": -0.56,
+    "sox": 9713.46,
+    "sox_change": -29.79,
+    "sox_ratio": -0.31,
     "us10y": 5.04,
     "us10y_change": 0.01,
     "treasury_10y": 3.642,
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,339.6원 / SOX -0.80%",
+        "current": "환율 1,339.2원 / SOX -0.31%",
         "status": "fail",
         "badge": "❌ 대외 경계",
         "score": 4,
-        "desc": "환율 1,339.6원 · VIX 15.9 · 미 반도체 -0.80% — 글로벌 변동성 경계 구간"
+        "desc": "환율 1,339.2원 · VIX 15.7 · 미 반도체 -0.31% — 글로벌 변동성 경계 구간"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,139.09P(-2.05%)로 20일선(5,220P) 아래 역배열(이격도 98.5%)에서 하방 압력이 이어지는 조정 구간이며, 외국인 당일 +5,294억(5일 누적 -13,884억 순매도 이탈 지속) · 환율 1,339.6원 · PBR 1.01배(RSI 47.2) | 📊 적정가(7,085P) 대비 27.5% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,139.09P(-2.05%)로 20일선(5,220P) 아래 역배열(이격도 98.5%)에서 하방 압력이 이어지는 조정 구간이며, 외국인 당일 +5,294억(5일 누적 -13,884억 순매도 이탈 지속) · 환율 1,339.2원 · PBR 1.01배(RSI 47.2) | 📊 적정가(7,085P) 대비 27.5% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🔴 차트 하락장 유지 & 선행지표 저점 미확인 — 가격 저평가만 믿은 예측 매수를 금하고(보유분 투매는 자제), 선행지표 턴어라운드 + 20일선 3일 안착 확인 전까지 통합 권장 비중 【주식 25% : 현금 75%】 방어 원칙을 지키세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -45.24
     },
     "dow": {
-      "price": 50482.46,
-      "change": -56.69,
-      "ratio": -0.11,
+      "price": 50520.31,
+      "change": -18.84,
+      "ratio": -0.04,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -7.79,
+      "dd52": -7.72,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -7.79
+      "ddAth": -7.72
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.22,
       "estCliDelta": -0.48,
-      "estDailyExport": 50.93,
-      "estExpGrowthPct": -1.59,
-      "nowcastFair": 7006.0,
-      "nowcastGapPct": -26.65,
+      "estDailyExport": 51.02,
+      "estExpGrowthPct": -1.42,
+      "nowcastFair": 7011.43,
+      "nowcastGapPct": -26.7,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -13,884억 / SOX -0.8%",
+          "value": "외인5일 -13,884억 / SOX -0.3%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,30 +622,18 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-28 18:09",
+    "updatedAt": "2026-12-28 18:57",
     "external": {
-      "line": "🟢 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"美 반도체 규제 여파 희토류주 급등…엔비디아·마이크론 직접 투자 기대감 확산\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
-      "tone": "호재 우위",
-      "toneClass": "pos",
-      "toneScore": 29,
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"美 반도체 규제 여파 희토류주 급등…엔비디아·마이크론 직접 투자 기대감 확산\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": 11,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 25,
-      "posCount": 19,
-      "negCount": 11,
+      "themeCount": 29,
+      "posCount": 17,
+      "negCount": 20,
       "total": 57,
       "headlines": [
-        {
-          "title": "[뉴욕 브리핑] 美증시 '산타랠리' 기대감에 3대지수 일제 상승",
-          "source": "DealSite경제TV",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nR0FXZmMxRTNHUEFVSzk1VDczeG1SX0RtYVVDUlpVcGo1UFVIbkxYdlJaVndtVjJsRDY4b1dJdThZbTVNOHpOZ2F5bEtKWC02eS1kcDRB?oc=5",
-          "score": 4
-        },
-        {
-          "title": "美 연준, 21년 만에 1월 금리 인상하나⋯월가는 ‘과잉 긴축’ 경고",
-          "source": "이투데이",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hbzlsVWRyUlRtQVNPOXhxOUZ1Q1JHeU90M05SOS1XVVEyNXRaNjVxTExCZGRDZ0c2cTNZVjZoTmgwUkt4NUJDendoNDMwcWxVT2V2Ng?oc=5",
-          "score": -4
-        },
         {
           "title": "美 반도체 규제 여파 희토류주 급등…엔비디아·마이크론 직접 투자 기대감 확산",
           "source": "글로벌이코노믹",
@@ -653,9 +641,21 @@
           "score": 4
         },
         {
+          "title": "[속보]뉴욕증시, 테슬라 3%대 하락…마이크론·엔비디아·앤트로픽도 약세, 쿠바공습 영향",
+          "source": "CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yeUJZMEpGYlR1b2pGM1dvTEFNbFdqQllPeTJiSmpYdnpWNm02YXRYOUFjeG5hYVFvV2F6VGxIdVlUTmhyMmRnMG9ZN21SSjk1aktWZjAzVjlnYW9oYlFzZ3MxUGZWLXdJ?oc=5",
+          "score": -3
+        },
+        {
           "title": "산타랠리 기대감 속 미 증시↑",
           "source": "KB Think",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yNTgybF9PUndKWUp2WnB1eXFSSk5hdTJzYjZoMUIyNHhrVU0zbDE2U3dYSzFad0dTR2VzWV9IUG1kWGdCNWdTb3lkNllFbll0aEVZRk5DTXV3ZWNJZ2NObnVCZ1JfZzN2dWxjMw?oc=5",
+          "score": 3
+        },
+        {
+          "title": "뉴욕증시 개장 전 특징주...美 대중 반도체 수출 규제에 엔비디아↓·희토류주 급등",
+          "source": "뉴스핌",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mMzFnWmNpWmtZc2Uya183QjR2cUhwcEJQbWpEdHVCX0hSTlNoTXQ2bEg4WWd2WXI2WWIzYk9zTFZwbmtKN3lxSFJraEtXQkQ0TEt6bmRLaXU2MENP?oc=5",
           "score": 3
         },
         {
@@ -667,20 +667,26 @@
       ]
     },
     "internal": {
-      "line": "🔴 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"코스피, 개인 2.2조 순매도에 2% 내린 5139 마감...반도체 약세\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
+      "line": "🔴 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"[1228마감체크] 코스피, 美 대중 반도체 수출 규제 우려에 2.05% 급락... …\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -71,
+      "toneScore": -85,
       "theme": "반도체·대형주 실적",
-      "themeCount": 24,
-      "posCount": 5,
+      "themeCount": 26,
+      "posCount": 1,
       "negCount": 27,
-      "total": 49,
+      "total": 45,
       "headlines": [
         {
-          "title": "코스피, 개인 2.2조 순매도에 2% 내린 5139 마감...반도체 약세",
-          "source": "오피니언뉴스",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVMTlLcDR0WmJhWG52V0pjdjM2SHRxbnpFLVFYM0FTZG1yTnhpcFdpRkhrTGo0MzdRNjFzQ2FiUWxmcFVBaC1KWEpNdXpQamNmZmZMaW9CbmxHWjhvTDNWV0U3QmxoMEYwVTFUZGFESnU?oc=5",
+          "title": "코스피·코스닥, 삼전닉스 약세에 2~3%대 급락…외국인 '팔자'",
+          "source": "매일경제 마켓",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvTExoLXFnbU1RMENWaHdUS0xKdW1aOGdVWFQyTnlxTjBEaVVwLVVYMDg3R2ROalotNS1qaVhIQWNOc0tieXRaVzFDWGZEaVp6VEE?oc=5",
+          "score": -7
+        },
+        {
+          "title": "[1228마감체크] 코스피, 美 대중 반도체 수출 규제 우려에 2.05% 급락... 5200선 붕괴",
+          "source": "인포스탁데일리",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PN3VaNDNrTzZoOEZkM1Etb0NYczNqd0R1cW1rQlNGVkZWaWl0TVhOSmRxdUhBb09oTTFpYzVPaE93UzR5cDdVYy1aMzExcnpTcURrWUVyVmlKMU9rQXBDV25zNWJpXzFkb0hVRFJYQmt1SUc5V2c?oc=5",
           "score": -4
         },
         {
@@ -699,12 +705,6 @@
           "title": "코스피, 반도체주 약세에 1%대 하락 출발...외국인·기관 동반 매도",
           "source": "M이코노미뉴스",
           "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DZjJjWHA2TmFSLVVHdHBlTllYNDI0ZjFLeTNZaUFpTExZQ1lfb2l1bnBGXzh3MWpBc2JXZUV2RGJ4MXNSeTRBWFBOSHVPdnphbzlRb2oxZ2dzejg1NFU3MFlRUmZhOWs?oc=5",
-          "score": -4
-        },
-        {
-          "title": "[ETF 시황] 코스피 2% 급락에 SK하이닉스 레버리지 ETF 줄하락",
-          "source": "뉴스핌",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54OE94d2dOQU9jc2J2LWRlSjJjTEZ6NE9BdFlTRHZfaHQyX1h1bXFVSE9fd2gxbkc1WXdoRXpXWUZkbFdtcjBfbnAybF9BdG9VUXNWOUZpdkdmVWFK?oc=5",
           "score": -4
         }
       ]
