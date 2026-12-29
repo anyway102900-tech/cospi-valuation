@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29 13:02:55",
+  "updatedAt": "2026-12-29 15:56:51",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "flat",
   "zone": "adjustment",
@@ -13,8 +13,8 @@
     "pbr": 1.03,
     "div_yield": 1.22,
     "yield_gap": 7.97,
-    "vkospi": 15.8,
-    "vkospi_change": 0.41,
+    "vkospi": 15.5,
+    "vkospi_change": 0.09,
     "vkospi_peaked": true,
     "foreign_flow": -4162,
     "institution_flow": -898,
@@ -23,21 +23,21 @@
     "spread": -0.1,
     "treasury_3y": 3.555,
     "treasury_1y": 3.66,
-    "usdkrw": 1331.2,
-    "usdkrw_change": -8.8,
-    "usdkrw_ratio": -0.66,
-    "usdkrw_ma5": 1337.64,
-    "dxy": 106.44,
-    "dxy_change": 0.04,
-    "dxy_ratio": 0.04,
-    "nasdaq": 25090.63,
-    "nasdaq_change": -96.52,
-    "nasdaq_ratio": -0.38,
-    "sox": 9825.07,
-    "sox_change": 81.82,
-    "sox_ratio": 0.84,
-    "us10y": 5.04,
-    "us10y_change": 0.01,
+    "usdkrw": 1331.6,
+    "usdkrw_change": -8.4,
+    "usdkrw_ratio": -0.63,
+    "usdkrw_ma5": 1337.72,
+    "dxy": 106.42,
+    "dxy_change": 0.02,
+    "dxy_ratio": 0.02,
+    "nasdaq": 25030.98,
+    "nasdaq_change": -59.65,
+    "nasdaq_ratio": -0.24,
+    "sox": 9711.73,
+    "sox_change": -113.34,
+    "sox_ratio": -1.15,
+    "us10y": 5.06,
+    "us10y_change": 0.03,
     "treasury_10y": 3.642,
     "spread_10y_1y": -0.02
   },
@@ -56,16 +56,16 @@
     "programNetBuy": 3873
   },
   "buyStrategy": {
-    "totalScore": 60,
-    "passCount": 3,
-    "partialCount": 0,
+    "totalScore": 52,
+    "passCount": 2,
+    "partialCount": 1,
     "verdict": "🟡 저평가 바닥 다지기 · 분할 관망 (추세 확인 전 상한 25%)",
     "verdictColor": "orange",
     "stockWeight": 25,
     "cashWeight": 75,
     "gateCapNote": "🔒 선행 둔화(1/5)·하락장 안전 상한 (최대 25%)",
     "leadUpCount": 1,
-    "actionSummary": "역추세 바닥 매력도(60점 · 적정가 대비 26.1% 저렴)는 높으나, 5대 선행지표 둔화(1/5 상승) 및 20일선 아래 하락장이 유지 중입니다. 보유분 투매는 금하되 신규 공격 매수는 보류하고 【주식 25%(정찰병) : 현금 75%】 방어 원칙을 지키세요.",
+    "actionSummary": "역추세 바닥 매력도(52점 · 적정가 대비 26.1% 저렴)는 높으나, 5대 선행지표 둔화(1/5 상승) 및 20일선 아래 하락장이 유지 중입니다. 보유분 투매는 금하되 신규 공격 매수는 보류하고 【주식 25%(정찰병) : 현금 75%】 방어 원칙을 지키세요.",
     "disparity20": 100.34,
     "rsi14": 50.55,
     "foreignCum5": -13366.0,
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,331.2원 / SOX +0.84%",
-        "status": "pass",
-        "badge": "✅ 대외 안정",
-        "score": 20,
-        "desc": "환율(1,331.2원 ≤ 5일선 1,337.6원) 하향 안정 및 미 반도체(+0.84%)·변동성 진정"
+        "current": "환율 1,331.6원 / SOX -1.15%",
+        "status": "partial",
+        "badge": "⏳ 진정 진행중",
+        "score": 12,
+        "desc": "환율(1,331.6원) 진정세이나 VIX(15.5)·미 반도체(-1.15%) 추가 안정 확인 필요"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,238.44P(+1.93%)로 20일선(5,221P) 위 회복(이격도 100.3%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -4,162억(5일 누적 -13,366억 순매도 이탈 지속) · 환율 1,331.2원 · PBR 1.03배(RSI 50.5) | 📊 적정가(7,087P) 대비 26.1% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,238.44P(+1.93%)로 20일선(5,221P) 위 회복(이격도 100.3%)에서 20일선을 회복하며 추세 전환을 시도 중이며, 외국인 당일 -4,162억(5일 누적 -13,366억 순매도 이탈 지속) · 환율 1,331.6원 · PBR 1.03배(RSI 50.5) | 📊 적정가(7,087P) 대비 26.1% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🟡 20일선 안착 테스트 중 (1/3일 · 아직 하락장 연장선) — 선행지표 과반(3/5↑) 전환 및 3개월 전고점(7,066P) 돌파 전까지는 통합 권장 비중 【주식 25% : 현금 75%】 원칙으로 분할 대응하세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -44.19
     },
     "dow": {
-      "price": 50481.92,
-      "change": -57.23,
-      "ratio": -0.11,
+      "price": 50398.08,
+      "change": -83.84,
+      "ratio": -0.17,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -7.79,
+      "dd52": -7.94,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -7.79
+      "ddAth": -7.94
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.22,
       "estCliDelta": -0.48,
-      "estDailyExport": 51.21,
-      "estExpGrowthPct": -1.02,
-      "nowcastFair": 7025.37,
-      "nowcastGapPct": -25.44,
+      "estDailyExport": 50.86,
+      "estExpGrowthPct": -1.71,
+      "nowcastFair": 7004.23,
+      "nowcastGapPct": -25.21,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -13,366억 / SOX +0.8%",
+          "value": "외인5일 -13,366억 / SOX -1.1%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-29 13:02",
+    "updatedAt": "2026-12-29 15:56",
     "external": {
-      "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"​​​​​​​[中 증시 마감] 기술주 회복되며 3일만에 반등...사이버보안 초강세\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
-      "tone": "악재 우위",
-      "toneClass": "neg",
-      "toneScore": -33,
+      "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"​​​​​​​[中 증시 마감] 기술주 회복되며 3일만에 반등...사이버보안 초강세\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
+      "tone": "호재·악재 혼조",
+      "toneClass": "mix",
+      "toneScore": -7,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 32,
-      "posCount": 8,
-      "negCount": 27,
-      "total": 59,
+      "themeCount": 29,
+      "posCount": 14,
+      "negCount": 21,
+      "total": 58,
       "headlines": [
         {
           "title": "​​​​​​​[中 증시 마감] 기술주 회복되며 3일만에 반등...사이버보안 초강세",
@@ -667,16 +667,22 @@
       ]
     },
     "internal": {
-      "line": "🟢 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"코스피｜반토막 난 하이닉스…증권가 \"280만 다시 간다\"\" ➔ 대형 반도체주 반등이 지수 회복을 견인할 가능성.",
+      "line": "🟢 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고…\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
       "tone": "호재 우위",
       "toneClass": "pos",
-      "toneScore": 44,
-      "theme": "반도체·대형주 실적",
-      "themeCount": 10,
-      "posCount": 19,
-      "negCount": 5,
-      "total": 31,
+      "toneScore": 48,
+      "theme": "외국인·기관 수급",
+      "themeCount": 21,
+      "posCount": 23,
+      "negCount": 6,
+      "total": 44,
       "headlines": [
+        {
+          "title": "[증시분석] 코스피 5,238 반등, 코스닥 3.27% 급등…외국인은 왜 현물을 팔고 선물을 샀나",
+          "source": "강릉뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40aEk5bGZuT2EyYnRHM25rZGU0UndzU213VzNTT1ZiS0NZOWE1Vzl5ZHZ5cllycEJMMlMyd1BFNkJlNWV2WEk5THVPM1V4RHI0Vld4T3ZPanZKWnVHeDUwU3FXdG1CVVhNZFlPbW9vWQ?oc=5",
+          "score": 5
+        },
         {
           "title": "[마감시황] 美 쿠바 공습에도 저가매수 유입…코스피 1.93% 상승",
           "source": "뉴스핌",
@@ -700,12 +706,6 @@
           "source": "인포스탁데일리",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sc3lvWWRMYldBcUxhRmlwWFB2dmlnVGxaTnFrc0hrSHdtejVOV2dyakN1SGctdlhDZHd6NVIwejFJQVpZWnNpNkJTSEpzbGUxaGVwWHFTUHU5bEtlX0thVGV3S0RYV04wSXNpdGtGeVJCMXFzMFE?oc=5",
           "score": 4
-        },
-        {
-          "title": "주가하락 맞혔는데도 반토막…변동장에 무너진 인버스 공식",
-          "source": "중앙일보",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GTHljbGlFMDVBMERPNndQU0JKTWRXcEx4MGFzMUV3WHVDSE1JQ3lIRDlrck5IQWMyemRSd3JSSmlUTTBsRndBODNsQ2lxNXFlUW9MeWlB?oc=5",
-          "score": -4
         }
       ]
     }
