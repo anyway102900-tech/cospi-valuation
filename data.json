@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 15:41:37",
+  "updatedAt": "2026-12-31 16:20:30",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "flat",
   "zone": "adjustment",
@@ -13,8 +13,8 @@
     "pbr": 1.02,
     "div_yield": 1.23,
     "yield_gap": 8.11,
-    "vkospi": 18.0,
-    "vkospi_change": 1.15,
+    "vkospi": 18.4,
+    "vkospi_change": 1.57,
     "vkospi_peaked": false,
     "foreign_flow": -2408,
     "institution_flow": -9307,
@@ -23,21 +23,21 @@
     "spread": -0.1,
     "treasury_3y": 3.558,
     "treasury_1y": 3.661,
-    "usdkrw": 1329.9,
-    "usdkrw_change": -6.6,
-    "usdkrw_ratio": -0.49,
-    "usdkrw_ma5": 1335.88,
-    "dxy": 107.18,
-    "dxy_change": 0.18,
-    "dxy_ratio": 0.17,
-    "nasdaq": 24441.6,
-    "nasdaq_change": -288.22,
-    "nasdaq_ratio": -1.17,
-    "sox": 9363.48,
-    "sox_change": -127.87,
-    "sox_ratio": -1.35,
-    "us10y": 5.18,
-    "us10y_change": 0.12,
+    "usdkrw": 1330.3,
+    "usdkrw_change": -6.2,
+    "usdkrw_ratio": -0.46,
+    "usdkrw_ma5": 1335.96,
+    "dxy": 107.21,
+    "dxy_change": 0.21,
+    "dxy_ratio": 0.2,
+    "nasdaq": 24396.33,
+    "nasdaq_change": -333.49,
+    "nasdaq_ratio": -1.35,
+    "sox": 9338.29,
+    "sox_change": -153.06,
+    "sox_ratio": -1.61,
+    "us10y": 5.19,
+    "us10y_change": 0.13,
     "treasury_10y": 3.623,
     "spread_10y_1y": -0.04
   },
@@ -115,17 +115,17 @@
         "id": "macro",
         "title": "⑤ 환율·공포·미 반도체 진정",
         "target": "환율 5일선 하향 안정 & VIX 진정 & SOX 지지",
-        "current": "환율 1,329.9원 / SOX -1.35%",
+        "current": "환율 1,330.3원 / SOX -1.61%",
         "status": "partial",
         "badge": "⏳ 진정 진행중",
         "score": 12,
-        "desc": "환율(1,329.9원) 진정세이나 VIX(18.0)·미 반도체(-1.35%) 추가 안정 확인 필요"
+        "desc": "환율(1,330.3원) 진정세이나 VIX(18.4)·미 반도체(-1.61%) 추가 안정 확인 필요"
       }
     ]
   },
   "dailyCommentary": [
     "🌍 [글로벌 핵심 맥락] 당잠사 리포트(12-16) — 증시·자산 흐름 · AI 빅테크 극명한 온도차 · 매크로·지정학 변수 이슈가 글로벌 증시의 핵심 변수로 부각되었습니다.",
-    "🔍 [국내 수급·선행 교차 진단] 코스피 5,177.80P(-1.16%)로 20일선(5,216P) 아래 역배열(이격도 99.3%)에서 하방 압력이 이어지는 조정 구간이며, 외국인 당일 -2,408억(5일 누적 -4,797억 순매도 이탈 지속) · 환율 1,329.9원 · PBR 1.02배(RSI 48.5) | 📊 적정가(7,093P) 대비 27.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
+    "🔍 [국내 수급·선행 교차 진단] 코스피 5,177.80P(-1.16%)로 20일선(5,216P) 아래 역배열(이격도 99.3%)에서 하방 압력이 이어지는 조정 구간이며, 외국인 당일 -2,408억(5일 누적 -4,797억 순매도 이탈 지속) · 환율 1,330.3원 · PBR 1.02배(RSI 48.5) | 📊 적정가(7,093P) 대비 27.0% 저평가이나 선행 둔화(1/5 상승) ➔ 단기 횡보·조정 확률 65% vs 장기(6~12개월) 반등 확률 85%+.",
     "🛡️ [통합 실전 대응] 🔴 차트 하락장 유지 & 선행지표 저점 미확인 — 가격 저평가만 믿은 예측 매수를 금하고(보유분 투매는 자제), 선행지표 턴어라운드 + 20일선 3일 안착 확인 전까지 통합 권장 비중 【주식 25% : 현금 75%】 방어 원칙을 지키세요."
   ],
   "drawdown": {
@@ -142,15 +142,15 @@
       "ddAth": -44.83
     },
     "dow": {
-      "price": 49508.51,
-      "change": -454.0,
-      "ratio": -0.91,
+      "price": 49459.65,
+      "change": -502.86,
+      "ratio": -1.01,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
-      "dd52": -9.56,
+      "dd52": -9.65,
       "ath": 54744.33,
       "athDate": "2026-08-05",
-      "ddAth": -9.56
+      "ddAth": -9.65
     }
   },
   "uptrendCheck": {
@@ -322,10 +322,10 @@
     "nowcast": {
       "estCli": 103.36,
       "estCliDelta": -0.44,
-      "estDailyExport": 50.82,
-      "estExpGrowthPct": -1.78,
-      "nowcastFair": 7010.61,
-      "nowcastGapPct": -26.14,
+      "estDailyExport": 50.77,
+      "estExpGrowthPct": -1.88,
+      "nowcastFair": 7007.59,
+      "nowcastGapPct": -26.11,
       "directionLabel": "↘ 선행 둔화 지속"
     },
     "quadrant": {
@@ -597,7 +597,7 @@
         {
           "id": "semi_foreign",
           "name": "반도체·외인 5일수급",
-          "value": "외인5일 -4,797억 / SOX -1.4%",
+          "value": "외인5일 -4,797억 / SOX -1.6%",
           "isUp": false,
           "tag": "↘ 수급 미전환"
         }
@@ -622,17 +622,17 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2026-12-31 15:41",
+    "updatedAt": "2026-12-31 16:20",
     "external": {
-      "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[오늘의 글로벌마켓] 뉴욕증시, 반도체주 약세 속 3대지수 일제히 하락\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
+      "line": "🔴 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"뉴욕증시, 유가·국채금리 급등에 낙폭 확대…나스닥 1.09%↓\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -39,
+      "toneScore": -34,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 27,
-      "posCount": 6,
-      "negCount": 28,
-      "total": 57,
+      "themeCount": 28,
+      "posCount": 7,
+      "negCount": 27,
+      "total": 58,
       "headlines": [
         {
           "title": "뉴욕증시 개장 전 특징주...트럼프 구리 관세에 프리포트맥모란 11% 급등·유가 폭등에 항공·크루즈株↓",
@@ -647,6 +647,12 @@
           "score": -3
         },
         {
+          "title": "뉴욕증시, 유가·국채금리 급등에 낙폭 확대…나스닥 1.09%↓",
+          "source": "뉴시안",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YQmVDX1JPRUxfMFlNRlpxQ3dadnJYQzd6X014TGhDWmJ4YkxwcVNNemhCbk9MaF9rYUN5ZW1vakwyQ3RYaG9HbWVoZWlBNDdLVFRLQ3RZUHFWZlV2b1FFTnNGZlFQSzVYdVpXTg?oc=5",
+          "score": 3
+        },
+        {
           "title": "[오늘의 글로벌마켓] 뉴욕증시, 반도체주 약세 속 3대지수 일제히 하락",
           "source": "오피니언뉴스",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96VGNmRmIzMjVaQnBmQjNqSkFnNHRFdFYzcXFHaXlZUjNESkFReXVwRnFCVUZJNmNXc0dOd2Y1cVQ3MjZFaG10UkJFTkdOVk8zX3o2a084SEhCZUFxMjI3S3BNTlQwdXBtUEE1MFh5SHFmdw?oc=5",
@@ -657,12 +663,6 @@
           "source": "SBS 뉴스",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS3NmV091NV9RN0JuekpxRmdUalU5dEFRVjdJLURYSUxEMmNpVXdtUVJvbzEwenVNRXBnOHZRWWVGNXprLUI2V1laekx3VURlQmJTYnVXLWRFMmZoRnZtX3JmYkVNMDN1STZ6czhtcENBNjlnT25DeTFJMzlpdkQ5TkxCbklIOElEN2otVG53MNIBZkFVX3lxTE56aHFINnkwR2pnc3dRUkRUanhWZjdlTGdOWnk1RldDY2pQdEhZUEZGQUhVOEdkbk8yVGdIWFpSOHBud3lKa2VFdThuVlJzaHJZVHhfRjlRS3F4Tm1HV1l1VWJ0S1JsUQ?oc=5",
           "score": -3
-        },
-        {
-          "title": "뉴욕증시, 인플레 우려에 하락 출발",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90bU12NmlLSVlrZ2duNWJueG1Gdno2Vk4xYTJEUlVuNDN1b2dzSXVWU2J0X0Y5Zlk3VFNTNDJqR1ZhTzg2MDlrMFh0VGxsclcwdXc?oc=5",
-          "score": -2
         }
       ]
     },
@@ -670,11 +670,11 @@
       "line": "🔴 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"코스피 43%·코스닥 36% 폭락 … 외국인 '266조' 팔아치운 2026년\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
       "tone": "악재 우위",
       "toneClass": "neg",
-      "toneScore": -31,
+      "toneScore": -30,
       "theme": "외국인·기관 수급",
-      "themeCount": 13,
+      "themeCount": 14,
       "posCount": 10,
-      "negCount": 14,
+      "negCount": 13,
       "total": 48,
       "headlines": [
         {
@@ -682,12 +682,6 @@
           "source": "머니투데이",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wNm9SS2M3R1pialEzMDVVNEVZbVJEektLMGMxWEplZDRzcDlqd3FVMzdNTXBxRldWRXhlQkNiUTd0SXlBdm80RGU0T1dtdlczMFE1VjRPUTZvWGVrcVV1cmNiWGFwSnZu0gFuQVVfeXFMTWpBWml2V0RMUmlvVTFVajlDR2llLWQyOEdlMGlMd3QtTGdySmRjOUNuYVpnRC1XQ2tvbXFXaGQxcWdxb19FdEhSUk1PMmIyZGlGVmh5cm94XzhfcjdSbDNIOTl0OWlSSFBLeWRlSEE?oc=5",
           "score": -3
-        },
-        {
-          "title": "되살아난 중동 리스크…유가·국채금리 급등에 세계증시 '덜컹'(종합)",
-          "source": "매일경제 마켓",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBYUkwcTRjbVpLRGZmN0hEUW16M3p0R1FfOXp6YThwRHJad2dfemd5REM4N2ZuWFRvZzFlbjdOM1Q5UFEybDlYYkVidEd4bGR6NGc?oc=5",
-          "score": 3
         },
         {
           "title": "코스피 43%·코스닥 36% 폭락 … 외국인 '266조' 팔아치운 2026년",
@@ -705,6 +699,12 @@
           "title": "삼성전자·SK하이닉스 주가 전망…영업이익 1000조원에도 반토막 난 이유는",
           "source": "톱스타뉴스",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SME4yLTMtUXFDbmhfMDVWMVVuOU5XR1BpNmtiNS1tclJlR0ZTOFJGVTM5Y0FmeTRVX2hMLVBwU2FNMWlPV1ZtTDlnNVdkVTRrT2tLWWpzR0ZEMTZ1dXZDVThTcHpYdXhFU1l0R3RVQ2dkUQ?oc=5",
+          "score": -3
+        },
+        {
+          "title": "“삼전닉스 반토막 날 때 7배 뛰었다”…AI가 바꾼 증시 주인공",
+          "source": "이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcV9zd3l1Rm1WVExBY09NeldwVzEtQTNXdHhnWUdwa0k5Z1p3VHkxU2ZkektERVdhTFJsR3g0YzBENktiWnNEV09KOW83dUVOTnY1TVNmY3B0MkE3STdacVZGODdiSE5hSG5hYV8wVk92aTJXM0RVWkJ4UC1uNTg2Mg?oc=5",
           "score": -3
         }
       ]
