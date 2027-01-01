@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 16:00:32",
+  "updatedAt": "2027-01-01 16:37:13",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "flat",
   "zone": "adjustment",
@@ -622,29 +622,23 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2027-01-01 16:00",
+    "updatedAt": "2027-01-01 16:37",
     "external": {
       "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"AI도 반도체도 아니었다…1년간 4000% 폭등한 뜻밖의 투자처\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -15,
+      "toneScore": -14,
       "theme": "AI·반도체 빅테크",
       "themeCount": 23,
       "posCount": 12,
       "negCount": 22,
-      "total": 58,
+      "total": 59,
       "headlines": [
         {
           "title": "AI도 반도체도 아니었다…1년간 4000% 폭등한 뜻밖의 투자처",
           "source": "전자신문",
           "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jZkF1aTM0VDkxTUU1QnVlUUJLUTBfT0VEUG9wS2dVLUhoUHJZWHV3SkNuMXRFYXVhRXV5aks1b2NCOGxFNTVGeU1rY1V6QQ?oc=5",
           "score": 3
-        },
-        {
-          "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
-          "source": "조선일보",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
-          "score": -3
         },
         {
           "title": "美 반도체주, AI 투자 회의론에 4분기 26% 급락…엔비디아 연간 27%↓",
@@ -659,6 +653,12 @@
           "score": -3
         },
         {
+          "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
+          "score": -3
+        },
+        {
           "title": "산타 없이 끝난 2026년 뉴욕 증시, 연말 최종 거래일 기준 30년 만에 최저로 하락 마감",
           "source": "YTN",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05dmdtYjVBTXZUUUJ2N05OTWNWSGJGRGdzTHo4NUd3WlJ5UHkwWFhJTi1UT1ZnSFFEVkxmbE5SdUQxMWpqZHdaLWxIUjFIbnpOb1RRTDVBbGJsalZsVUJ0U0d2U0JZeDhGazZ5c0xKN0dhdFFEMHc?oc=5",
@@ -667,15 +667,15 @@
       ]
     },
     "internal": {
-      "line": "🟡 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대\" ➔ 외국인 이탈이 지속되며 지수 하방 압력 확대.",
+      "line": "🟡 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": 2,
+      "toneScore": 0,
       "theme": "외국인·기관 수급",
       "themeCount": 12,
-      "posCount": 15,
-      "negCount": 7,
-      "total": 46,
+      "posCount": 12,
+      "negCount": 6,
+      "total": 34,
       "headlines": [
         {
           "title": "'검은 목요일'에 패닉…코스피·코스닥, 7%대 급락 마감(종합)",
@@ -702,9 +702,9 @@
           "score": -3
         },
         {
-          "title": "삼전닉스 반토막에 개미 피눈물…외국인은 언제 팔았길래",
-          "source": "이데일리",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1M3TnhCaVhrRzNmRVlxRkJBMnRVQWhnLUxQZ3ZreG9LaktYdHQ3UWJwa3p5VHNoY1pmZDI5c2pueUlwb1FidC00R0tieDZsTkt2TjFmaVE1WGhNc01OY0Nfc2tGX19YOUtONEI4MlpNbE90MGJHR2dKTi1sY09CZg?oc=5",
+          "title": "고점 대비 반토막에도 작년 승자는 메모리? 엔비디아 울고 애플 웃었다",
+          "source": "조선일보",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdVc0ZzRNZ2ZiR2lVVEVZd1k3SzYta1lCcWR2T01xbE9UZG9DZ1NRLURXb21pVkdJd0t3QWpGTXNoV3JRQ05kRlBnTldqMWJLYWlwSmdnaDVrTm1GNHRDeHEzZGpDb2t1TWpjZ3dEeUhJaTEyaVNtMXVVdXBNbVhwMFA0SQ?oc=5",
           "score": -3
         }
       ]
