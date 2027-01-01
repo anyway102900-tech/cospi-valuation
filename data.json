@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 07:41:02",
+  "updatedAt": "2027-01-01 08:16:40",
   "source": "한국은행 ECOS (523Y001, 802Y001, 901Y014) · 네이버 금융 · 당잠사 글로벌마켓 리포트 연동",
   "trend": "flat",
   "zone": "adjustment",
@@ -27,9 +27,9 @@
     "usdkrw_change": -3.5,
     "usdkrw_ratio": -0.26,
     "usdkrw_ma5": 1336.5,
-    "dxy": 107.45,
-    "dxy_change": 0.45,
-    "dxy_ratio": 0.42,
+    "dxy": 107.44,
+    "dxy_change": 0.44,
+    "dxy_ratio": 0.41,
     "nasdaq": 24493.17,
     "nasdaq_change": -236.65,
     "nasdaq_ratio": -0.96,
@@ -142,8 +142,8 @@
       "ddAth": -44.83
     },
     "dow": {
-      "price": 49520.78,
-      "change": -441.73,
+      "price": 49520.8,
+      "change": -441.71,
       "ratio": -0.88,
       "high52": 54744.33,
       "high52Date": "2026-08-05",
@@ -622,16 +622,16 @@
     "keyEvents": []
   },
   "newsFactors": {
-    "updatedAt": "2027-01-01 07:41",
+    "updatedAt": "2027-01-01 08:16",
     "external": {
       "line": "🟡 [외부 요인] 'AI·반도체 빅테크' 이슈가 핵심 — \"[해외시황] 뉴욕증시, 이란·관세·고금리 '겹악재'에 2026년 하락 마감…나스닥 0…\" ➔ AI·반도체 밸류 부담이 국내 반도체 대형주 수급에 직격탄.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": -10,
+      "toneScore": -6,
       "theme": "AI·반도체 빅테크",
-      "themeCount": 24,
-      "posCount": 13,
-      "negCount": 20,
+      "themeCount": 25,
+      "posCount": 14,
+      "negCount": 18,
       "total": 57,
       "headlines": [
         {
@@ -667,14 +667,14 @@
       ]
     },
     "internal": {
-      "line": "🟡 [내부 요인] '반도체·대형주 실적' 이슈가 핵심 — \"삼성전자·SK하이닉스 주가 전망…영업이익 1000조원에도 반토막 난 이유는\" ➔ 대형 반도체주 약세가 지수 전체를 끌어내리는 구간.",
+      "line": "🟡 [내부 요인] '외국인·기관 수급' 이슈가 핵심 — \"외국인 232조원 매도에도 수급 변화…매도세 완화에 코스피 반등 기대\" ➔ 외국인 귀환이 지수 하단을 지지 — 연속성(5일 누적) 확인이 관건.",
       "tone": "호재·악재 혼조",
       "toneClass": "mix",
-      "toneScore": 16,
-      "theme": "반도체·대형주 실적",
-      "themeCount": 10,
-      "posCount": 16,
-      "negCount": 6,
+      "toneScore": 5,
+      "theme": "외국인·기관 수급",
+      "themeCount": 9,
+      "posCount": 14,
+      "negCount": 7,
       "total": 44,
       "headlines": [
         {
